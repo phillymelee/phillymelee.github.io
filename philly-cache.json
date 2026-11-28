@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1795884269772,
+  "lastUpdated": 1795895302116,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -282,6 +282,20 @@
       "rankChange": "none"
     },
     {
+      "tag": "Jay Birdie",
+      "code": "JAYB#135",
+      "rank": "Gold 3",
+      "elo": 1659.3260669166598,
+      "wins": 40,
+      "losses": 28,
+      "character": "MARTH",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1624.853686817807,
+      "eloDelta": 34.47238009885268,
+      "rankChange": "up"
+    },
+    {
       "tag": "mage",
       "code": "MAGE#880",
       "rank": "Gold 2",
@@ -292,20 +306,6 @@
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1640.2931790911896,
-      "eloDelta": 0,
-      "rankChange": "none"
-    },
-    {
-      "tag": "Jay Birdie",
-      "code": "JAYB#135",
-      "rank": "Gold 2",
-      "elo": 1624.853686817807,
-      "wins": 38,
-      "losses": 28,
-      "character": "MARTH",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1624.853686817807,
       "eloDelta": 0,
       "rankChange": "none"
     },
