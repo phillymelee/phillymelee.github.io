@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1795895302116,
+  "lastUpdated": 1795898213877,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -243,15 +243,15 @@
       "tag": "TheElectrician?",
       "code": "GLG#888",
       "rank": "Platinum 2",
-      "elo": 1878.9821268110531,
+      "elo": 1866.869566346481,
       "wins": 137,
-      "losses": 156,
+      "losses": 157,
       "character": "YOSHI",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1878.9821268110531,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": -12.112560464572198,
+      "rankChange": "down"
     },
     {
       "tag": "marth player",
