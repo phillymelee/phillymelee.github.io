@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1795882469790,
+  "lastUpdated": 1795883369857,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -75,14 +75,14 @@
       "tag": "J.Grady",
       "code": "ALPR#942",
       "rank": "Grandmaster",
-      "elo": 2422.944054960673,
-      "wins": 170,
+      "elo": 2423.3060472127027,
+      "wins": 171,
       "losses": 69,
       "character": "FALCO",
       "secondary": "FOX",
       "tertiary": "",
       "yesterdayElo": 2386.567757385528,
-      "eloDelta": 36.376297575145145,
+      "eloDelta": 36.73828982717487,
       "rankChange": "up"
     },
     {
@@ -369,15 +369,15 @@
       "tag": "maebi",
       "code": "MAYB#108",
       "rank": "Silver 3",
-      "elo": 1407.1405337930544,
+      "elo": 1405.1557963489286,
       "wins": 28,
-      "losses": 32,
+      "losses": 33,
       "character": "PEACH",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1407.1405337930544,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": -1.9847374441258125,
+      "rankChange": "down"
     },
     {
       "tag": "Kirar",
