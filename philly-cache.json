@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1795984158391,
+  "lastUpdated": 1795994058591,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -243,15 +243,15 @@
       "tag": "TheElectrician?",
       "code": "GLG#888",
       "rank": "Platinum 2",
-      "elo": 1875.855565079653,
+      "elo": 1857.677046359382,
       "wins": 138,
-      "losses": 157,
+      "losses": 158,
       "character": "YOSHI",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1875.855565079653,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": -18.17851872027086,
+      "rankChange": "down"
     },
     {
       "tag": "It's All Love",
