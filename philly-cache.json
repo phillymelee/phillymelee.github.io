@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1795923860084,
+  "lastUpdated": 1795924757568,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -256,16 +256,16 @@
     {
       "tag": "It's All Love",
       "code": "SWAG#128",
-      "rank": "Platinum 1",
-      "elo": 1832.472365531492,
-      "wins": 56,
+      "rank": "Platinum 2",
+      "elo": 1843.0918210974844,
+      "wins": 57,
       "losses": 59,
       "character": "FOX",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1832.472365531492,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": 10.619455565992439,
+      "rankChange": "up"
     },
     {
       "tag": "Arc!",
@@ -310,6 +310,20 @@
       "rankChange": "none"
     },
     {
+      "tag": "Granblue Player",
+      "code": "RAGN#406",
+      "rank": "Gold 2",
+      "elo": 1548.8125351366643,
+      "wins": 5,
+      "losses": 7,
+      "character": "FALCO",
+      "secondary": "MARTH",
+      "tertiary": "FOX",
+      "yesterdayElo": 1513.5612934098015,
+      "eloDelta": 35.25124172686287,
+      "rankChange": "up"
+    },
+    {
       "tag": "DestinyOfMarge",
       "code": "SLAP#325",
       "rank": "Gold 1",
@@ -320,20 +334,6 @@
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1518.761485874992,
-      "eloDelta": 0,
-      "rankChange": "none"
-    },
-    {
-      "tag": "Granblue Player",
-      "code": "RAGN#406",
-      "rank": "Gold 1",
-      "elo": 1513.5612934098015,
-      "wins": 4,
-      "losses": 6,
-      "character": "FALCO",
-      "secondary": "MARTH",
-      "tertiary": "FOX",
-      "yesterdayElo": 1513.5612934098015,
       "eloDelta": 0,
       "rankChange": "none"
     },
