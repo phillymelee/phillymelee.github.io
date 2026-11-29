@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1795924757568,
+  "lastUpdated": 1795925657577,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -313,14 +313,14 @@
       "tag": "Granblue Player",
       "code": "RAGN#406",
       "rank": "Gold 2",
-      "elo": 1548.8125351366643,
-      "wins": 5,
+      "elo": 1633.8465807744612,
+      "wins": 6,
       "losses": 7,
       "character": "FALCO",
       "secondary": "MARTH",
       "tertiary": "FOX",
       "yesterdayElo": 1513.5612934098015,
-      "eloDelta": 35.25124172686287,
+      "eloDelta": 120.28528736465978,
       "rankChange": "up"
     },
     {
