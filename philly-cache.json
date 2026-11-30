@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796046259340,
+  "lastUpdated": 1796057059535,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -296,6 +296,20 @@
       "rankChange": "down"
     },
     {
+      "tag": "Granblue Player",
+      "code": "RAGN#406",
+      "rank": "Gold 3",
+      "elo": 1677.0302778361204,
+      "wins": 7,
+      "losses": 8,
+      "character": "FALCO",
+      "secondary": "MARTH",
+      "tertiary": "FOX",
+      "yesterdayElo": 1633.8465807744612,
+      "eloDelta": 43.18369706165913,
+      "rankChange": "up"
+    },
+    {
       "tag": "Jeandolla",
       "code": "JEAN#0",
       "rank": "Gold 3",
@@ -320,20 +334,6 @@
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1640.2931790911896,
-      "eloDelta": 0,
-      "rankChange": "none"
-    },
-    {
-      "tag": "Granblue Player",
-      "code": "RAGN#406",
-      "rank": "Gold 2",
-      "elo": 1633.8465807744612,
-      "wins": 6,
-      "losses": 7,
-      "character": "FALCO",
-      "secondary": "MARTH",
-      "tertiary": "FOX",
-      "yesterdayElo": 1633.8465807744612,
       "eloDelta": 0,
       "rankChange": "none"
     },
