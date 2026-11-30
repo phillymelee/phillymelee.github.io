@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796015658758,
+  "lastUpdated": 1796017458796,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -44,6 +44,20 @@
       "rankChange": "none"
     },
     {
+      "tag": "Silver Will",
+      "code": "PORK#582",
+      "rank": "Grandmaster",
+      "elo": 2435.170248256545,
+      "wins": 57,
+      "losses": 32,
+      "character": "SHEIK",
+      "secondary": "SAMUS",
+      "tertiary": "",
+      "yesterdayElo": 2446.890350577234,
+      "eloDelta": -11.720102320688966,
+      "rankChange": "down"
+    },
+    {
       "tag": "MarxistxAthena",
       "code": "ATHENA#0",
       "rank": "Grandmaster",
@@ -58,32 +72,18 @@
       "rankChange": "down"
     },
     {
-      "tag": "Silver Will",
-      "code": "PORK#582",
-      "rank": "Grandmaster",
-      "elo": 2419.4754732876163,
-      "wins": 56,
-      "losses": 32,
-      "character": "SHEIK",
-      "secondary": "SAMUS",
-      "tertiary": "",
-      "yesterdayElo": 2446.890350577234,
-      "eloDelta": -27.414877289617834,
-      "rankChange": "down"
-    },
-    {
       "tag": "J.Grady",
       "code": "ALPR#942",
       "rank": "Grandmaster",
-      "elo": 2396.714198229492,
+      "elo": 2380.8268321221967,
       "wins": 171,
-      "losses": 70,
+      "losses": 71,
       "character": "FALCO",
       "secondary": "FOX",
       "tertiary": "",
       "yesterdayElo": 2396.714198229492,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": -15.887366107295293,
+      "rankChange": "down"
     },
     {
       "tag": "Mr. Grabs",
