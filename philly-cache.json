@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796076928719,
+  "lastUpdated": 1796077828742,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -16,7 +16,7 @@
       "rankChange": "none"
     },
     {
-      "tag": "Buckaroo Bob",
+      "tag": "Carkus Demple",
       "code": "HOBORG#0",
       "rank": "Grandmaster",
       "elo": 2614.8617192269435,
@@ -257,14 +257,14 @@
       "tag": "TheElectrician?",
       "code": "GLG#888",
       "rank": "Platinum 1",
-      "elo": 1825.0488455447223,
-      "wins": 146,
-      "losses": 167,
+      "elo": 1819.9188850208748,
+      "wins": 147,
+      "losses": 168,
       "character": "YOSHI",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1851.9931529796622,
-      "eloDelta": -26.9443074349399,
+      "eloDelta": -32.07426795878746,
       "rankChange": "down"
     },
     {
