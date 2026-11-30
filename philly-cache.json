@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796075131235,
+  "lastUpdated": 1796076028683,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -240,6 +240,20 @@
       "rankChange": "none"
     },
     {
+      "tag": "TheElectrician?",
+      "code": "GLG#888",
+      "rank": "Platinum 1",
+      "elo": 1838.2809923391173,
+      "wins": 145,
+      "losses": 166,
+      "character": "YOSHI",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1851.9931529796622,
+      "eloDelta": -13.71216064054488,
+      "rankChange": "down"
+    },
+    {
       "tag": "It's All Love",
       "code": "SWAG#128",
       "rank": "Platinum 1",
@@ -252,20 +266,6 @@
       "yesterdayElo": 1828.7843845842851,
       "eloDelta": 0,
       "rankChange": "none"
-    },
-    {
-      "tag": "TheElectrician?",
-      "code": "GLG#888",
-      "rank": "Platinum 1",
-      "elo": 1817.7749091545597,
-      "wins": 143,
-      "losses": 166,
-      "character": "YOSHI",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1851.9931529796622,
-      "eloDelta": -34.21824382510249,
-      "rankChange": "down"
     },
     {
       "tag": "have fun w/ me",
