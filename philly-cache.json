@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796026459048,
+  "lastUpdated": 1796027359225,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -296,6 +296,20 @@
       "rankChange": "up"
     },
     {
+      "tag": "Jeandolla",
+      "code": "JEAN#0",
+      "rank": "Gold 3",
+      "elo": 1675.1150903087046,
+      "wins": 5,
+      "losses": 5,
+      "character": "ICE_CLIMBERS",
+      "secondary": "CAPTAIN_FALCON",
+      "tertiary": "FALCO",
+      "yesterdayElo": 1500.7278729034792,
+      "eloDelta": 174.38721740522533,
+      "rankChange": "up"
+    },
+    {
       "tag": "mage",
       "code": "MAGE#880",
       "rank": "Gold 2",
@@ -336,20 +350,6 @@
       "yesterdayElo": 1518.761485874992,
       "eloDelta": 0,
       "rankChange": "none"
-    },
-    {
-      "tag": "Jeandolla",
-      "code": "JEAN#0",
-      "rank": "Gold 1",
-      "elo": 1486.2690587564364,
-      "wins": 3,
-      "losses": 5,
-      "character": "ICE_CLIMBERS",
-      "secondary": "CAPTAIN_FALCON",
-      "tertiary": "FALCO",
-      "yesterdayElo": 1500.7278729034792,
-      "eloDelta": -14.458814147042858,
-      "rankChange": "down"
     },
     {
       "tag": "Bair Trap",
