@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796045359306,
+  "lastUpdated": 1796046259340,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -285,14 +285,14 @@
       "tag": "Jay Birdie",
       "code": "JAYB#135",
       "rank": "Gold 3",
-      "elo": 1736.3642590212444,
+      "elo": 1709.0644571071812,
       "wins": 49,
-      "losses": 35,
+      "losses": 36,
       "character": "MARTH",
-      "secondary": "",
+      "secondary": "FOX",
       "tertiary": "",
       "yesterdayElo": 1738.3897869184932,
-      "eloDelta": -2.0255278972488213,
+      "eloDelta": -29.32532981131203,
       "rankChange": "down"
     },
     {
