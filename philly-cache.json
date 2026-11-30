@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796025559013,
+  "lastUpdated": 1796026459048,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -341,15 +341,15 @@
       "tag": "Jeandolla",
       "code": "JEAN#0",
       "rank": "Gold 1",
-      "elo": 1500.7278729034792,
+      "elo": 1486.2690587564364,
       "wins": 3,
-      "losses": 4,
+      "losses": 5,
       "character": "ICE_CLIMBERS",
       "secondary": "CAPTAIN_FALCON",
       "tertiary": "FALCO",
       "yesterdayElo": 1500.7278729034792,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": -14.458814147042858,
+      "rankChange": "down"
     },
     {
       "tag": "Bair Trap",
