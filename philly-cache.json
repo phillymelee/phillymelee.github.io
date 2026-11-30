@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796077828742,
+  "lastUpdated": 1796080528691,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -242,16 +242,16 @@
     {
       "tag": "It's All Love",
       "code": "SWAG#128",
-      "rank": "Platinum 1",
-      "elo": 1828.7843845842851,
-      "wins": 66,
+      "rank": "Platinum 2",
+      "elo": 1863.5498444273244,
+      "wins": 69,
       "losses": 69,
       "character": "FOX",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1828.7843845842851,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": 34.76545984303925,
+      "rankChange": "up"
     },
     {
       "tag": "TheElectrician?",
