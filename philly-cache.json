@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796164230017,
+  "lastUpdated": 1796165129959,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -61,15 +61,15 @@
       "tag": "Silver Will",
       "code": "PORK#582",
       "rank": "Grandmaster",
-      "elo": 2435.170248256545,
-      "wins": 57,
+      "elo": 2436.421180808604,
+      "wins": 58,
       "losses": 32,
       "character": "SHEIK",
       "secondary": "SAMUS",
       "tertiary": "",
       "yesterdayElo": 2435.170248256545,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": 1.2509325520586572,
+      "rankChange": "up"
     },
     {
       "tag": "J.Grady",
@@ -186,16 +186,16 @@
     {
       "tag": "Dr. Pissbucket",
       "code": "BORG#345",
-      "rank": "Diamond 1",
-      "elo": 2020.2453450796088,
+      "rank": "Platinum 3",
+      "elo": 1987.4243455169599,
       "wins": 18,
-      "losses": 12,
+      "losses": 14,
       "character": "DR_MARIO",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2020.2453450796088,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": -32.82099956264892,
+      "rankChange": "down"
     },
     {
       "tag": "ZawsonTruu",
