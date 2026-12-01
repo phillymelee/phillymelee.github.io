@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796158829822,
+  "lastUpdated": 1796159729796,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -242,15 +242,15 @@
     {
       "tag": "paid to play",
       "code": "SWAG#128",
-      "rank": "Platinum 2",
-      "elo": 1847.1882822068035,
-      "wins": 74,
-      "losses": 76,
+      "rank": "Platinum 1",
+      "elo": 1841.7261924550933,
+      "wins": 75,
+      "losses": 78,
       "character": "FOX",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1861.2972440502153,
-      "eloDelta": -14.108961843411862,
+      "eloDelta": -19.57105159512207,
       "rankChange": "down"
     },
     {
