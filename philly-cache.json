@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796179529942,
+  "lastUpdated": 1796180429930,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -61,14 +61,14 @@
       "tag": "Silver Will",
       "code": "PORK#582",
       "rank": "Grandmaster",
-      "elo": 2422.0664619027693,
-      "wins": 64,
-      "losses": 39,
+      "elo": 2417.231342188457,
+      "wins": 65,
+      "losses": 40,
       "character": "SHEIK",
       "secondary": "SAMUS",
       "tertiary": "",
       "yesterdayElo": 2435.170248256545,
-      "eloDelta": -13.103786353775831,
+      "eloDelta": -17.938906068088272,
       "rankChange": "down"
     },
     {
@@ -184,6 +184,20 @@
       "rankChange": "none"
     },
     {
+      "tag": "ZawsonTruu",
+      "code": "DAWSON#0",
+      "rank": "Diamond 1",
+      "elo": 2042.7634709591152,
+      "wins": 13,
+      "losses": 12,
+      "character": "JIGGLYPUFF",
+      "secondary": "NESS",
+      "tertiary": "GANONDORF",
+      "yesterdayElo": 1930.5152514471706,
+      "eloDelta": 112.24821951194463,
+      "rankChange": "up"
+    },
+    {
       "tag": "Dr. Pissbucket",
       "code": "BORG#345",
       "rank": "Platinum 3",
@@ -196,20 +210,6 @@
       "yesterdayElo": 2020.2453450796088,
       "eloDelta": -53.79594341924485,
       "rankChange": "down"
-    },
-    {
-      "tag": "ZawsonTruu",
-      "code": "DAWSON#0",
-      "rank": "Platinum 3",
-      "elo": 1930.5152514471706,
-      "wins": 11,
-      "losses": 12,
-      "character": "JIGGLYPUFF",
-      "secondary": "NESS",
-      "tertiary": "GANONDORF",
-      "yesterdayElo": 1930.5152514471706,
-      "eloDelta": 0,
-      "rankChange": "none"
     },
     {
       "tag": "travy",
@@ -285,15 +285,15 @@
       "tag": "Jay Birdie",
       "code": "JAYB#135",
       "rank": "Gold 3",
-      "elo": 1719.0268532308105,
-      "wins": 51,
+      "elo": 1737.757096407211,
+      "wins": 52,
       "losses": 38,
       "character": "MARTH",
       "secondary": "FOX",
       "tertiary": "",
       "yesterdayElo": 1719.0268532308105,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": 18.730243176400563,
+      "rankChange": "up"
     },
     {
       "tag": "Granblue Player",
