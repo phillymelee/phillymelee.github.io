@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796175932132,
+  "lastUpdated": 1796177729961,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -47,15 +47,15 @@
       "tag": "MarxistxAthena",
       "code": "ATHENA#0",
       "rank": "Grandmaster",
-      "elo": 2456.285495859607,
-      "wins": 177,
+      "elo": 2471.661947588709,
+      "wins": 178,
       "losses": 62,
       "character": "JIGGLYPUFF",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2456.285495859607,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": 15.376451729101973,
+      "rankChange": "up"
     },
     {
       "tag": "Silver Will",
