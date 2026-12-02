@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796180429930,
+  "lastUpdated": 1796181329971,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -61,15 +61,15 @@
       "tag": "Silver Will",
       "code": "PORK#582",
       "rank": "Grandmaster",
-      "elo": 2417.231342188457,
-      "wins": 65,
+      "elo": 2435.6266067945594,
+      "wins": 66,
       "losses": 40,
       "character": "SHEIK",
       "secondary": "SAMUS",
       "tertiary": "",
       "yesterdayElo": 2435.170248256545,
-      "eloDelta": -17.938906068088272,
-      "rankChange": "down"
+      "eloDelta": 0.45635853801422854,
+      "rankChange": "none"
     },
     {
       "tag": "J.Grady",
@@ -156,6 +156,20 @@
       "rankChange": "none"
     },
     {
+      "tag": "ZawsonTruu",
+      "code": "DAWSON#0",
+      "rank": "Diamond 2",
+      "elo": 2075.8879407686413,
+      "wins": 14,
+      "losses": 12,
+      "character": "JIGGLYPUFF",
+      "secondary": "NESS",
+      "tertiary": "GANONDORF",
+      "yesterdayElo": 1930.5152514471706,
+      "eloDelta": 145.37268932147072,
+      "rankChange": "up"
+    },
+    {
       "tag": "Seed",
       "code": "SEED#602",
       "rank": "Diamond 1",
@@ -182,20 +196,6 @@
       "yesterdayElo": 2052.723870508289,
       "eloDelta": 0,
       "rankChange": "none"
-    },
-    {
-      "tag": "ZawsonTruu",
-      "code": "DAWSON#0",
-      "rank": "Diamond 1",
-      "elo": 2042.7634709591152,
-      "wins": 13,
-      "losses": 12,
-      "character": "JIGGLYPUFF",
-      "secondary": "NESS",
-      "tertiary": "GANONDORF",
-      "yesterdayElo": 1930.5152514471706,
-      "eloDelta": 112.24821951194463,
-      "rankChange": "up"
     },
     {
       "tag": "Dr. Pissbucket",
@@ -284,15 +284,15 @@
     {
       "tag": "Jay Birdie",
       "code": "JAYB#135",
-      "rank": "Gold 3",
-      "elo": 1737.757096407211,
-      "wins": 52,
+      "rank": "Platinum 1",
+      "elo": 1763.3946727437942,
+      "wins": 54,
       "losses": 38,
       "character": "MARTH",
       "secondary": "FOX",
       "tertiary": "",
       "yesterdayElo": 1719.0268532308105,
-      "eloDelta": 18.730243176400563,
+      "eloDelta": 44.367819512983715,
       "rankChange": "up"
     },
     {
