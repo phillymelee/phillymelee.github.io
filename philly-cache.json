@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796171430142,
+  "lastUpdated": 1796172330006,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -61,14 +61,14 @@
       "tag": "Silver Will",
       "code": "PORK#582",
       "rank": "Grandmaster",
-      "elo": 2431.939542582888,
+      "elo": 2424.5388854536177,
       "wins": 61,
-      "losses": 35,
+      "losses": 36,
       "character": "SHEIK",
       "secondary": "SAMUS",
       "tertiary": "",
       "yesterdayElo": 2435.170248256545,
-      "eloDelta": -3.230705673657212,
+      "eloDelta": -10.63136280292747,
       "rankChange": "down"
     },
     {
@@ -257,15 +257,15 @@
       "tag": "TheElectrician?",
       "code": "GLG#888",
       "rank": "Platinum 1",
-      "elo": 1817.7978018485255,
+      "elo": 1803.0406761844213,
       "wins": 149,
-      "losses": 170,
+      "losses": 171,
       "character": "YOSHI",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1817.7978018485255,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": -14.757125664104251,
+      "rankChange": "down"
     },
     {
       "tag": "Arc!",
