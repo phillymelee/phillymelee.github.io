@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796172330006,
+  "lastUpdated": 1796173230035,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -61,14 +61,14 @@
       "tag": "Silver Will",
       "code": "PORK#582",
       "rank": "Grandmaster",
-      "elo": 2424.5388854536177,
-      "wins": 61,
-      "losses": 36,
+      "elo": 2416.927425726799,
+      "wins": 62,
+      "losses": 37,
       "character": "SHEIK",
       "secondary": "SAMUS",
       "tertiary": "",
       "yesterdayElo": 2435.170248256545,
-      "eloDelta": -10.63136280292747,
+      "eloDelta": -18.242822529746263,
       "rankChange": "down"
     },
     {
@@ -366,6 +366,20 @@
       "rankChange": "none"
     },
     {
+      "tag": "Kirar",
+      "code": "CHMA#229",
+      "rank": "Silver 3",
+      "elo": 1367.4513986431396,
+      "wins": 23,
+      "losses": 20,
+      "character": "KIRBY",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1349.3634503670642,
+      "eloDelta": 18.087948276075394,
+      "rankChange": "up"
+    },
+    {
       "tag": "maebi",
       "code": "MAYB#108",
       "rank": "Silver 3",
@@ -376,20 +390,6 @@
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1366.4882534051453,
-      "eloDelta": 0,
-      "rankChange": "none"
-    },
-    {
-      "tag": "Kirar",
-      "code": "CHMA#229",
-      "rank": "Silver 3",
-      "elo": 1349.3634503670642,
-      "wins": 22,
-      "losses": 20,
-      "character": "KIRBY",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1349.3634503670642,
       "eloDelta": 0,
       "rankChange": "none"
     },
