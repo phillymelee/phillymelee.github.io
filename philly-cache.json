@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796182230509,
+  "lastUpdated": 1796329797945,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -33,15 +33,15 @@
       "tag": "Sabrina Conrad",
       "code": "LYNX#718",
       "rank": "Grandmaster",
-      "elo": 2513.317213760002,
-      "wins": 79,
+      "elo": 2523.984094747917,
+      "wins": 87,
       "losses": 18,
       "character": "MARTH",
       "secondary": "CAPTAIN_FALCON",
       "tertiary": "FOX",
       "yesterdayElo": 2513.317213760002,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": 10.666880987915192,
+      "rankChange": "up"
     },
     {
       "tag": "MarxistxAthena",
@@ -257,14 +257,14 @@
       "tag": "TheElectrician?",
       "code": "GLG#888",
       "rank": "Platinum 1",
-      "elo": 1803.0406761844213,
-      "wins": 149,
-      "losses": 171,
+      "elo": 1792.7904766913455,
+      "wins": 150,
+      "losses": 173,
       "character": "YOSHI",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1817.7978018485255,
-      "eloDelta": -14.757125664104251,
+      "eloDelta": -25.00732515718005,
       "rankChange": "down"
     },
     {
@@ -285,15 +285,15 @@
       "tag": "Jay Birdie",
       "code": "JAYB#135",
       "rank": "Gold 3",
-      "elo": 1745.8328889084887,
-      "wins": 54,
-      "losses": 39,
+      "elo": 1714.001890339861,
+      "wins": 56,
+      "losses": 43,
       "character": "MARTH",
       "secondary": "FOX",
-      "tertiary": "",
+      "tertiary": "PIKACHU",
       "yesterdayElo": 1719.0268532308105,
-      "eloDelta": 26.80603567767821,
-      "rankChange": "up"
+      "eloDelta": -5.02496289094961,
+      "rankChange": "down"
     },
     {
       "tag": "Granblue Player",
@@ -425,15 +425,15 @@
       "tag": "Tortuga (NERD)",
       "code": "TREE#521",
       "rank": "Silver 2",
-      "elo": 1276.9807021985948,
-      "wins": 17,
-      "losses": 19,
+      "elo": 1250.083447395323,
+      "wins": 21,
+      "losses": 24,
       "character": "MARTH",
       "secondary": "FOX",
       "tertiary": "CAPTAIN_FALCON",
       "yesterdayElo": 1276.9807021985948,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": -26.897254803271835,
+      "rankChange": "down"
     }
   ]
 }
