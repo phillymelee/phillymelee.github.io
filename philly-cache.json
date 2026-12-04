@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796376595546,
+  "lastUpdated": 1796409894020,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -47,15 +47,15 @@
       "tag": "Silver Will",
       "code": "PORK#582",
       "rank": "Grandmaster",
-      "elo": 2480.5468521964212,
-      "wins": 75,
+      "elo": 2498.7800003538464,
+      "wins": 77,
       "losses": 45,
       "character": "SHEIK",
       "secondary": "SAMUS",
       "tertiary": "",
       "yesterdayElo": 2480.5468521964212,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": 18.23314815742515,
+      "rankChange": "up"
     },
     {
       "tag": "MarxistxAthena",
