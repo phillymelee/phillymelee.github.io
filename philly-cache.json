@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796352293239,
+  "lastUpdated": 1796353193209,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -44,6 +44,20 @@
       "rankChange": "up"
     },
     {
+      "tag": "Silver Will",
+      "code": "PORK#582",
+      "rank": "Grandmaster",
+      "elo": 2473.1092296660713,
+      "wins": 74,
+      "losses": 45,
+      "character": "SHEIK",
+      "secondary": "SAMUS",
+      "tertiary": "",
+      "yesterdayElo": 2435.170248256545,
+      "eloDelta": 37.93898140952615,
+      "rankChange": "up"
+    },
+    {
       "tag": "MarxistxAthena",
       "code": "ATHENA#0",
       "rank": "Grandmaster",
@@ -55,20 +69,6 @@
       "tertiary": "",
       "yesterdayElo": 2456.285495859607,
       "eloDelta": 15.376451729101973,
-      "rankChange": "up"
-    },
-    {
-      "tag": "Silver Will",
-      "code": "PORK#582",
-      "rank": "Grandmaster",
-      "elo": 2455.7076030426642,
-      "wins": 73,
-      "losses": 45,
-      "character": "SHEIK",
-      "secondary": "SAMUS",
-      "tertiary": "",
-      "yesterdayElo": 2435.170248256545,
-      "eloDelta": 20.537354786119067,
       "rankChange": "up"
     },
     {
@@ -285,14 +285,14 @@
       "tag": "Jay Birdie",
       "code": "JAYB#135",
       "rank": "Gold 3",
-      "elo": 1740.9086600197627,
+      "elo": 1731.152748377237,
       "wins": 60,
-      "losses": 46,
+      "losses": 47,
       "character": "MARTH",
       "secondary": "FOX",
       "tertiary": "PIKACHU",
       "yesterdayElo": 1719.0268532308105,
-      "eloDelta": 21.88180678895219,
+      "eloDelta": 12.125895146426501,
       "rankChange": "up"
     },
     {
