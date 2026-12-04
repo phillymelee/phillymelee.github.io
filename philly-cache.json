@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796414394220,
+  "lastUpdated": 1796423394392,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -243,15 +243,15 @@
       "tag": "the giggler.",
       "code": "SWAG#128",
       "rank": "Platinum 2",
-      "elo": 1845.0386694561034,
-      "wins": 77,
+      "elo": 1860.611540314739,
+      "wins": 78,
       "losses": 79,
       "character": "FOX",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1845.0386694561034,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": 15.572870858635497,
+      "rankChange": "up"
     },
     {
       "tag": "TheElectrician?",
