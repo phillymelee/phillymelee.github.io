@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796442294583,
+  "lastUpdated": 1796449496504,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -383,15 +383,15 @@
       "tag": "maebi",
       "code": "MAYB#108",
       "rank": "Silver 3",
-      "elo": 1366.4882534051453,
-      "wins": 28,
-      "losses": 37,
+      "elo": 1360.300745570609,
+      "wins": 29,
+      "losses": 38,
       "character": "PEACH",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1366.4882534051453,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": -6.187507834536291,
+      "rankChange": "down"
     },
     {
       "tag": "phillyhoops",
