@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796534998622,
+  "lastUpdated": 1796535898239,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -47,14 +47,14 @@
       "tag": "MarxistxAthena",
       "code": "ATHENA#0",
       "rank": "Grandmaster",
-      "elo": 2500.2594369213416,
-      "wins": 183,
-      "losses": 64,
+      "elo": 2493.239452913226,
+      "wins": 184,
+      "losses": 65,
       "character": "JIGGLYPUFF",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2464.1014766799162,
-      "eloDelta": 36.15796024142537,
+      "eloDelta": 29.137976233309928,
       "rankChange": "up"
     },
     {
@@ -340,16 +340,16 @@
     {
       "tag": "DestinyOfMarge",
       "code": "SLAP#325",
-      "rank": "Gold 1",
-      "elo": 1518.761485874992,
-      "wins": 12,
+      "rank": "Gold 2",
+      "elo": 1567.0261534881338,
+      "wins": 14,
       "losses": 8,
       "character": "MARTH",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1518.761485874992,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": 48.26466761314168,
+      "rankChange": "up"
     },
     {
       "tag": "Bair Trap",
