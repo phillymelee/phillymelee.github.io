@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796585402327,
+  "lastUpdated": 1796586302212,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -366,6 +366,20 @@
       "rankChange": "none"
     },
     {
+      "tag": "turnip tamantha",
+      "code": "MAYB#108",
+      "rank": "Silver 3",
+      "elo": 1376.4660818913446,
+      "wins": 32,
+      "losses": 40,
+      "character": "PEACH",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1360.300745570609,
+      "eloDelta": 16.165336320735605,
+      "rankChange": "up"
+    },
+    {
       "tag": "Kirar",
       "code": "CHMA#229",
       "rank": "Silver 3",
@@ -378,20 +392,6 @@
       "yesterdayElo": 1367.4513986431396,
       "eloDelta": 0,
       "rankChange": "none"
-    },
-    {
-      "tag": "turnip tamantha",
-      "code": "MAYB#108",
-      "rank": "Silver 3",
-      "elo": 1365.8297668036596,
-      "wins": 31,
-      "losses": 40,
-      "character": "PEACH",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1360.300745570609,
-      "eloDelta": 5.529021233050571,
-      "rankChange": "up"
     },
     {
       "tag": "phillyhoops",
