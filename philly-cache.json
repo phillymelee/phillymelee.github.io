@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796584496921,
+  "lastUpdated": 1796585402327,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -383,15 +383,15 @@
       "tag": "turnip tamantha",
       "code": "MAYB#108",
       "rank": "Silver 3",
-      "elo": 1336.189251016268,
-      "wins": 29,
+      "elo": 1365.8297668036596,
+      "wins": 31,
       "losses": 40,
       "character": "PEACH",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1360.300745570609,
-      "eloDelta": -24.111494554341107,
-      "rankChange": "down"
+      "eloDelta": 5.529021233050571,
+      "rankChange": "up"
     },
     {
       "tag": "phillyhoops",
