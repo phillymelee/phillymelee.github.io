@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796662740491,
+  "lastUpdated": 1796664540560,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -369,15 +369,15 @@
       "tag": "baby cortisol",
       "code": "MAYB#108",
       "rank": "Silver 3",
-      "elo": 1390.9545831509984,
-      "wins": 34,
-      "losses": 41,
+      "elo": 1399.4656095097182,
+      "wins": 35,
+      "losses": 42,
       "character": "PEACH",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1390.9545831509984,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": 8.511026358719846,
+      "rankChange": "up"
     },
     {
       "tag": "Kirar",
