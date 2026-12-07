@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796615939727,
+  "lastUpdated": 1796616839688,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -47,28 +47,28 @@
       "tag": "MarxistxAthena",
       "code": "ATHENA#0",
       "rank": "Grandmaster",
-      "elo": 2487.243817076671,
-      "wins": 185,
+      "elo": 2503.0736422979553,
+      "wins": 187,
       "losses": 66,
       "character": "JIGGLYPUFF",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2504.797823913953,
-      "eloDelta": -17.55400683728203,
+      "eloDelta": -1.7241816159976224,
       "rankChange": "down"
     },
     {
       "tag": "Silver Will",
       "code": "PORK#582",
       "rank": "Grandmaster",
-      "elo": 2475.9972541004454,
+      "elo": 2461.570423782108,
       "wins": 79,
-      "losses": 47,
+      "losses": 48,
       "character": "SHEIK",
       "secondary": "SAMUS",
       "tertiary": "",
       "yesterdayElo": 2481.1546726899915,
-      "eloDelta": -5.157418589546069,
+      "eloDelta": -19.584248907883648,
       "rankChange": "down"
     },
     {
