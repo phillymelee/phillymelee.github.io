@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796586302212,
+  "lastUpdated": 1796611439726,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -397,15 +397,15 @@
       "tag": "phillyhoops",
       "code": "PHL#712",
       "rank": "Silver 2",
-      "elo": 1304.2902440979958,
+      "elo": 1284.0363116508272,
       "wins": 2,
-      "losses": 5,
+      "losses": 6,
       "character": "MARTH",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1304.2902440979958,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": -20.25393244716861,
+      "rankChange": "down"
     },
     {
       "tag": "Skypiea",
