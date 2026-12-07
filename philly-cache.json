@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796665440660,
+  "lastUpdated": 1796666340552,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -352,6 +352,20 @@
       "rankChange": "none"
     },
     {
+      "tag": "baby cortisol",
+      "code": "MAYB#108",
+      "rank": "Gold 1",
+      "elo": 1464.2125971594867,
+      "wins": 38,
+      "losses": 42,
+      "character": "PEACH",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1390.9545831509984,
+      "eloDelta": 73.25801400848832,
+      "rankChange": "up"
+    },
+    {
       "tag": "Bair Trap",
       "code": "SHA#834",
       "rank": "Gold 1",
@@ -364,20 +378,6 @@
       "yesterdayElo": 1451.591331771751,
       "eloDelta": 0,
       "rankChange": "none"
-    },
-    {
-      "tag": "baby cortisol",
-      "code": "MAYB#108",
-      "rank": "Gold 1",
-      "elo": 1440.7210920050102,
-      "wins": 37,
-      "losses": 42,
-      "character": "PEACH",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1390.9545831509984,
-      "eloDelta": 49.76650885401182,
-      "rankChange": "up"
     },
     {
       "tag": "Kirar",
