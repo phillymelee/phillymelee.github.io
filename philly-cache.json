@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796698741077,
+  "lastUpdated": 1796699642990,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -296,20 +296,6 @@
       "rankChange": "none"
     },
     {
-      "tag": "Bair Trap",
-      "code": "SHA#834",
-      "rank": "Gold 3",
-      "elo": 1687.5211909201175,
-      "wins": 6,
-      "losses": 3,
-      "character": "SHEIK",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1451.591331771751,
-      "eloDelta": 235.92985914836663,
-      "rankChange": "up"
-    },
-    {
       "tag": "Granblue Player",
       "code": "RAGN#406",
       "rank": "Gold 3",
@@ -336,6 +322,20 @@
       "yesterdayElo": 1675.1150903087046,
       "eloDelta": 0,
       "rankChange": "none"
+    },
+    {
+      "tag": "Bair Trap",
+      "code": "SHA#834",
+      "rank": "Gold 2",
+      "elo": 1651.5850671052171,
+      "wins": 6,
+      "losses": 4,
+      "character": "SHEIK",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1451.591331771751,
+      "eloDelta": 199.99373533346625,
+      "rankChange": "up"
     },
     {
       "tag": "mage",
