@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796702341055,
+  "lastUpdated": 1796703241084,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -268,6 +268,20 @@
       "rankChange": "down"
     },
     {
+      "tag": "Bair Trap",
+      "code": "SHA#834",
+      "rank": "Platinum 1",
+      "elo": 1781.3740003698372,
+      "wins": 10,
+      "losses": 7,
+      "character": "SHEIK",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1451.591331771751,
+      "eloDelta": 329.7826685980863,
+      "rankChange": "up"
+    },
+    {
       "tag": "Arc!",
       "code": "LUNA#660",
       "rank": "Platinum 1",
@@ -308,20 +322,6 @@
       "yesterdayElo": 1681.7200670054285,
       "eloDelta": 0,
       "rankChange": "none"
-    },
-    {
-      "tag": "Bair Trap",
-      "code": "SHA#834",
-      "rank": "Gold 3",
-      "elo": 1676.0272097631046,
-      "wins": 8,
-      "losses": 7,
-      "character": "SHEIK",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1451.591331771751,
-      "eloDelta": 224.43587799135366,
-      "rankChange": "up"
     },
     {
       "tag": "Jeandolla",
