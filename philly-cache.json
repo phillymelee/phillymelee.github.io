@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796703241084,
+  "lastUpdated": 1796704141040,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -103,14 +103,14 @@
       "tag": "J.Grady",
       "code": "ALPR#942",
       "rank": "Grandmaster",
-      "elo": 2294.44043093672,
+      "elo": 2285.9237741359784,
       "wins": 186,
-      "losses": 84,
+      "losses": 85,
       "character": "FALCO",
       "secondary": "FOX",
       "tertiary": "",
       "yesterdayElo": 2353.320282197324,
-      "eloDelta": -58.87985126060403,
+      "eloDelta": -67.39650806134568,
       "rankChange": "down"
     },
     {
@@ -296,6 +296,20 @@
       "rankChange": "none"
     },
     {
+      "tag": "Jeandolla",
+      "code": "JEAN#0",
+      "rank": "Platinum 1",
+      "elo": 1754.6386900742853,
+      "wins": 6,
+      "losses": 5,
+      "character": "ICE_CLIMBERS",
+      "secondary": "CAPTAIN_FALCON",
+      "tertiary": "FALCO",
+      "yesterdayElo": 1675.1150903087046,
+      "eloDelta": 79.52359976558068,
+      "rankChange": "up"
+    },
+    {
       "tag": "Jay Birdie",
       "code": "JAYB#135",
       "rank": "Gold 3",
@@ -320,20 +334,6 @@
       "secondary": "MARTH",
       "tertiary": "SHEIK",
       "yesterdayElo": 1681.7200670054285,
-      "eloDelta": 0,
-      "rankChange": "none"
-    },
-    {
-      "tag": "Jeandolla",
-      "code": "JEAN#0",
-      "rank": "Gold 3",
-      "elo": 1675.1150903087046,
-      "wins": 5,
-      "losses": 5,
-      "character": "ICE_CLIMBERS",
-      "secondary": "CAPTAIN_FALCON",
-      "tertiary": "FALCO",
-      "yesterdayElo": 1675.1150903087046,
       "eloDelta": 0,
       "rankChange": "none"
     },
