@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796699642990,
+  "lastUpdated": 1796700541152,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -75,15 +75,15 @@
       "tag": "J.Grady",
       "code": "ALPR#942",
       "rank": "Grandmaster",
-      "elo": 2353.320282197324,
+      "elo": 2333.0660674798987,
       "wins": 186,
-      "losses": 80,
+      "losses": 81,
       "character": "FALCO",
       "secondary": "FOX",
       "tertiary": "",
       "yesterdayElo": 2353.320282197324,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": -20.254214717425384,
+      "rankChange": "down"
     },
     {
       "tag": "Mr. Grabs",
@@ -324,20 +324,6 @@
       "rankChange": "none"
     },
     {
-      "tag": "Bair Trap",
-      "code": "SHA#834",
-      "rank": "Gold 2",
-      "elo": 1651.5850671052171,
-      "wins": 6,
-      "losses": 4,
-      "character": "SHEIK",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1451.591331771751,
-      "eloDelta": 199.99373533346625,
-      "rankChange": "up"
-    },
-    {
       "tag": "mage",
       "code": "MAGE#880",
       "rank": "Gold 2",
@@ -350,6 +336,20 @@
       "yesterdayElo": 1640.2931790911896,
       "eloDelta": 0,
       "rankChange": "none"
+    },
+    {
+      "tag": "Bair Trap",
+      "code": "SHA#834",
+      "rank": "Gold 2",
+      "elo": 1614.2642611753386,
+      "wins": 6,
+      "losses": 6,
+      "character": "SHEIK",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1451.591331771751,
+      "eloDelta": 162.67292940358766,
+      "rankChange": "up"
     },
     {
       "tag": "fart finder",
