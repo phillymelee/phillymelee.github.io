@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796705941069,
+  "lastUpdated": 1796706841248,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -86,6 +86,20 @@
       "rankChange": "none"
     },
     {
+      "tag": "J.Grady",
+      "code": "ALPR#942",
+      "rank": "Grandmaster",
+      "elo": 2322.1262970847706,
+      "wins": 191,
+      "losses": 86,
+      "character": "FALCO",
+      "secondary": "FOX",
+      "tertiary": "",
+      "yesterdayElo": 2353.320282197324,
+      "eloDelta": -31.19398511255349,
+      "rankChange": "down"
+    },
+    {
       "tag": "bearo",
       "code": "BEAR#192",
       "rank": "Master 2",
@@ -98,20 +112,6 @@
       "yesterdayElo": 2279.680988554962,
       "eloDelta": 20.098345351184435,
       "rankChange": "up"
-    },
-    {
-      "tag": "J.Grady",
-      "code": "ALPR#942",
-      "rank": "Grandmaster",
-      "elo": 2297.5123932436622,
-      "wins": 189,
-      "losses": 86,
-      "character": "FALCO",
-      "secondary": "FOX",
-      "tertiary": "",
-      "yesterdayElo": 2353.320282197324,
-      "eloDelta": -55.80788895366186,
-      "rankChange": "down"
     },
     {
       "tag": "HappyFriendFall",
