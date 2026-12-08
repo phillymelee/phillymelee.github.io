@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796701441047,
+  "lastUpdated": 1796702341055,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -86,20 +86,6 @@
       "rankChange": "none"
     },
     {
-      "tag": "J.Grady",
-      "code": "ALPR#942",
-      "rank": "Grandmaster",
-      "elo": 2313.3450926334945,
-      "wins": 186,
-      "losses": 83,
-      "character": "FALCO",
-      "secondary": "FOX",
-      "tertiary": "",
-      "yesterdayElo": 2353.320282197324,
-      "eloDelta": -39.975189563829645,
-      "rankChange": "down"
-    },
-    {
       "tag": "bearo",
       "code": "BEAR#192",
       "rank": "Master 2",
@@ -112,6 +98,20 @@
       "yesterdayElo": 2279.680988554962,
       "eloDelta": 20.098345351184435,
       "rankChange": "up"
+    },
+    {
+      "tag": "J.Grady",
+      "code": "ALPR#942",
+      "rank": "Grandmaster",
+      "elo": 2294.44043093672,
+      "wins": 186,
+      "losses": 84,
+      "character": "FALCO",
+      "secondary": "FOX",
+      "tertiary": "",
+      "yesterdayElo": 2353.320282197324,
+      "eloDelta": -58.87985126060403,
+      "rankChange": "down"
     },
     {
       "tag": "HappyFriendFall",
@@ -310,6 +310,20 @@
       "rankChange": "none"
     },
     {
+      "tag": "Bair Trap",
+      "code": "SHA#834",
+      "rank": "Gold 3",
+      "elo": 1676.0272097631046,
+      "wins": 8,
+      "losses": 7,
+      "character": "SHEIK",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1451.591331771751,
+      "eloDelta": 224.43587799135366,
+      "rankChange": "up"
+    },
+    {
       "tag": "Jeandolla",
       "code": "JEAN#0",
       "rank": "Gold 3",
@@ -322,20 +336,6 @@
       "yesterdayElo": 1675.1150903087046,
       "eloDelta": 0,
       "rankChange": "none"
-    },
-    {
-      "tag": "Bair Trap",
-      "code": "SHA#834",
-      "rank": "Gold 3",
-      "elo": 1662.1369142466365,
-      "wins": 7,
-      "losses": 6,
-      "character": "SHEIK",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1451.591331771751,
-      "eloDelta": 210.54558247488558,
-      "rankChange": "up"
     },
     {
       "tag": "mage",
