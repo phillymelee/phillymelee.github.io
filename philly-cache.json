@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796759941968,
+  "lastUpdated": 1796760841974,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -355,15 +355,15 @@
       "tag": "fart finder",
       "code": "SLAP#325",
       "rank": "Gold 2",
-      "elo": 1631.0687117389587,
+      "elo": 1608.5357735389628,
       "wins": 17,
-      "losses": 8,
+      "losses": 9,
       "character": "MARTH",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1626.0518515207991,
-      "eloDelta": 5.016860218159536,
-      "rankChange": "up"
+      "eloDelta": -17.51607798183636,
+      "rankChange": "down"
     },
     {
       "tag": "turnip tamantha",
