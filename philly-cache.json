@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796696943011,
+  "lastUpdated": 1796697840912,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -338,6 +338,20 @@
       "rankChange": "none"
     },
     {
+      "tag": "Bair Trap",
+      "code": "SHA#834",
+      "rank": "Gold 2",
+      "elo": 1594.806217952967,
+      "wins": 5,
+      "losses": 3,
+      "character": "SHEIK",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1451.591331771751,
+      "eloDelta": 143.21488618121612,
+      "rankChange": "up"
+    },
+    {
       "tag": "fart finder",
       "code": "SLAP#325",
       "rank": "Gold 2",
@@ -350,20 +364,6 @@
       "yesterdayElo": 1567.0261534881338,
       "eloDelta": 0,
       "rankChange": "none"
-    },
-    {
-      "tag": "Bair Trap",
-      "code": "SHA#834",
-      "rank": "Gold 2",
-      "elo": 1550.5833276590658,
-      "wins": 4,
-      "losses": 2,
-      "character": "SHEIK",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1451.591331771751,
-      "eloDelta": 98.99199588731494,
-      "rankChange": "up"
     },
     {
       "tag": "turnip tamantha",
