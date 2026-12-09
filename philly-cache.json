@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796859843547,
+  "lastUpdated": 1796860743473,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -117,14 +117,14 @@
       "tag": "J.Grady",
       "code": "ALPR#942",
       "rank": "Master 2",
-      "elo": 2296.259802055264,
-      "wins": 224,
-      "losses": 102,
+      "elo": 2298.2220373551027,
+      "wins": 225,
+      "losses": 103,
       "character": "FALCO",
       "secondary": "FOX",
       "tertiary": "",
       "yesterdayElo": 2319.5852638837882,
-      "eloDelta": -23.325461828524112,
+      "eloDelta": -21.363226528685573,
       "rankChange": "down"
     },
     {
@@ -425,15 +425,15 @@
       "tag": "Tortuga (NERD)",
       "code": "TREE#521",
       "rank": "Silver 2",
-      "elo": 1250.083447395323,
-      "wins": 21,
+      "elo": 1267.1628776725051,
+      "wins": 22,
       "losses": 24,
       "character": "MARTH",
       "secondary": "FOX",
       "tertiary": "CAPTAIN_FALCON",
       "yesterdayElo": 1250.083447395323,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": 17.079430277182155,
+      "rankChange": "up"
     }
   ]
 }
