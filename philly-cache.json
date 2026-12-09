@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796816642770,
+  "lastUpdated": 1796838243294,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -117,15 +117,15 @@
       "tag": "HappyFriendFall",
       "code": "AXIS#944",
       "rank": "Master 1",
-      "elo": 2220.7982474696473,
-      "wins": 16,
+      "elo": 2245.0671641340878,
+      "wins": 17,
       "losses": 7,
       "character": "MARTH",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2220.7982474696473,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": 24.26891666444044,
+      "rankChange": "up"
     },
     {
       "tag": "no homie stocks",
