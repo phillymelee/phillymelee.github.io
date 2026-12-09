@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796842743514,
+  "lastUpdated": 1796843644368,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -116,15 +116,15 @@
     {
       "tag": "HappyFriendFall",
       "code": "AXIS#944",
-      "rank": "Master 1",
-      "elo": 2273.1776289304034,
-      "wins": 19,
-      "losses": 9,
+      "rank": "Master 2",
+      "elo": 2280.413567480581,
+      "wins": 20,
+      "losses": 10,
       "character": "MARTH",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2220.7982474696473,
-      "eloDelta": 52.37938146075612,
+      "eloDelta": 59.61532001093383,
       "rankChange": "up"
     },
     {
