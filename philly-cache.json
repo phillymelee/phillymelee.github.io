@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796790544450,
+  "lastUpdated": 1796791442485,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -61,15 +61,15 @@
       "tag": "Silver Will",
       "code": "PORK#582",
       "rank": "Grandmaster",
-      "elo": 2453.0969658477607,
-      "wins": 80,
+      "elo": 2471.681734935166,
+      "wins": 81,
       "losses": 49,
       "character": "SHEIK",
       "secondary": "SAMUS",
       "tertiary": "",
       "yesterdayElo": 2461.570423782108,
-      "eloDelta": -8.473457934347152,
-      "rankChange": "down"
+      "eloDelta": 10.111311153058068,
+      "rankChange": "up"
     },
     {
       "tag": "Mr. Grabs",
@@ -198,6 +198,20 @@
       "rankChange": "none"
     },
     {
+      "tag": "Bair Trap",
+      "code": "SHA#834",
+      "rank": "Platinum 3",
+      "elo": 1972.3291855945422,
+      "wins": 21,
+      "losses": 14,
+      "character": "SHEIK",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1781.3740003698372,
+      "eloDelta": 190.95518522470502,
+      "rankChange": "up"
+    },
+    {
       "tag": "Dr. Pissbucket",
       "code": "BORG#345",
       "rank": "Platinum 3",
@@ -210,20 +224,6 @@
       "yesterdayElo": 1966.449401660364,
       "eloDelta": 0,
       "rankChange": "none"
-    },
-    {
-      "tag": "Bair Trap",
-      "code": "SHA#834",
-      "rank": "Platinum 3",
-      "elo": 1940.9097996257267,
-      "wins": 20,
-      "losses": 14,
-      "character": "SHEIK",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1781.3740003698372,
-      "eloDelta": 159.53579925588951,
-      "rankChange": "up"
     },
     {
       "tag": "travy",
