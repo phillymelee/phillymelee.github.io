@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796785144912,
+  "lastUpdated": 1796786044684,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -256,15 +256,15 @@
     {
       "tag": "Bair Trap",
       "code": "SHA#834",
-      "rank": "Platinum 1",
-      "elo": 1839.0461912473602,
-      "wins": 14,
+      "rank": "Platinum 2",
+      "elo": 1865.5309351154187,
+      "wins": 15,
       "losses": 11,
       "character": "SHEIK",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1781.3740003698372,
-      "eloDelta": 57.67219087752301,
+      "eloDelta": 84.15693474558157,
       "rankChange": "up"
     },
     {
