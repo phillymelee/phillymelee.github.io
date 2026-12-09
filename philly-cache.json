@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796808544998,
+  "lastUpdated": 1796815742728,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -201,15 +201,15 @@
       "tag": "Bair Trap",
       "code": "SHA#834",
       "rank": "Platinum 3",
-      "elo": 1993.1496262063854,
+      "elo": 1984.6886756365275,
       "wins": 27,
-      "losses": 18,
+      "losses": 19,
       "character": "SHEIK",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1993.1496262063854,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": -8.460950569857914,
+      "rankChange": "down"
     },
     {
       "tag": "Dr. Pissbucket",
