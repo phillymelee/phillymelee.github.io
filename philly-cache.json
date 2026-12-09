@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796787844486,
+  "lastUpdated": 1796788742579,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -212,6 +212,20 @@
       "rankChange": "none"
     },
     {
+      "tag": "Bair Trap",
+      "code": "SHA#834",
+      "rank": "Platinum 2",
+      "elo": 1918.3996329551528,
+      "wins": 18,
+      "losses": 13,
+      "character": "SHEIK",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1781.3740003698372,
+      "eloDelta": 137.02563258531563,
+      "rankChange": "up"
+    },
+    {
       "tag": "travy",
       "code": "TRAVY#0",
       "rank": "Platinum 2",
@@ -252,20 +266,6 @@
       "yesterdayElo": 1872.64933646907,
       "eloDelta": 0,
       "rankChange": "none"
-    },
-    {
-      "tag": "Bair Trap",
-      "code": "SHA#834",
-      "rank": "Platinum 2",
-      "elo": 1855.7467362701123,
-      "wins": 16,
-      "losses": 13,
-      "character": "SHEIK",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1781.3740003698372,
-      "eloDelta": 74.37273590027507,
-      "rankChange": "up"
     },
     {
       "tag": "TheElectrician?",
