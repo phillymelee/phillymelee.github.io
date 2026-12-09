@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796782444409,
+  "lastUpdated": 1796783344632,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -254,6 +254,20 @@
       "rankChange": "none"
     },
     {
+      "tag": "Bair Trap",
+      "code": "SHA#834",
+      "rank": "Platinum 1",
+      "elo": 1809.8968021564672,
+      "wins": 12,
+      "losses": 9,
+      "character": "SHEIK",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1781.3740003698372,
+      "eloDelta": 28.522801786629998,
+      "rankChange": "up"
+    },
+    {
       "tag": "TheElectrician?",
       "code": "GLG#888",
       "rank": "Platinum 1",
@@ -266,20 +280,6 @@
       "yesterdayElo": 1783.8929428452907,
       "eloDelta": 0,
       "rankChange": "none"
-    },
-    {
-      "tag": "Bair Trap",
-      "code": "SHA#834",
-      "rank": "Platinum 1",
-      "elo": 1773.725527985172,
-      "wins": 11,
-      "losses": 9,
-      "character": "SHEIK",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1781.3740003698372,
-      "eloDelta": -7.648472384665183,
-      "rankChange": "down"
     },
     {
       "tag": "the keys",
