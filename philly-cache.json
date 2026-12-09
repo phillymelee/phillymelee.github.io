@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796792342610,
+  "lastUpdated": 1796793242504,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -61,15 +61,15 @@
       "tag": "Silver Will",
       "code": "PORK#582",
       "rank": "Grandmaster",
-      "elo": 2473.4808701880593,
+      "elo": 2460.9029997562225,
       "wins": 82,
-      "losses": 49,
+      "losses": 50,
       "character": "SHEIK",
       "secondary": "SAMUS",
       "tertiary": "",
       "yesterdayElo": 2461.570423782108,
-      "eloDelta": 11.910446405951461,
-      "rankChange": "up"
+      "eloDelta": -0.6674240258853388,
+      "rankChange": "down"
     },
     {
       "tag": "Mr. Grabs",
