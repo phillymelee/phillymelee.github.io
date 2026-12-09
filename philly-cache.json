@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796855343482,
+  "lastUpdated": 1796856243328,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -100,6 +100,20 @@
       "rankChange": "none"
     },
     {
+      "tag": "J.Grady",
+      "code": "ALPR#942",
+      "rank": "Master 2",
+      "elo": 2308.1402867096085,
+      "wins": 221,
+      "losses": 99,
+      "character": "FALCO",
+      "secondary": "FOX",
+      "tertiary": "",
+      "yesterdayElo": 2319.5852638837882,
+      "eloDelta": -11.444977174179712,
+      "rankChange": "down"
+    },
+    {
       "tag": "bearo",
       "code": "BEAR#192",
       "rank": "Master 2",
@@ -112,20 +126,6 @@
       "yesterdayElo": 2299.7793339061463,
       "eloDelta": 0,
       "rankChange": "none"
-    },
-    {
-      "tag": "J.Grady",
-      "code": "ALPR#942",
-      "rank": "Master 2",
-      "elo": 2292.9448409932156,
-      "wins": 220,
-      "losses": 99,
-      "character": "FALCO",
-      "secondary": "FOX",
-      "tertiary": "",
-      "yesterdayElo": 2319.5852638837882,
-      "eloDelta": -26.64042289057261,
-      "rankChange": "down"
     },
     {
       "tag": "no homie stocks",
@@ -282,7 +282,7 @@
       "rankChange": "none"
     },
     {
-      "tag": "the keys",
+      "tag": "レuna",
       "code": "LUNA#660",
       "rank": "Platinum 1",
       "elo": 1768.147734240678,
