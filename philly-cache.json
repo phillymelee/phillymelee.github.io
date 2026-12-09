@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796843644368,
+  "lastUpdated": 1796844543303,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -116,15 +116,15 @@
     {
       "tag": "HappyFriendFall",
       "code": "AXIS#944",
-      "rank": "Master 2",
-      "elo": 2280.413567480581,
+      "rank": "Master 1",
+      "elo": 2274.120092623798,
       "wins": 20,
-      "losses": 10,
+      "losses": 11,
       "character": "MARTH",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2220.7982474696473,
-      "eloDelta": 59.61532001093383,
+      "eloDelta": 53.32184515415065,
       "rankChange": "up"
     },
     {
@@ -355,15 +355,15 @@
       "tag": "fart finder",
       "code": "SLAP#325",
       "rank": "Gold 2",
-      "elo": 1551.1494722616835,
-      "wins": 18,
+      "elo": 1569.4541500100793,
+      "wins": 19,
       "losses": 12,
       "character": "MARTH",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1551.1494722616835,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": 18.30467774839576,
+      "rankChange": "up"
     },
     {
       "tag": "turnip tamantha",
