@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796799542787,
+  "lastUpdated": 1796800442670,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -198,6 +198,20 @@
       "rankChange": "none"
     },
     {
+      "tag": "Bair Trap",
+      "code": "SHA#834",
+      "rank": "Platinum 3",
+      "elo": 2002.2029174724746,
+      "wins": 25,
+      "losses": 16,
+      "character": "SHEIK",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1781.3740003698372,
+      "eloDelta": 220.82891710263743,
+      "rankChange": "up"
+    },
+    {
       "tag": "Dr. Pissbucket",
       "code": "BORG#345",
       "rank": "Platinum 3",
@@ -210,20 +224,6 @@
       "yesterdayElo": 1966.449401660364,
       "eloDelta": 0,
       "rankChange": "none"
-    },
-    {
-      "tag": "Bair Trap",
-      "code": "SHA#834",
-      "rank": "Platinum 3",
-      "elo": 1965.050010955822,
-      "wins": 23,
-      "losses": 16,
-      "character": "SHEIK",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1781.3740003698372,
-      "eloDelta": 183.67601058598484,
-      "rankChange": "up"
     },
     {
       "tag": "travy",
