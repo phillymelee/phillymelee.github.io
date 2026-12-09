@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796858043439,
+  "lastUpdated": 1796858943420,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -100,20 +100,6 @@
       "rankChange": "none"
     },
     {
-      "tag": "J.Grady",
-      "code": "ALPR#942",
-      "rank": "Master 2",
-      "elo": 2305.6736394666686,
-      "wins": 223,
-      "losses": 100,
-      "character": "FALCO",
-      "secondary": "FOX",
-      "tertiary": "",
-      "yesterdayElo": 2319.5852638837882,
-      "eloDelta": -13.911624417119583,
-      "rankChange": "down"
-    },
-    {
       "tag": "bearo",
       "code": "BEAR#192",
       "rank": "Master 2",
@@ -126,6 +112,20 @@
       "yesterdayElo": 2299.7793339061463,
       "eloDelta": 0,
       "rankChange": "none"
+    },
+    {
+      "tag": "J.Grady",
+      "code": "ALPR#942",
+      "rank": "Master 2",
+      "elo": 2297.6301149863057,
+      "wins": 223,
+      "losses": 101,
+      "character": "FALCO",
+      "secondary": "FOX",
+      "tertiary": "",
+      "yesterdayElo": 2319.5852638837882,
+      "eloDelta": -21.95514889748256,
+      "rankChange": "down"
     },
     {
       "tag": "no homie stocks",
