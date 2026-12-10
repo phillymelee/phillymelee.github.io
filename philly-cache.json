@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796925546668,
+  "lastUpdated": 1796926446640,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -240,20 +240,6 @@
       "rankChange": "none"
     },
     {
-      "tag": "Helpless Puppy",
-      "code": "SWAG#128",
-      "rank": "Platinum 2",
-      "elo": 1894.3051593236903,
-      "wins": 85,
-      "losses": 86,
-      "character": "FOX",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1872.64933646907,
-      "eloDelta": 21.655822854620283,
-      "rankChange": "up"
-    },
-    {
       "tag": "Lamp",
       "code": "LAMP#844",
       "rank": "Platinum 2",
@@ -266,6 +252,20 @@
       "yesterdayElo": 1884.8177161651488,
       "eloDelta": 0,
       "rankChange": "none"
+    },
+    {
+      "tag": "Helpless Puppy",
+      "code": "SWAG#128",
+      "rank": "Platinum 2",
+      "elo": 1879.0689275764912,
+      "wins": 85,
+      "losses": 87,
+      "character": "FOX",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1872.64933646907,
+      "eloDelta": 6.4195911074211836,
+      "rankChange": "up"
     },
     {
       "tag": "TheElectrician?",
