@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796863445956,
+  "lastUpdated": 1796864345739,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -75,14 +75,14 @@
       "tag": "HappyFriendFall",
       "code": "AXIS#944",
       "rank": "Master 3",
-      "elo": 2391.4368380509613,
-      "wins": 26,
+      "elo": 2417.2265707346814,
+      "wins": 27,
       "losses": 12,
       "character": "MARTH",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2220.7982474696473,
-      "eloDelta": 170.63859058131402,
+      "eloDelta": 196.42832326503412,
       "rankChange": "up"
     },
     {
@@ -117,14 +117,14 @@
       "tag": "J.Grady",
       "code": "ALPR#942",
       "rank": "Master 2",
-      "elo": 2295.310263440555,
+      "elo": 2275.364481869605,
       "wins": 228,
-      "losses": 105,
+      "losses": 106,
       "character": "FALCO",
       "secondary": "FOX",
       "tertiary": "",
       "yesterdayElo": 2319.5852638837882,
-      "eloDelta": -24.27500044323324,
+      "eloDelta": -44.22078201418344,
       "rankChange": "down"
     },
     {
