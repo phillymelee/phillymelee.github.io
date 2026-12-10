@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796870645903,
+  "lastUpdated": 1796871546215,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -16,7 +16,7 @@
       "rankChange": "none"
     },
     {
-      "tag": "RanD",
+      "tag": "Keggy Breakfast",
       "code": "HOBORG#0",
       "rank": "Grandmaster",
       "elo": 2614.8617192269435,
@@ -61,15 +61,15 @@
       "tag": "Silver Will",
       "code": "PORK#582",
       "rank": "Grandmaster",
-      "elo": 2466.928917930927,
-      "wins": 89,
-      "losses": 54,
+      "elo": 2456.5175381363497,
+      "wins": 90,
+      "losses": 55,
       "character": "SHEIK",
       "secondary": "SAMUS",
       "tertiary": "",
       "yesterdayElo": 2458.573598889898,
-      "eloDelta": 8.355319041028906,
-      "rankChange": "up"
+      "eloDelta": -2.056060753548536,
+      "rankChange": "down"
     },
     {
       "tag": "HappyFriendFall",
@@ -296,6 +296,20 @@
       "rankChange": "none"
     },
     {
+      "tag": "Jay Birdie",
+      "code": "JAYB#135",
+      "rank": "Platinum 1",
+      "elo": 1758.4471329819826,
+      "wins": 66,
+      "losses": 51,
+      "character": "MARTH",
+      "secondary": "FOX",
+      "tertiary": "PIKACHU",
+      "yesterdayElo": 1734.7726834124978,
+      "eloDelta": 23.67444956948475,
+      "rankChange": "up"
+    },
+    {
       "tag": "Jeandolla",
       "code": "JEAN#0",
       "rank": "Platinum 1",
@@ -307,20 +321,6 @@
       "tertiary": "FALCO",
       "yesterdayElo": 1754.6386900742853,
       "eloDelta": 0,
-      "rankChange": "none"
-    },
-    {
-      "tag": "Jay Birdie",
-      "code": "JAYB#135",
-      "rank": "Gold 3",
-      "elo": 1734.7241054070414,
-      "wins": 64,
-      "losses": 51,
-      "character": "MARTH",
-      "secondary": "FOX",
-      "tertiary": "PIKACHU",
-      "yesterdayElo": 1734.7726834124978,
-      "eloDelta": -0.048578005456420215,
       "rankChange": "none"
     },
     {
