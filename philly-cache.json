@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796877843862,
+  "lastUpdated": 1796878745967,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -394,20 +394,6 @@
       "rankChange": "none"
     },
     {
-      "tag": "Tortuga (NERD)",
-      "code": "TREE#521",
-      "rank": "Silver 2",
-      "elo": 1309.4383233132496,
-      "wins": 27,
-      "losses": 27,
-      "character": "MARTH",
-      "secondary": "FOX",
-      "tertiary": "CAPTAIN_FALCON",
-      "yesterdayElo": 1250.083447395323,
-      "eloDelta": 59.35487591792662,
-      "rankChange": "up"
-    },
-    {
       "tag": "phillyhoops",
       "code": "PHL#712",
       "rank": "Silver 2",
@@ -434,6 +420,20 @@
       "yesterdayElo": 1281.7464113764372,
       "eloDelta": 0,
       "rankChange": "none"
+    },
+    {
+      "tag": "Tortuga (NERD)",
+      "code": "TREE#521",
+      "rank": "Silver 2",
+      "elo": 1277.1812392897468,
+      "wins": 27,
+      "losses": 29,
+      "character": "MARTH",
+      "secondary": "FOX",
+      "tertiary": "CAPTAIN_FALCON",
+      "yesterdayElo": 1250.083447395323,
+      "eloDelta": 27.097791894423835,
+      "rankChange": "up"
     }
   ]
 }
