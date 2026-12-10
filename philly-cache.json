@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796894946126,
+  "lastUpdated": 1796923746592,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -254,18 +254,18 @@
       "rankChange": "none"
     },
     {
-      "tag": "the giggler.",
+      "tag": "Helpless Puppy",
       "code": "SWAG#128",
       "rank": "Platinum 2",
-      "elo": 1872.64933646907,
+      "elo": 1869.242933045103,
       "wins": 82,
-      "losses": 84,
+      "losses": 85,
       "character": "FOX",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1872.64933646907,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": -3.406403423967049,
+      "rankChange": "down"
     },
     {
       "tag": "TheElectrician?",
