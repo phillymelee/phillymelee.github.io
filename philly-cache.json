@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796928246623,
+  "lastUpdated": 1796929146749,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -243,14 +243,14 @@
       "tag": "Helpless Puppy",
       "code": "SWAG#128",
       "rank": "Platinum 2",
-      "elo": 1898.297754898685,
-      "wins": 87,
-      "losses": 88,
+      "elo": 1904.2751525125764,
+      "wins": 88,
+      "losses": 89,
       "character": "FOX",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1872.64933646907,
-      "eloDelta": 25.64841842961505,
+      "eloDelta": 31.625816043506347,
       "rankChange": "up"
     },
     {
@@ -369,15 +369,15 @@
       "tag": "turnip tamantha",
       "code": "MAYB#108",
       "rank": "Gold 1",
-      "elo": 1464.2125971594867,
-      "wins": 38,
-      "losses": 42,
+      "elo": 1460.1238273138026,
+      "wins": 39,
+      "losses": 43,
       "character": "PEACH",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1464.2125971594867,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": -4.088769845684055,
+      "rankChange": "down"
     },
     {
       "tag": "Kirar",
