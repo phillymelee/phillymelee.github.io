@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796933646658,
+  "lastUpdated": 1796934546767,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -226,6 +226,20 @@
       "rankChange": "none"
     },
     {
+      "tag": "Helpless Puppy",
+      "code": "SWAG#128",
+      "rank": "Platinum 3",
+      "elo": 1930.7915027573981,
+      "wins": 96,
+      "losses": 92,
+      "character": "FOX",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1872.64933646907,
+      "eloDelta": 58.1421662883281,
+      "rankChange": "up"
+    },
+    {
       "tag": "travy",
       "code": "TRAVY#0",
       "rank": "Platinum 2",
@@ -238,20 +252,6 @@
       "yesterdayElo": 1909.8829933551883,
       "eloDelta": 0,
       "rankChange": "none"
-    },
-    {
-      "tag": "Helpless Puppy",
-      "code": "SWAG#128",
-      "rank": "Platinum 2",
-      "elo": 1908.4288103359427,
-      "wins": 95,
-      "losses": 92,
-      "character": "FOX",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1872.64933646907,
-      "eloDelta": 35.77947386687265,
-      "rankChange": "up"
     },
     {
       "tag": "Lamp",
