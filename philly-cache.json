@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796860743473,
+  "lastUpdated": 1796861643540,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -117,14 +117,14 @@
       "tag": "J.Grady",
       "code": "ALPR#942",
       "rank": "Master 2",
-      "elo": 2298.2220373551027,
-      "wins": 225,
-      "losses": 103,
+      "elo": 2297.7558465756506,
+      "wins": 226,
+      "losses": 104,
       "character": "FALCO",
       "secondary": "FOX",
       "tertiary": "",
       "yesterdayElo": 2319.5852638837882,
-      "eloDelta": -21.363226528685573,
+      "eloDelta": -21.829417308137636,
       "rankChange": "down"
     },
     {
@@ -394,6 +394,20 @@
       "rankChange": "none"
     },
     {
+      "tag": "Tortuga (NERD)",
+      "code": "TREE#521",
+      "rank": "Silver 2",
+      "elo": 1287.153593221076,
+      "wins": 23,
+      "losses": 24,
+      "character": "MARTH",
+      "secondary": "FOX",
+      "tertiary": "CAPTAIN_FALCON",
+      "yesterdayElo": 1250.083447395323,
+      "eloDelta": 37.070145825753116,
+      "rankChange": "up"
+    },
+    {
       "tag": "phillyhoops",
       "code": "PHL#712",
       "rank": "Silver 2",
@@ -420,20 +434,6 @@
       "yesterdayElo": 1281.7464113764372,
       "eloDelta": 0,
       "rankChange": "none"
-    },
-    {
-      "tag": "Tortuga (NERD)",
-      "code": "TREE#521",
-      "rank": "Silver 2",
-      "elo": 1267.1628776725051,
-      "wins": 22,
-      "losses": 24,
-      "character": "MARTH",
-      "secondary": "FOX",
-      "tertiary": "CAPTAIN_FALCON",
-      "yesterdayElo": 1250.083447395323,
-      "eloDelta": 17.079430277182155,
-      "rankChange": "up"
     }
   ]
 }
