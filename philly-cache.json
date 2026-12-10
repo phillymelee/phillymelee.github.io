@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796861643540,
+  "lastUpdated": 1796862543516,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -30,6 +30,20 @@
       "rankChange": "none"
     },
     {
+      "tag": "MarxistxAthena",
+      "code": "ATHENA#0",
+      "rank": "Grandmaster",
+      "elo": 2542.899246366317,
+      "wins": 191,
+      "losses": 66,
+      "character": "JIGGLYPUFF",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 2515.73572144263,
+      "eloDelta": 27.163524923686964,
+      "rankChange": "up"
+    },
+    {
       "tag": "Sabrina Conrad",
       "code": "LYNX#718",
       "rank": "Grandmaster",
@@ -44,45 +58,31 @@
       "rankChange": "none"
     },
     {
-      "tag": "MarxistxAthena",
-      "code": "ATHENA#0",
-      "rank": "Grandmaster",
-      "elo": 2515.73572144263,
-      "wins": 189,
-      "losses": 66,
-      "character": "JIGGLYPUFF",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 2515.73572144263,
-      "eloDelta": 0,
-      "rankChange": "none"
-    },
-    {
       "tag": "Silver Will",
       "code": "PORK#582",
       "rank": "Grandmaster",
-      "elo": 2458.573598889898,
+      "elo": 2447.319565509614,
       "wins": 85,
-      "losses": 52,
+      "losses": 53,
       "character": "SHEIK",
       "secondary": "SAMUS",
       "tertiary": "",
       "yesterdayElo": 2458.573598889898,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": -11.254033380284,
+      "rankChange": "down"
     },
     {
       "tag": "HappyFriendFall",
       "code": "AXIS#944",
-      "rank": "Master 2",
-      "elo": 2346.2784063364206,
-      "wins": 23,
+      "rank": "Master 3",
+      "elo": 2382.608674627852,
+      "wins": 25,
       "losses": 12,
       "character": "MARTH",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2220.7982474696473,
-      "eloDelta": 125.48015886677331,
+      "eloDelta": 161.81042715820467,
       "rankChange": "up"
     },
     {
@@ -100,6 +100,20 @@
       "rankChange": "none"
     },
     {
+      "tag": "J.Grady",
+      "code": "ALPR#942",
+      "rank": "Master 2",
+      "elo": 2320.3495497652993,
+      "wins": 228,
+      "losses": 104,
+      "character": "FALCO",
+      "secondary": "FOX",
+      "tertiary": "",
+      "yesterdayElo": 2319.5852638837882,
+      "eloDelta": 0.764285881511114,
+      "rankChange": "up"
+    },
+    {
       "tag": "bearo",
       "code": "BEAR#192",
       "rank": "Master 2",
@@ -112,20 +126,6 @@
       "yesterdayElo": 2299.7793339061463,
       "eloDelta": 0,
       "rankChange": "none"
-    },
-    {
-      "tag": "J.Grady",
-      "code": "ALPR#942",
-      "rank": "Master 2",
-      "elo": 2297.7558465756506,
-      "wins": 226,
-      "losses": 104,
-      "character": "FALCO",
-      "secondary": "FOX",
-      "tertiary": "",
-      "yesterdayElo": 2319.5852638837882,
-      "eloDelta": -21.829417308137636,
-      "rankChange": "down"
     },
     {
       "tag": "no homie stocks",
@@ -396,15 +396,15 @@
     {
       "tag": "Tortuga (NERD)",
       "code": "TREE#521",
-      "rank": "Silver 2",
-      "elo": 1287.153593221076,
-      "wins": 23,
+      "rank": "Silver 3",
+      "elo": 1336.339024595758,
+      "wins": 25,
       "losses": 24,
       "character": "MARTH",
       "secondary": "FOX",
       "tertiary": "CAPTAIN_FALCON",
       "yesterdayElo": 1250.083447395323,
-      "eloDelta": 37.070145825753116,
+      "eloDelta": 86.25557720043503,
       "rankChange": "up"
     },
     {
