@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796865243598,
+  "lastUpdated": 1796866143688,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -61,15 +61,15 @@
       "tag": "Silver Will",
       "code": "PORK#582",
       "rank": "Grandmaster",
-      "elo": 2448.149790552983,
-      "wins": 87,
+      "elo": 2466.928917930927,
+      "wins": 89,
       "losses": 54,
       "character": "SHEIK",
       "secondary": "SAMUS",
       "tertiary": "",
       "yesterdayElo": 2458.573598889898,
-      "eloDelta": -10.423808336915044,
-      "rankChange": "down"
+      "eloDelta": 8.355319041028906,
+      "rankChange": "up"
     },
     {
       "tag": "HappyFriendFall",
@@ -215,15 +215,15 @@
       "tag": "Dr. Pissbucket",
       "code": "BORG#345",
       "rank": "Platinum 3",
-      "elo": 1966.449401660364,
-      "wins": 21,
+      "elo": 1980.219642626166,
+      "wins": 22,
       "losses": 18,
       "character": "DR_MARIO",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1966.449401660364,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": 13.770240965802031,
+      "rankChange": "up"
     },
     {
       "tag": "travy",
