@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796934546767,
+  "lastUpdated": 1797102748506,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -61,15 +61,15 @@
       "tag": "Silver Will",
       "code": "PORK#582",
       "rank": "Grandmaster",
-      "elo": 2464.272066870436,
-      "wins": 98,
-      "losses": 59,
+      "elo": 2442.743059288359,
+      "wins": 110,
+      "losses": 69,
       "character": "SHEIK",
       "secondary": "SAMUS",
       "tertiary": "",
       "yesterdayElo": 2464.272066870436,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": -21.529007582077156,
+      "rankChange": "down"
     },
     {
       "tag": "HappyFriendFall",
@@ -116,16 +116,16 @@
     {
       "tag": "J.Grady",
       "code": "ALPR#942",
-      "rank": "Master 2",
-      "elo": 2275.364481869605,
-      "wins": 228,
-      "losses": 106,
+      "rank": "Master 1",
+      "elo": 2232.294599152585,
+      "wins": 240,
+      "losses": 119,
       "character": "FALCO",
       "secondary": "FOX",
       "tertiary": "",
       "yesterdayElo": 2275.364481869605,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": -43.06988271701994,
+      "rankChange": "down"
     },
     {
       "tag": "no homie stocks",
@@ -226,20 +226,6 @@
       "rankChange": "none"
     },
     {
-      "tag": "Helpless Puppy",
-      "code": "SWAG#128",
-      "rank": "Platinum 3",
-      "elo": 1930.7915027573981,
-      "wins": 96,
-      "losses": 92,
-      "character": "FOX",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1872.64933646907,
-      "eloDelta": 58.1421662883281,
-      "rankChange": "up"
-    },
-    {
       "tag": "travy",
       "code": "TRAVY#0",
       "rank": "Platinum 2",
@@ -252,6 +238,20 @@
       "yesterdayElo": 1909.8829933551883,
       "eloDelta": 0,
       "rankChange": "none"
+    },
+    {
+      "tag": "Instagram Reel",
+      "code": "SWAG#128",
+      "rank": "Platinum 2",
+      "elo": 1906.381753304237,
+      "wins": 98,
+      "losses": 95,
+      "character": "FOX",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1872.64933646907,
+      "eloDelta": 33.73241683516699,
+      "rankChange": "up"
     },
     {
       "tag": "Lamp",
@@ -268,21 +268,35 @@
       "rankChange": "none"
     },
     {
-      "tag": "TheElectrician?",
-      "code": "GLG#888",
-      "rank": "Platinum 1",
-      "elo": 1783.8929428452907,
-      "wins": 151,
-      "losses": 175,
-      "character": "YOSHI",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1783.8929428452907,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "tag": "Jeandolla",
+      "code": "JEAN#0",
+      "rank": "Platinum 2",
+      "elo": 1856.2618055728778,
+      "wins": 7,
+      "losses": 5,
+      "character": "ICE_CLIMBERS",
+      "secondary": "CAPTAIN_FALCON",
+      "tertiary": "FALCO",
+      "yesterdayElo": 1754.6386900742853,
+      "eloDelta": 101.6231154985926,
+      "rankChange": "up"
     },
     {
-      "tag": "レuna",
+      "tag": "Jay Birdie",
+      "code": "JAYB#135",
+      "rank": "Platinum 1",
+      "elo": 1792.0069331160832,
+      "wins": 69,
+      "losses": 53,
+      "character": "MARTH",
+      "secondary": "FOX",
+      "tertiary": "PIKACHU",
+      "yesterdayElo": 1745.6830264518335,
+      "eloDelta": 46.32390666424976,
+      "rankChange": "up"
+    },
+    {
+      "tag": "ゑ",
       "code": "LUNA#660",
       "rank": "Platinum 1",
       "elo": 1768.147734240678,
@@ -296,32 +310,18 @@
       "rankChange": "none"
     },
     {
-      "tag": "Jeandolla",
-      "code": "JEAN#0",
-      "rank": "Platinum 1",
-      "elo": 1754.6386900742853,
-      "wins": 6,
-      "losses": 5,
-      "character": "ICE_CLIMBERS",
-      "secondary": "CAPTAIN_FALCON",
-      "tertiary": "FALCO",
-      "yesterdayElo": 1754.6386900742853,
-      "eloDelta": 0,
-      "rankChange": "none"
-    },
-    {
-      "tag": "Jay Birdie",
-      "code": "JAYB#135",
+      "tag": "TheElectrician?",
+      "code": "GLG#888",
       "rank": "Gold 3",
-      "elo": 1745.6830264518335,
-      "wins": 66,
-      "losses": 52,
-      "character": "MARTH",
-      "secondary": "FOX",
-      "tertiary": "PIKACHU",
-      "yesterdayElo": 1745.6830264518335,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "elo": 1728.3010394341577,
+      "wins": 152,
+      "losses": 180,
+      "character": "YOSHI",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1783.8929428452907,
+      "eloDelta": -55.59190341113299,
+      "rankChange": "down"
     },
     {
       "tag": "Granblue Player",
@@ -355,28 +355,28 @@
       "tag": "fart finder",
       "code": "SLAP#325",
       "rank": "Gold 2",
-      "elo": 1573.8677081264564,
-      "wins": 22,
-      "losses": 14,
+      "elo": 1559.323632871884,
+      "wins": 24,
+      "losses": 16,
       "character": "MARTH",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1573.8677081264564,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": -14.544075254572363,
+      "rankChange": "down"
     },
     {
-      "tag": "turnip tamantha",
+      "tag": "edgeguard ellie",
       "code": "MAYB#108",
       "rank": "Gold 1",
-      "elo": 1447.2076569278404,
-      "wins": 39,
-      "losses": 44,
+      "elo": 1462.5685016589234,
+      "wins": 41,
+      "losses": 45,
       "character": "PEACH",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1464.2125971594867,
-      "eloDelta": -17.004940231646287,
+      "eloDelta": -1.6440955005632532,
       "rankChange": "down"
     },
     {
