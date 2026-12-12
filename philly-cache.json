@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797111746865,
+  "lastUpdated": 1797112645010,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -61,14 +61,14 @@
       "tag": "Silver Will",
       "code": "PORK#582",
       "rank": "Grandmaster",
-      "elo": 2426.167757055383,
-      "wins": 113,
+      "elo": 2432.454715462434,
+      "wins": 114,
       "losses": 71,
       "character": "SHEIK",
       "secondary": "SAMUS",
       "tertiary": "",
       "yesterdayElo": 2464.272066870436,
-      "eloDelta": -38.10430981505306,
+      "eloDelta": -31.817351408002196,
       "rankChange": "down"
     },
     {
@@ -313,14 +313,14 @@
       "tag": "Granblue Player",
       "code": "RAGN#406",
       "rank": "Gold 3",
-      "elo": 1734.0539505706986,
-      "wins": 9,
-      "losses": 10,
+      "elo": 1739.9849017217016,
+      "wins": 10,
+      "losses": 11,
       "character": "FALCO",
       "secondary": "MARTH",
       "tertiary": "SHEIK",
       "yesterdayElo": 1681.7200670054285,
-      "eloDelta": 52.33388356527007,
+      "eloDelta": 58.26483471627307,
       "rankChange": "up"
     },
     {
