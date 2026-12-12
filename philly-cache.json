@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797110850234,
+  "lastUpdated": 1797111746865,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -61,14 +61,14 @@
       "tag": "Silver Will",
       "code": "PORK#582",
       "rank": "Grandmaster",
-      "elo": 2420.501378878411,
-      "wins": 111,
+      "elo": 2426.167757055383,
+      "wins": 113,
       "losses": 71,
       "character": "SHEIK",
       "secondary": "SAMUS",
       "tertiary": "",
       "yesterdayElo": 2464.272066870436,
-      "eloDelta": -43.77068799202516,
+      "eloDelta": -38.10430981505306,
       "rankChange": "down"
     },
     {
@@ -310,6 +310,20 @@
       "rankChange": "none"
     },
     {
+      "tag": "Granblue Player",
+      "code": "RAGN#406",
+      "rank": "Gold 3",
+      "elo": 1734.0539505706986,
+      "wins": 9,
+      "losses": 10,
+      "character": "FALCO",
+      "secondary": "MARTH",
+      "tertiary": "SHEIK",
+      "yesterdayElo": 1681.7200670054285,
+      "eloDelta": 52.33388356527007,
+      "rankChange": "up"
+    },
+    {
       "tag": "TheElectrician?",
       "code": "GLG#888",
       "rank": "Gold 3",
@@ -322,20 +336,6 @@
       "yesterdayElo": 1783.8929428452907,
       "eloDelta": -55.59190341113299,
       "rankChange": "down"
-    },
-    {
-      "tag": "Granblue Player",
-      "code": "RAGN#406",
-      "rank": "Gold 3",
-      "elo": 1681.7200670054285,
-      "wins": 8,
-      "losses": 10,
-      "character": "FALCO",
-      "secondary": "MARTH",
-      "tertiary": "SHEIK",
-      "yesterdayElo": 1681.7200670054285,
-      "eloDelta": 0,
-      "rankChange": "none"
     },
     {
       "tag": "mage",
