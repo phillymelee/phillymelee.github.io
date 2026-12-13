@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797136046642,
+  "lastUpdated": 1797136946422,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -347,8 +347,8 @@
       "character": "MEWTWO",
       "secondary": "CAPTAIN_FALCON",
       "tertiary": "",
-      "rankChange": "new",
-      "eloDelta": 0
+      "eloDelta": 0,
+      "rankChange": "new"
     },
     {
       "tag": "mage",
