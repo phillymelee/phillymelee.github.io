@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797128847226,
+  "lastUpdated": 1797129745362,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -61,14 +61,14 @@
       "tag": "Silver Will",
       "code": "PORK#582",
       "rank": "Grandmaster",
-      "elo": 2431.6386977529246,
-      "wins": 120,
+      "elo": 2443.332237996029,
+      "wins": 122,
       "losses": 74,
       "character": "SHEIK",
       "secondary": "SAMUS",
       "tertiary": "",
       "yesterdayElo": 2464.272066870436,
-      "eloDelta": -32.63336911751139,
+      "eloDelta": -20.939828874406885,
       "rankChange": "down"
     },
     {
@@ -117,14 +117,14 @@
       "tag": "J.Grady",
       "code": "ALPR#942",
       "rank": "Master 1",
-      "elo": 2232.294599152585,
+      "elo": 2224.987540176792,
       "wins": 240,
-      "losses": 119,
+      "losses": 120,
       "character": "FALCO",
       "secondary": "FOX",
       "tertiary": "",
       "yesterdayElo": 2275.364481869605,
-      "eloDelta": -43.06988271701994,
+      "eloDelta": -50.37694169281258,
       "rankChange": "down"
     },
     {
