@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797176547039,
+  "lastUpdated": 1797177447131,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -282,6 +282,20 @@
       "rankChange": "none"
     },
     {
+      "tag": "Granblue Player",
+      "code": "RAGN#406",
+      "rank": "Platinum 1",
+      "elo": 1805.7840634047514,
+      "wins": 12,
+      "losses": 11,
+      "character": "FALCO",
+      "secondary": "MARTH",
+      "tertiary": "SHEIK",
+      "yesterdayElo": 1739.9849017217016,
+      "eloDelta": 65.79916168304976,
+      "rankChange": "up"
+    },
+    {
       "tag": "Jay Birdie",
       "code": "JAYB#135",
       "rank": "Platinum 1",
@@ -294,20 +308,6 @@
       "yesterdayElo": 1785.1824254211388,
       "eloDelta": 0,
       "rankChange": "none"
-    },
-    {
-      "tag": "Granblue Player",
-      "code": "RAGN#406",
-      "rank": "Platinum 1",
-      "elo": 1774.358177907219,
-      "wins": 11,
-      "losses": 11,
-      "character": "FALCO",
-      "secondary": "MARTH",
-      "tertiary": "SHEIK",
-      "yesterdayElo": 1739.9849017217016,
-      "eloDelta": 34.3732761855174,
-      "rankChange": "up"
     },
     {
       "tag": "ゑ",
