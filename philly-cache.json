@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797141446504,
+  "lastUpdated": 1797142348278,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -270,15 +270,15 @@
     {
       "tag": "Jeandolla",
       "code": "JEAN#0",
-      "rank": "Platinum 2",
-      "elo": 1856.2618055728778,
+      "rank": "Platinum 1",
+      "elo": 1806.9408409619912,
       "wins": 7,
-      "losses": 5,
+      "losses": 6,
       "character": "ICE_CLIMBERS",
       "secondary": "CAPTAIN_FALCON",
       "tertiary": "FALCO",
       "yesterdayElo": 1754.6386900742853,
-      "eloDelta": 101.6231154985926,
+      "eloDelta": 52.30215088770592,
       "rankChange": "up"
     },
     {
@@ -355,9 +355,9 @@
       "tag": "PHL wheels",
       "code": "WHEELS#0",
       "rank": "Gold 2",
-      "elo": 1617.3207945915265,
+      "elo": 1571.9441861106386,
       "wins": 14,
-      "losses": 8,
+      "losses": 10,
       "character": "MEWTWO",
       "secondary": "CAPTAIN_FALCON",
       "tertiary": "",
