@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797136946422,
+  "lastUpdated": 1797141446504,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -338,19 +338,6 @@
       "rankChange": "down"
     },
     {
-      "tag": "PHL wheels",
-      "code": "WHEELS#0",
-      "rank": "Gold 2",
-      "elo": 1653.1799322464565,
-      "wins": 14,
-      "losses": 7,
-      "character": "MEWTWO",
-      "secondary": "CAPTAIN_FALCON",
-      "tertiary": "",
-      "eloDelta": 0,
-      "rankChange": "new"
-    },
-    {
       "tag": "mage",
       "code": "MAGE#880",
       "rank": "Gold 2",
@@ -363,6 +350,19 @@
       "yesterdayElo": 1640.2931790911896,
       "eloDelta": 0,
       "rankChange": "none"
+    },
+    {
+      "tag": "PHL wheels",
+      "code": "WHEELS#0",
+      "rank": "Gold 2",
+      "elo": 1617.3207945915265,
+      "wins": 14,
+      "losses": 8,
+      "character": "MEWTWO",
+      "secondary": "CAPTAIN_FALCON",
+      "tertiary": "",
+      "eloDelta": 0,
+      "rankChange": "new"
     },
     {
       "tag": "fart finder",
