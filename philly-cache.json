@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797172046980,
+  "lastUpdated": 1797176547039,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -296,6 +296,20 @@
       "rankChange": "none"
     },
     {
+      "tag": "Granblue Player",
+      "code": "RAGN#406",
+      "rank": "Platinum 1",
+      "elo": 1774.358177907219,
+      "wins": 11,
+      "losses": 11,
+      "character": "FALCO",
+      "secondary": "MARTH",
+      "tertiary": "SHEIK",
+      "yesterdayElo": 1739.9849017217016,
+      "eloDelta": 34.3732761855174,
+      "rankChange": "up"
+    },
+    {
       "tag": "ゑ",
       "code": "LUNA#660",
       "rank": "Platinum 1",
@@ -306,20 +320,6 @@
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1768.147734240678,
-      "eloDelta": 0,
-      "rankChange": "none"
-    },
-    {
-      "tag": "Granblue Player",
-      "code": "RAGN#406",
-      "rank": "Gold 3",
-      "elo": 1739.9849017217016,
-      "wins": 10,
-      "losses": 11,
-      "character": "FALCO",
-      "secondary": "MARTH",
-      "tertiary": "SHEIK",
-      "yesterdayElo": 1739.9849017217016,
       "eloDelta": 0,
       "rankChange": "none"
     },
