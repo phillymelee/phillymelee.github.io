@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797227851852,
+  "lastUpdated": 1797228751947,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -226,6 +226,20 @@
       "rankChange": "none"
     },
     {
+      "tag": "Instagram Reel",
+      "code": "SWAG#128",
+      "rank": "Platinum 2",
+      "elo": 1913.3865166001792,
+      "wins": 101,
+      "losses": 98,
+      "character": "FOX",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1906.381753304237,
+      "eloDelta": 7.004763295942212,
+      "rankChange": "up"
+    },
+    {
       "tag": "travy",
       "code": "TRAVY#0",
       "rank": "Platinum 2",
@@ -238,20 +252,6 @@
       "yesterdayElo": 1909.8829933551883,
       "eloDelta": 0,
       "rankChange": "none"
-    },
-    {
-      "tag": "Instagram Reel",
-      "code": "SWAG#128",
-      "rank": "Platinum 2",
-      "elo": 1885.2836411465275,
-      "wins": 99,
-      "losses": 98,
-      "character": "FOX",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1906.381753304237,
-      "eloDelta": -21.098112157709465,
-      "rankChange": "down"
     },
     {
       "tag": "Lamp",
