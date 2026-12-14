@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797287250756,
+  "lastUpdated": 1797289950797,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -33,15 +33,15 @@
       "tag": "MarxistxAthena",
       "code": "ATHENA#0",
       "rank": "Grandmaster",
-      "elo": 2592.9111364112277,
-      "wins": 206,
-      "losses": 71,
+      "elo": 2577.749993222169,
+      "wins": 207,
+      "losses": 72,
       "character": "JIGGLYPUFF",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2592.9111364112277,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": -15.161143189058748,
+      "rankChange": "down"
     },
     {
       "tag": "Sabrina Conrad",
