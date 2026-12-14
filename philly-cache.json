@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797217950674,
+  "lastUpdated": 1797218850861,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -30,6 +30,20 @@
       "rankChange": "none"
     },
     {
+      "tag": "MarxistxAthena",
+      "code": "ATHENA#0",
+      "rank": "Grandmaster",
+      "elo": 2542.1498141146167,
+      "wins": 197,
+      "losses": 69,
+      "character": "JIGGLYPUFF",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 2528.6595598364306,
+      "eloDelta": 13.490254278186057,
+      "rankChange": "up"
+    },
+    {
       "tag": "Sabrina Conrad",
       "code": "LYNX#718",
       "rank": "Grandmaster",
@@ -42,20 +56,6 @@
       "yesterdayElo": 2523.984094747917,
       "eloDelta": 0,
       "rankChange": "none"
-    },
-    {
-      "tag": "MarxistxAthena",
-      "code": "ATHENA#0",
-      "rank": "Grandmaster",
-      "elo": 2519.876029318331,
-      "wins": 194,
-      "losses": 69,
-      "character": "JIGGLYPUFF",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 2528.6595598364306,
-      "eloDelta": -8.783530518099724,
-      "rankChange": "down"
     },
     {
       "tag": "Silver Will",
