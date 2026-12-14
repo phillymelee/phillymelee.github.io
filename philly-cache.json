@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797224251728,
+  "lastUpdated": 1797226949876,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -243,15 +243,15 @@
       "tag": "Instagram Reel",
       "code": "SWAG#128",
       "rank": "Platinum 2",
-      "elo": 1906.381753304237,
+      "elo": 1888.1212351282734,
       "wins": 98,
-      "losses": 95,
+      "losses": 97,
       "character": "FOX",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1906.381753304237,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": -18.260518175963625,
+      "rankChange": "down"
     },
     {
       "tag": "Lamp",
