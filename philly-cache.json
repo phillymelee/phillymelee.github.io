@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797285452817,
+  "lastUpdated": 1797286352789,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -61,14 +61,14 @@
       "tag": "Silver Will",
       "code": "PORK#582",
       "rank": "Grandmaster",
-      "elo": 2480.978407959125,
-      "wins": 129,
+      "elo": 2482.932984310245,
+      "wins": 130,
       "losses": 76,
       "character": "SHEIK",
       "secondary": "SAMUS",
       "tertiary": "",
       "yesterdayElo": 2441.4535980517803,
-      "eloDelta": 39.52480990734466,
+      "eloDelta": 41.47938625846473,
       "rankChange": "up"
     },
     {
@@ -240,20 +240,6 @@
       "rankChange": "none"
     },
     {
-      "tag": "Schwab > Lebron",
-      "code": "SWAG#128",
-      "rank": "Platinum 2",
-      "elo": 1897.7423697115742,
-      "wins": 112,
-      "losses": 109,
-      "character": "FOX",
-      "secondary": "MARIO",
-      "tertiary": "",
-      "yesterdayElo": 1935.125600115799,
-      "eloDelta": -37.38323040422483,
-      "rankChange": "down"
-    },
-    {
       "tag": "Lamp",
       "code": "LAMP#844",
       "rank": "Platinum 2",
@@ -266,6 +252,20 @@
       "yesterdayElo": 1884.8177161651488,
       "eloDelta": 0,
       "rankChange": "none"
+    },
+    {
+      "tag": "Schwab > Lebron",
+      "code": "SWAG#128",
+      "rank": "Platinum 2",
+      "elo": 1881.8968280963047,
+      "wins": 112,
+      "losses": 110,
+      "character": "FOX",
+      "secondary": "MARIO",
+      "tertiary": "",
+      "yesterdayElo": 1935.125600115799,
+      "eloDelta": -53.22877201949427,
+      "rankChange": "down"
     },
     {
       "tag": "Jay Birdie",
