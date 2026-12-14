@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797231451655,
+  "lastUpdated": 1797232351899,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -243,14 +243,14 @@
       "tag": "Instagram Reel",
       "code": "SWAG#128",
       "rank": "Platinum 2",
-      "elo": 1891.3630983947787,
-      "wins": 103,
-      "losses": 101,
+      "elo": 1901.686879291009,
+      "wins": 104,
+      "losses": 103,
       "character": "FOX",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1906.381753304237,
-      "eloDelta": -15.018654909458292,
+      "eloDelta": -4.694874013227945,
       "rankChange": "down"
     },
     {
@@ -327,14 +327,14 @@
       "tag": "TheElectrician?",
       "code": "GLG#888",
       "rank": "Gold 3",
-      "elo": 1709.0739636330377,
-      "wins": 152,
-      "losses": 181,
+      "elo": 1710.7121010152728,
+      "wins": 153,
+      "losses": 182,
       "character": "YOSHI",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1728.3010394341577,
-      "eloDelta": -19.22707580112001,
+      "eloDelta": -17.588938418884936,
       "rankChange": "down"
     },
     {
