@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797207147542,
+  "lastUpdated": 1797208050572,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -271,14 +271,14 @@
       "tag": "Jay Birdie",
       "code": "JAYB#135",
       "rank": "Platinum 2",
-      "elo": 1852.0207360696145,
+      "elo": 1846.0440038277077,
       "wins": 75,
-      "losses": 56,
+      "losses": 57,
       "character": "MARTH",
       "secondary": "FOX",
       "tertiary": "PIKACHU",
       "yesterdayElo": 1785.1824254211388,
-      "eloDelta": 66.83831064847573,
+      "eloDelta": 60.861578406568924,
       "rankChange": "up"
     },
     {
@@ -383,14 +383,14 @@
       "tag": "edgeguard ellie",
       "code": "MAYB#108",
       "rank": "Gold 1",
-      "elo": 1515.9723802886915,
+      "elo": 1503.113173888822,
       "wins": 48,
-      "losses": 48,
+      "losses": 49,
       "character": "PEACH",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1445.8775804246447,
-      "eloDelta": 70.09479986404676,
+      "eloDelta": 57.23559346417733,
       "rankChange": "up"
     },
     {
