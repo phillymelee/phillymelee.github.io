@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797240452087,
+  "lastUpdated": 1797241349997,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -228,16 +228,16 @@
     {
       "tag": "Schwab > Lebron",
       "code": "SWAG#128",
-      "rank": "Platinum 3",
-      "elo": 1935.125600115799,
-      "wins": 111,
-      "losses": 107,
+      "rank": "Platinum 2",
+      "elo": 1918.7040322950716,
+      "wins": 112,
+      "losses": 108,
       "character": "FOX",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1935.125600115799,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": -16.421567820727432,
+      "rankChange": "down"
     },
     {
       "tag": "travy",
