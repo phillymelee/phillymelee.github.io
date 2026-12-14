@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797235951912,
+  "lastUpdated": 1797236850003,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -226,6 +226,20 @@
       "rankChange": "none"
     },
     {
+      "tag": "JUST MARRIED",
+      "code": "SWAG#128",
+      "rank": "Platinum 2",
+      "elo": 1912.3764356935967,
+      "wins": 108,
+      "losses": 107,
+      "character": "FOX",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1906.381753304237,
+      "eloDelta": 5.994682389359696,
+      "rankChange": "up"
+    },
+    {
       "tag": "travy",
       "code": "TRAVY#0",
       "rank": "Platinum 2",
@@ -238,20 +252,6 @@
       "yesterdayElo": 1909.8829933551883,
       "eloDelta": 0,
       "rankChange": "none"
-    },
-    {
-      "tag": "JUST MARRIED",
-      "code": "SWAG#128",
-      "rank": "Platinum 2",
-      "elo": 1895.0754556410097,
-      "wins": 107,
-      "losses": 107,
-      "character": "FOX",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1906.381753304237,
-      "eloDelta": -11.30629766322727,
-      "rankChange": "down"
     },
     {
       "tag": "Lamp",
