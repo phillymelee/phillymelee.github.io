@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797286352789,
+  "lastUpdated": 1797287250756,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -240,6 +240,20 @@
       "rankChange": "none"
     },
     {
+      "tag": "Schwab > Lebron",
+      "code": "SWAG#128",
+      "rank": "Platinum 2",
+      "elo": 1896.1096303715472,
+      "wins": 114,
+      "losses": 110,
+      "character": "FOX",
+      "secondary": "MARIO",
+      "tertiary": "",
+      "yesterdayElo": 1935.125600115799,
+      "eloDelta": -39.015969744251834,
+      "rankChange": "down"
+    },
+    {
       "tag": "Lamp",
       "code": "LAMP#844",
       "rank": "Platinum 2",
@@ -252,20 +266,6 @@
       "yesterdayElo": 1884.8177161651488,
       "eloDelta": 0,
       "rankChange": "none"
-    },
-    {
-      "tag": "Schwab > Lebron",
-      "code": "SWAG#128",
-      "rank": "Platinum 2",
-      "elo": 1881.8968280963047,
-      "wins": 112,
-      "losses": 110,
-      "character": "FOX",
-      "secondary": "MARIO",
-      "tertiary": "",
-      "yesterdayElo": 1935.125600115799,
-      "eloDelta": -53.22877201949427,
-      "rankChange": "down"
     },
     {
       "tag": "Jay Birdie",
