@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797293551080,
+  "lastUpdated": 1797294450932,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -30,6 +30,20 @@
       "rankChange": "none"
     },
     {
+      "tag": "MarxistxAthena",
+      "code": "ATHENA#0",
+      "rank": "Grandmaster",
+      "elo": 2544.8111922745243,
+      "wins": 210,
+      "losses": 76,
+      "character": "JIGGLYPUFF",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 2592.9111364112277,
+      "eloDelta": -48.09994413670347,
+      "rankChange": "down"
+    },
+    {
       "tag": "Sabrina Conrad",
       "code": "LYNX#718",
       "rank": "Grandmaster",
@@ -42,20 +56,6 @@
       "yesterdayElo": 2523.984094747917,
       "eloDelta": 0,
       "rankChange": "none"
-    },
-    {
-      "tag": "MarxistxAthena",
-      "code": "ATHENA#0",
-      "rank": "Grandmaster",
-      "elo": 2521.499967918744,
-      "wins": 208,
-      "losses": 76,
-      "character": "JIGGLYPUFF",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 2592.9111364112277,
-      "eloDelta": -71.41116849248374,
-      "rankChange": "down"
     },
     {
       "tag": "Silver Will",
@@ -271,15 +271,15 @@
       "tag": "Jay Birdie",
       "code": "JAYB#135",
       "rank": "Platinum 1",
-      "elo": 1829.8299271113106,
-      "wins": 75,
-      "losses": 58,
+      "elo": 1840.9513533684085,
+      "wins": 76,
+      "losses": 59,
       "character": "MARTH",
       "secondary": "FOX",
       "tertiary": "PIKACHU",
       "yesterdayElo": 1829.8299271113106,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": 11.121426257097937,
+      "rankChange": "up"
     },
     {
       "tag": "Jeandolla",
