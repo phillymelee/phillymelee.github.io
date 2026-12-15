@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797301653029,
+  "lastUpdated": 1797302553043,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -89,14 +89,14 @@
       "tag": "J.Grady",
       "code": "ALPR#942",
       "rank": "Master 3",
-      "elo": 2373.3898410132197,
-      "wins": 259,
+      "elo": 2381.652808608374,
+      "wins": 260,
       "losses": 125,
       "character": "FALCO",
       "secondary": "FOX",
       "tertiary": "",
       "yesterdayElo": 2284.4485473020186,
-      "eloDelta": 88.94129371120107,
+      "eloDelta": 97.20426130635542,
       "rankChange": "up"
     },
     {
@@ -270,15 +270,15 @@
     {
       "tag": "Jay Birdie",
       "code": "JAYB#135",
-      "rank": "Platinum 2",
-      "elo": 1856.21034369014,
+      "rank": "Platinum 1",
+      "elo": 1835.6579660648904,
       "wins": 77,
-      "losses": 59,
+      "losses": 60,
       "character": "MARTH",
       "secondary": "FOX",
       "tertiary": "PIKACHU",
       "yesterdayElo": 1829.8299271113106,
-      "eloDelta": 26.380416578829454,
+      "eloDelta": 5.828038953579835,
       "rankChange": "up"
     },
     {
@@ -383,14 +383,14 @@
       "tag": "edgeguard ellie",
       "code": "MAYB#108",
       "rank": "Gold 1",
-      "elo": 1470.1940290108573,
-      "wins": 48,
+      "elo": 1490.8110651630288,
+      "wins": 49,
       "losses": 52,
       "character": "PEACH",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1503.113173888822,
-      "eloDelta": -32.919144877964754,
+      "eloDelta": -12.302108725793232,
       "rankChange": "down"
     },
     {
