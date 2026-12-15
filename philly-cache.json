@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797307051083,
+  "lastUpdated": 1797307951027,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -33,14 +33,14 @@
       "tag": "MarxistxAthena",
       "code": "ATHENA#0",
       "rank": "Grandmaster",
-      "elo": 2550.884525096984,
-      "wins": 211,
+      "elo": 2555.249041423409,
+      "wins": 212,
       "losses": 76,
       "character": "JIGGLYPUFF",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2592.9111364112277,
-      "eloDelta": -42.02661131424384,
+      "eloDelta": -37.66209498781882,
       "rankChange": "down"
     },
     {
@@ -86,20 +86,6 @@
       "rankChange": "none"
     },
     {
-      "tag": "J.Grady",
-      "code": "ALPR#942",
-      "rank": "Master 2",
-      "elo": 2338.7061000523095,
-      "wins": 262,
-      "losses": 129,
-      "character": "FALCO",
-      "secondary": "FOX",
-      "tertiary": "",
-      "yesterdayElo": 2284.4485473020186,
-      "eloDelta": 54.25755275029087,
-      "rankChange": "up"
-    },
-    {
       "tag": "Mr. Grabs",
       "code": "STAV#838",
       "rank": "Master 2",
@@ -112,6 +98,20 @@
       "yesterdayElo": 2329.6826817499523,
       "eloDelta": 0,
       "rankChange": "none"
+    },
+    {
+      "tag": "J.Grady",
+      "code": "ALPR#942",
+      "rank": "Master 2",
+      "elo": 2320.8995671674447,
+      "wins": 262,
+      "losses": 130,
+      "character": "FALCO",
+      "secondary": "FOX",
+      "tertiary": "",
+      "yesterdayElo": 2284.4485473020186,
+      "eloDelta": 36.45101986542613,
+      "rankChange": "up"
     },
     {
       "tag": "bearo",
@@ -257,14 +257,14 @@
       "tag": "Schwab > Lebron",
       "code": "SWAG#128",
       "rank": "Platinum 2",
-      "elo": 1876.518856222448,
+      "elo": 1859.9747172112732,
       "wins": 114,
-      "losses": 111,
+      "losses": 112,
       "character": "FOX",
       "secondary": "MARIO",
       "tertiary": "",
       "yesterdayElo": 1935.125600115799,
-      "eloDelta": -58.606743893350995,
+      "eloDelta": -75.15088290452582,
       "rankChange": "down"
     },
     {
