@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797360151972,
+  "lastUpdated": 1797372350463,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -254,6 +254,20 @@
       "rankChange": "none"
     },
     {
+      "tag": "Jeandolla",
+      "code": "JEAN#0",
+      "rank": "Platinum 2",
+      "elo": 1864.6824763024788,
+      "wins": 8,
+      "losses": 7,
+      "character": "ICE_CLIMBERS",
+      "secondary": "CAPTAIN_FALCON",
+      "tertiary": "FALCO",
+      "yesterdayElo": 1806.9408409619912,
+      "eloDelta": 57.74163534048762,
+      "rankChange": "up"
+    },
+    {
       "tag": "Schwab > Lebron",
       "code": "SWAG#128",
       "rank": "Platinum 2",
@@ -278,20 +292,6 @@
       "secondary": "FOX",
       "tertiary": "PIKACHU",
       "yesterdayElo": 1835.6579660648904,
-      "eloDelta": 0,
-      "rankChange": "none"
-    },
-    {
-      "tag": "Jeandolla",
-      "code": "JEAN#0",
-      "rank": "Platinum 1",
-      "elo": 1806.9408409619912,
-      "wins": 7,
-      "losses": 6,
-      "character": "ICE_CLIMBERS",
-      "secondary": "CAPTAIN_FALCON",
-      "tertiary": "FALCO",
-      "yesterdayElo": 1806.9408409619912,
       "eloDelta": 0,
       "rankChange": "none"
     },
