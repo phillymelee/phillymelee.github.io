@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797325051355,
+  "lastUpdated": 1797325953573,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -12,8 +12,8 @@
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2637.4042897885147,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "rankChange": "none",
+      "eloDelta": 0
     },
     {
       "tag": "AV Archaludon",
@@ -26,8 +26,8 @@
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2614.8617192269435,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "rankChange": "none",
+      "eloDelta": 0
     },
     {
       "tag": "MarxistxAthena",
@@ -39,9 +39,9 @@
       "character": "JIGGLYPUFF",
       "secondary": "",
       "tertiary": "",
-      "yesterdayElo": 2592.9111364112277,
-      "eloDelta": -24.63723066176999,
-      "rankChange": "down"
+      "yesterdayElo": 2568.2739057494578,
+      "rankChange": "none",
+      "eloDelta": 0
     },
     {
       "tag": "Sabrina Conrad",
@@ -54,8 +54,8 @@
       "secondary": "CAPTAIN_FALCON",
       "tertiary": "FOX",
       "yesterdayElo": 2523.984094747917,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "rankChange": "none",
+      "eloDelta": 0
     },
     {
       "tag": "Silver Will",
@@ -67,9 +67,9 @@
       "character": "SHEIK",
       "secondary": "SAMUS",
       "tertiary": "",
-      "yesterdayElo": 2441.4535980517803,
-      "eloDelta": 41.47938625846473,
-      "rankChange": "up"
+      "yesterdayElo": 2482.932984310245,
+      "rankChange": "none",
+      "eloDelta": 0
     },
     {
       "tag": "HappyFriendFall",
@@ -82,22 +82,22 @@
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2417.2265707346814,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "rankChange": "none",
+      "eloDelta": 0
     },
     {
       "tag": "J.Grady",
       "code": "ALPR#942",
-      "rank": "Master 3",
-      "elo": 2363.615083505109,
-      "wins": 267,
-      "losses": 131,
+      "rank": "Grandmaster",
+      "elo": 2350.41163085932,
+      "wins": 268,
+      "losses": 132,
       "character": "FALCO",
       "secondary": "FOX",
       "tertiary": "",
-      "yesterdayElo": 2284.4485473020186,
-      "eloDelta": 79.16653620309035,
-      "rankChange": "up"
+      "yesterdayElo": 2350.41163085932,
+      "rankChange": "none",
+      "eloDelta": 0
     },
     {
       "tag": "Mr. Grabs",
@@ -110,8 +110,8 @@
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2329.6826817499523,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "rankChange": "none",
+      "eloDelta": 0
     },
     {
       "tag": "bearo",
@@ -124,8 +124,8 @@
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2299.7793339061463,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "rankChange": "none",
+      "eloDelta": 0
     },
     {
       "tag": "no homie stocks",
@@ -138,8 +138,8 @@
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2217.148361408113,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "rankChange": "none",
+      "eloDelta": 0
     },
     {
       "tag": "Jerry Childless",
@@ -152,8 +152,8 @@
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2207.74524763069,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "rankChange": "none",
+      "eloDelta": 0
     },
     {
       "tag": "ZawsonTruu",
@@ -166,8 +166,8 @@
       "secondary": "NESS",
       "tertiary": "GANONDORF",
       "yesterdayElo": 2075.8879407686413,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "rankChange": "none",
+      "eloDelta": 0
     },
     {
       "tag": "Seed",
@@ -180,8 +180,8 @@
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2057.144076636152,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "rankChange": "none",
+      "eloDelta": 0
     },
     {
       "tag": "SnoopingAsUsual",
@@ -194,8 +194,8 @@
       "secondary": "PEACH",
       "tertiary": "",
       "yesterdayElo": 2052.723870508289,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "rankChange": "none",
+      "eloDelta": 0
     },
     {
       "tag": "Dr. Pissbucket",
@@ -208,8 +208,8 @@
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2013.9061823834013,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "rankChange": "none",
+      "eloDelta": 0
     },
     {
       "tag": "Bair Trap",
@@ -222,8 +222,8 @@
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2008.4781053047209,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "rankChange": "none",
+      "eloDelta": 0
     },
     {
       "tag": "travy",
@@ -236,8 +236,8 @@
       "secondary": "LUIGI",
       "tertiary": "",
       "yesterdayElo": 1909.8829933551883,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "rankChange": "none",
+      "eloDelta": 0
     },
     {
       "tag": "Lamp",
@@ -250,8 +250,8 @@
       "secondary": "CAPTAIN_FALCON",
       "tertiary": "",
       "yesterdayElo": 1884.8177161651488,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "rankChange": "none",
+      "eloDelta": 0
     },
     {
       "tag": "Schwab > Lebron",
@@ -263,9 +263,9 @@
       "character": "FOX",
       "secondary": "MARIO",
       "tertiary": "",
-      "yesterdayElo": 1935.125600115799,
-      "eloDelta": -75.15088290452582,
-      "rankChange": "down"
+      "yesterdayElo": 1859.9747172112732,
+      "rankChange": "none",
+      "eloDelta": 0
     },
     {
       "tag": "Jay Birdie",
@@ -277,9 +277,9 @@
       "character": "MARTH",
       "secondary": "FOX",
       "tertiary": "PIKACHU",
-      "yesterdayElo": 1829.8299271113106,
-      "eloDelta": 5.828038953579835,
-      "rankChange": "up"
+      "yesterdayElo": 1835.6579660648904,
+      "rankChange": "none",
+      "eloDelta": 0
     },
     {
       "tag": "Jeandolla",
@@ -292,8 +292,8 @@
       "secondary": "CAPTAIN_FALCON",
       "tertiary": "FALCO",
       "yesterdayElo": 1806.9408409619912,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "rankChange": "none",
+      "eloDelta": 0
     },
     {
       "tag": "Granblue Player",
@@ -306,8 +306,8 @@
       "secondary": "MARTH",
       "tertiary": "SHEIK",
       "yesterdayElo": 1805.7840634047514,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "rankChange": "none",
+      "eloDelta": 0
     },
     {
       "tag": "ゑ",
@@ -319,9 +319,9 @@
       "character": "CAPTAIN_FALCON",
       "secondary": "",
       "tertiary": "",
-      "yesterdayElo": 1768.147734240678,
-      "eloDelta": 19.97898011146617,
-      "rankChange": "up"
+      "yesterdayElo": 1788.126714352144,
+      "rankChange": "none",
+      "eloDelta": 0
     },
     {
       "tag": "TheElectrician?",
@@ -333,9 +333,9 @@
       "character": "YOSHI",
       "secondary": "",
       "tertiary": "",
-      "yesterdayElo": 1710.7121010152728,
-      "eloDelta": -28.66920802977552,
-      "rankChange": "down"
+      "yesterdayElo": 1682.0428929854972,
+      "rankChange": "none",
+      "eloDelta": 0
     },
     {
       "tag": "mage",
@@ -348,8 +348,8 @@
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1640.2931790911896,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "rankChange": "none",
+      "eloDelta": 0
     },
     {
       "tag": "PHL wheels",
@@ -362,8 +362,8 @@
       "secondary": "CAPTAIN_FALCON",
       "tertiary": "",
       "yesterdayElo": 1596.3621969369747,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "rankChange": "none",
+      "eloDelta": 0
     },
     {
       "tag": "fart finder",
@@ -376,8 +376,8 @@
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1559.323632871884,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "rankChange": "none",
+      "eloDelta": 0
     },
     {
       "tag": "edgeguard ellie",
@@ -389,9 +389,9 @@
       "character": "PEACH",
       "secondary": "",
       "tertiary": "",
-      "yesterdayElo": 1503.113173888822,
-      "eloDelta": -25.844023837706573,
-      "rankChange": "down"
+      "yesterdayElo": 1477.2691500511155,
+      "rankChange": "none",
+      "eloDelta": 0
     },
     {
       "tag": "Kirar",
@@ -404,8 +404,8 @@
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1367.4513986431396,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "rankChange": "none",
+      "eloDelta": 0
     },
     {
       "tag": "phillyhoops",
@@ -418,8 +418,8 @@
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1284.0363116508272,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "rankChange": "none",
+      "eloDelta": 0
     },
     {
       "tag": "Skypiea",
@@ -432,8 +432,8 @@
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1281.7464113764372,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "rankChange": "none",
+      "eloDelta": 0
     },
     {
       "tag": "Tortuga (NERD)",
@@ -446,8 +446,8 @@
       "secondary": "FOX",
       "tertiary": "CAPTAIN_FALCON",
       "yesterdayElo": 1277.1812392897468,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "rankChange": "none",
+      "eloDelta": 0
     }
   ]
 }
