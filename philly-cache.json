@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797298952888,
+  "lastUpdated": 1797299852956,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -89,14 +89,14 @@
       "tag": "J.Grady",
       "code": "ALPR#942",
       "rank": "Master 2",
-      "elo": 2339.4620713446893,
-      "wins": 255,
+      "elo": 2346.2554551892717,
+      "wins": 256,
       "losses": 125,
       "character": "FALCO",
       "secondary": "FOX",
       "tertiary": "",
       "yesterdayElo": 2284.4485473020186,
-      "eloDelta": 55.013524042670724,
+      "eloDelta": 61.806907887253146,
       "rankChange": "up"
     },
     {
