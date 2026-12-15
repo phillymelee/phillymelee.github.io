@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797294450932,
+  "lastUpdated": 1797295350995,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -33,14 +33,14 @@
       "tag": "MarxistxAthena",
       "code": "ATHENA#0",
       "rank": "Grandmaster",
-      "elo": 2544.8111922745243,
-      "wins": 210,
+      "elo": 2550.884525096984,
+      "wins": 211,
       "losses": 76,
       "character": "JIGGLYPUFF",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2592.9111364112277,
-      "eloDelta": -48.09994413670347,
+      "eloDelta": -42.02661131424384,
       "rankChange": "down"
     },
     {
@@ -270,15 +270,29 @@
     {
       "tag": "Jay Birdie",
       "code": "JAYB#135",
-      "rank": "Platinum 1",
-      "elo": 1840.9513533684085,
-      "wins": 76,
+      "rank": "Platinum 2",
+      "elo": 1856.21034369014,
+      "wins": 77,
       "losses": 59,
       "character": "MARTH",
       "secondary": "FOX",
       "tertiary": "PIKACHU",
       "yesterdayElo": 1829.8299271113106,
-      "eloDelta": 11.121426257097937,
+      "eloDelta": 26.380416578829454,
+      "rankChange": "up"
+    },
+    {
+      "tag": "ゑ",
+      "code": "LUNA#660",
+      "rank": "Platinum 1",
+      "elo": 1827.89705822631,
+      "wins": 8,
+      "losses": 3,
+      "character": "CAPTAIN_FALCON",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1768.147734240678,
+      "eloDelta": 59.749323985632145,
       "rankChange": "up"
     },
     {
@@ -306,20 +320,6 @@
       "secondary": "MARTH",
       "tertiary": "SHEIK",
       "yesterdayElo": 1805.7840634047514,
-      "eloDelta": 0,
-      "rankChange": "none"
-    },
-    {
-      "tag": "ゑ",
-      "code": "LUNA#660",
-      "rank": "Platinum 1",
-      "elo": 1768.147734240678,
-      "wins": 7,
-      "losses": 3,
-      "character": "CAPTAIN_FALCON",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1768.147734240678,
       "eloDelta": 0,
       "rankChange": "none"
     },
