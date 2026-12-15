@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797300753174,
+  "lastUpdated": 1797301653029,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -89,14 +89,14 @@
       "tag": "J.Grady",
       "code": "ALPR#942",
       "rank": "Master 3",
-      "elo": 2356.1944424608773,
-      "wins": 257,
+      "elo": 2373.3898410132197,
+      "wins": 259,
       "losses": 125,
       "character": "FALCO",
       "secondary": "FOX",
       "tertiary": "",
       "yesterdayElo": 2284.4485473020186,
-      "eloDelta": 71.74589515885873,
+      "eloDelta": 88.94129371120107,
       "rankChange": "up"
     },
     {
@@ -383,14 +383,14 @@
       "tag": "edgeguard ellie",
       "code": "MAYB#108",
       "rank": "Gold 1",
-      "elo": 1480.990039578316,
+      "elo": 1470.1940290108573,
       "wins": 48,
-      "losses": 51,
+      "losses": 52,
       "character": "PEACH",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1503.113173888822,
-      "eloDelta": -22.123134310505975,
+      "eloDelta": -32.919144877964754,
       "rankChange": "down"
     },
     {
