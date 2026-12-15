@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797328651545,
+  "lastUpdated": 1797360151972,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -368,16 +368,16 @@
     {
       "tag": "fart finder",
       "code": "SLAP#325",
-      "rank": "Gold 2",
-      "elo": 1559.323632871884,
+      "rank": "Gold 1",
+      "elo": 1534.813826765716,
       "wins": 24,
-      "losses": 16,
+      "losses": 18,
       "character": "MARTH",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1559.323632871884,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": -24.50980610616807,
+      "rankChange": "down"
     },
     {
       "tag": "edgeguard ellie",
