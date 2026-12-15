@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797307951027,
+  "lastUpdated": 1797308851071,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -33,14 +33,14 @@
       "tag": "MarxistxAthena",
       "code": "ATHENA#0",
       "rank": "Grandmaster",
-      "elo": 2555.249041423409,
-      "wins": 212,
+      "elo": 2566.5504228984414,
+      "wins": 213,
       "losses": 76,
       "character": "JIGGLYPUFF",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2592.9111364112277,
-      "eloDelta": -37.66209498781882,
+      "eloDelta": -26.360713512786333,
       "rankChange": "down"
     },
     {
@@ -86,6 +86,20 @@
       "rankChange": "none"
     },
     {
+      "tag": "J.Grady",
+      "code": "ALPR#942",
+      "rank": "Master 2",
+      "elo": 2333.387783424494,
+      "wins": 264,
+      "losses": 130,
+      "character": "FALCO",
+      "secondary": "FOX",
+      "tertiary": "",
+      "yesterdayElo": 2284.4485473020186,
+      "eloDelta": 48.93923612247545,
+      "rankChange": "up"
+    },
+    {
       "tag": "Mr. Grabs",
       "code": "STAV#838",
       "rank": "Master 2",
@@ -98,20 +112,6 @@
       "yesterdayElo": 2329.6826817499523,
       "eloDelta": 0,
       "rankChange": "none"
-    },
-    {
-      "tag": "J.Grady",
-      "code": "ALPR#942",
-      "rank": "Master 2",
-      "elo": 2320.8995671674447,
-      "wins": 262,
-      "losses": 130,
-      "character": "FALCO",
-      "secondary": "FOX",
-      "tertiary": "",
-      "yesterdayElo": 2284.4485473020186,
-      "eloDelta": 36.45101986542613,
-      "rankChange": "up"
     },
     {
       "tag": "bearo",
