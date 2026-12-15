@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797296252890,
+  "lastUpdated": 1797297150950,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -117,15 +117,15 @@
       "tag": "J.Grady",
       "code": "ALPR#942",
       "rank": "Master 2",
-      "elo": 2284.4485473020186,
-      "wins": 251,
+      "elo": 2295.0639439572715,
+      "wins": 252,
       "losses": 124,
       "character": "FALCO",
       "secondary": "FOX",
       "tertiary": "",
       "yesterdayElo": 2284.4485473020186,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": 10.61539665525288,
+      "rankChange": "up"
     },
     {
       "tag": "no homie stocks",
@@ -254,20 +254,6 @@
       "rankChange": "down"
     },
     {
-      "tag": "ゑ",
-      "code": "LUNA#660",
-      "rank": "Platinum 2",
-      "elo": 1891.6397679796469,
-      "wins": 9,
-      "losses": 3,
-      "character": "CAPTAIN_FALCON",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1768.147734240678,
-      "eloDelta": 123.49203373896898,
-      "rankChange": "up"
-    },
-    {
       "tag": "Lamp",
       "code": "LAMP#844",
       "rank": "Platinum 2",
@@ -293,6 +279,20 @@
       "tertiary": "PIKACHU",
       "yesterdayElo": 1829.8299271113106,
       "eloDelta": 26.380416578829454,
+      "rankChange": "up"
+    },
+    {
+      "tag": "ゑ",
+      "code": "LUNA#660",
+      "rank": "Platinum 1",
+      "elo": 1841.1451848967436,
+      "wins": 9,
+      "losses": 4,
+      "character": "CAPTAIN_FALCON",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1768.147734240678,
+      "eloDelta": 72.99745065606567,
       "rankChange": "up"
     },
     {
