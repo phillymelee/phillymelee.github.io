@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797295350995,
+  "lastUpdated": 1797296252890,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -254,6 +254,20 @@
       "rankChange": "down"
     },
     {
+      "tag": "ゑ",
+      "code": "LUNA#660",
+      "rank": "Platinum 2",
+      "elo": 1891.6397679796469,
+      "wins": 9,
+      "losses": 3,
+      "character": "CAPTAIN_FALCON",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1768.147734240678,
+      "eloDelta": 123.49203373896898,
+      "rankChange": "up"
+    },
+    {
       "tag": "Lamp",
       "code": "LAMP#844",
       "rank": "Platinum 2",
@@ -279,20 +293,6 @@
       "tertiary": "PIKACHU",
       "yesterdayElo": 1829.8299271113106,
       "eloDelta": 26.380416578829454,
-      "rankChange": "up"
-    },
-    {
-      "tag": "ゑ",
-      "code": "LUNA#660",
-      "rank": "Platinum 1",
-      "elo": 1827.89705822631,
-      "wins": 8,
-      "losses": 3,
-      "character": "CAPTAIN_FALCON",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1768.147734240678,
-      "eloDelta": 59.749323985632145,
       "rankChange": "up"
     },
     {
