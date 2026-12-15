@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797297150950,
+  "lastUpdated": 1797298050936,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -86,6 +86,20 @@
       "rankChange": "none"
     },
     {
+      "tag": "J.Grady",
+      "code": "ALPR#942",
+      "rank": "Master 2",
+      "elo": 2335.3294582370245,
+      "wins": 254,
+      "losses": 124,
+      "character": "FALCO",
+      "secondary": "FOX",
+      "tertiary": "",
+      "yesterdayElo": 2284.4485473020186,
+      "eloDelta": 50.880910935005886,
+      "rankChange": "up"
+    },
+    {
       "tag": "Mr. Grabs",
       "code": "STAV#838",
       "rank": "Master 2",
@@ -112,20 +126,6 @@
       "yesterdayElo": 2299.7793339061463,
       "eloDelta": 0,
       "rankChange": "none"
-    },
-    {
-      "tag": "J.Grady",
-      "code": "ALPR#942",
-      "rank": "Master 2",
-      "elo": 2295.0639439572715,
-      "wins": 252,
-      "losses": 124,
-      "character": "FALCO",
-      "secondary": "FOX",
-      "tertiary": "",
-      "yesterdayElo": 2284.4485473020186,
-      "eloDelta": 10.61539665525288,
-      "rankChange": "up"
     },
     {
       "tag": "no homie stocks",
@@ -282,20 +282,6 @@
       "rankChange": "up"
     },
     {
-      "tag": "ゑ",
-      "code": "LUNA#660",
-      "rank": "Platinum 1",
-      "elo": 1841.1451848967436,
-      "wins": 9,
-      "losses": 4,
-      "character": "CAPTAIN_FALCON",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1768.147734240678,
-      "eloDelta": 72.99745065606567,
-      "rankChange": "up"
-    },
-    {
       "tag": "Jeandolla",
       "code": "JEAN#0",
       "rank": "Platinum 1",
@@ -322,6 +308,20 @@
       "yesterdayElo": 1805.7840634047514,
       "eloDelta": 0,
       "rankChange": "none"
+    },
+    {
+      "tag": "ゑ",
+      "code": "LUNA#660",
+      "rank": "Platinum 1",
+      "elo": 1788.126714352144,
+      "wins": 9,
+      "losses": 5,
+      "character": "CAPTAIN_FALCON",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1768.147734240678,
+      "eloDelta": 19.97898011146617,
+      "rankChange": "up"
     },
     {
       "tag": "TheElectrician?",
