@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797383152586,
+  "lastUpdated": 1797393053970,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -33,15 +33,15 @@
       "tag": "MarxistxAthena",
       "code": "ATHENA#0",
       "rank": "Grandmaster",
-      "elo": 2568.2739057494578,
-      "wins": 221,
+      "elo": 2580.468557666957,
+      "wins": 222,
       "losses": 79,
       "character": "JIGGLYPUFF",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2568.2739057494578,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": 12.194651917499414,
+      "rankChange": "up"
     },
     {
       "tag": "Sabrina Conrad",
@@ -61,14 +61,14 @@
       "tag": "Silver Will",
       "code": "PORK#582",
       "rank": "Grandmaster",
-      "elo": 2497.174585238821,
+      "elo": 2486.0319454965056,
       "wins": 132,
-      "losses": 77,
+      "losses": 78,
       "character": "SHEIK",
       "secondary": "SAMUS",
       "tertiary": "",
       "yesterdayElo": 2482.932984310245,
-      "eloDelta": 14.241600928575735,
+      "eloDelta": 3.098961186260567,
       "rankChange": "up"
     },
     {
@@ -159,15 +159,15 @@
       "tag": "ZawsonTruu",
       "code": "DAWSON#0",
       "rank": "Diamond 2",
-      "elo": 2075.8879407686413,
-      "wins": 14,
+      "elo": 2109.591548047926,
+      "wins": 15,
       "losses": 12,
       "character": "JIGGLYPUFF",
       "secondary": "NESS",
       "tertiary": "GANONDORF",
       "yesterdayElo": 2075.8879407686413,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": 33.703607279284824,
+      "rankChange": "up"
     },
     {
       "tag": "Seed",
