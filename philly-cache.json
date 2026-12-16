@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797402954108,
+  "lastUpdated": 1797403854180,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -243,14 +243,14 @@
       "tag": "Schwab > Lebron",
       "code": "SWAG#128",
       "rank": "Platinum 2",
-      "elo": 1897.4348328949854,
-      "wins": 122,
+      "elo": 1907.5893327550493,
+      "wins": 123,
       "losses": 118,
       "character": "FOX",
       "secondary": "MARIO",
       "tertiary": "",
       "yesterdayElo": 1859.9747172112732,
-      "eloDelta": 37.460115683712274,
+      "eloDelta": 47.614615543776154,
       "rankChange": "up"
     },
     {
@@ -383,15 +383,15 @@
       "tag": "edgeguard ellie",
       "code": "MAYB#108",
       "rank": "Gold 1",
-      "elo": 1477.2691500511155,
+      "elo": 1472.4174583204262,
       "wins": 49,
-      "losses": 53,
+      "losses": 54,
       "character": "PEACH",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1477.2691500511155,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": -4.851691730689254,
+      "rankChange": "down"
     },
     {
       "tag": "Kirar",
