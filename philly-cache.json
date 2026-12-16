@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797401153912,
+  "lastUpdated": 1797402053971,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -240,6 +240,20 @@
       "rankChange": "none"
     },
     {
+      "tag": "Schwab > Lebron",
+      "code": "SWAG#128",
+      "rank": "Platinum 2",
+      "elo": 1907.1348940087191,
+      "wins": 122,
+      "losses": 116,
+      "character": "FOX",
+      "secondary": "MARIO",
+      "tertiary": "",
+      "yesterdayElo": 1859.9747172112732,
+      "eloDelta": 47.160176797445956,
+      "rankChange": "up"
+    },
+    {
       "tag": "Lamp",
       "code": "LAMP#844",
       "rank": "Platinum 2",
@@ -252,20 +266,6 @@
       "yesterdayElo": 1884.8177161651488,
       "eloDelta": 0,
       "rankChange": "none"
-    },
-    {
-      "tag": "Schwab > Lebron",
-      "code": "SWAG#128",
-      "rank": "Platinum 2",
-      "elo": 1883.1688578945004,
-      "wins": 120,
-      "losses": 116,
-      "character": "FOX",
-      "secondary": "MARIO",
-      "tertiary": "",
-      "yesterdayElo": 1859.9747172112732,
-      "eloDelta": 23.19414068322726,
-      "rankChange": "up"
     },
     {
       "tag": "Jeandolla",
