@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797403854180,
+  "lastUpdated": 1797404753945,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -383,15 +383,15 @@
       "tag": "edgeguard ellie",
       "code": "MAYB#108",
       "rank": "Gold 1",
-      "elo": 1472.4174583204262,
-      "wins": 49,
+      "elo": 1480.8445011932363,
+      "wins": 51,
       "losses": 54,
       "character": "PEACH",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1477.2691500511155,
-      "eloDelta": -4.851691730689254,
-      "rankChange": "down"
+      "eloDelta": 3.5753511421207804,
+      "rankChange": "up"
     },
     {
       "tag": "Kirar",
