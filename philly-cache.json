@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797393053970,
+  "lastUpdated": 1797393951819,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -61,15 +61,15 @@
       "tag": "Silver Will",
       "code": "PORK#582",
       "rank": "Grandmaster",
-      "elo": 2486.0319454965056,
-      "wins": 132,
-      "losses": 78,
+      "elo": 2476.6716878443904,
+      "wins": 133,
+      "losses": 79,
       "character": "SHEIK",
       "secondary": "SAMUS",
       "tertiary": "",
       "yesterdayElo": 2482.932984310245,
-      "eloDelta": 3.098961186260567,
-      "rankChange": "up"
+      "eloDelta": -6.261296465854684,
+      "rankChange": "down"
     },
     {
       "tag": "HappyFriendFall",
@@ -158,15 +158,15 @@
     {
       "tag": "ZawsonTruu",
       "code": "DAWSON#0",
-      "rank": "Diamond 2",
-      "elo": 2109.591548047926,
-      "wins": 15,
+      "rank": "Diamond 3",
+      "elo": 2152.9436899553493,
+      "wins": 16,
       "losses": 12,
       "character": "JIGGLYPUFF",
       "secondary": "NESS",
       "tertiary": "GANONDORF",
       "yesterdayElo": 2075.8879407686413,
-      "eloDelta": 33.703607279284824,
+      "eloDelta": 77.055749186708,
       "rankChange": "up"
     },
     {
