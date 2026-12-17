@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797473322368,
+  "lastUpdated": 1797474222607,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -226,20 +226,6 @@
       "rankChange": "none"
     },
     {
-      "tag": "Schwab > Lebron",
-      "code": "SWAG#128",
-      "rank": "Platinum 2",
-      "elo": 1909.9728089061919,
-      "wins": 128,
-      "losses": 124,
-      "character": "FOX",
-      "secondary": "MARIO",
-      "tertiary": "",
-      "yesterdayElo": 1907.5893327550493,
-      "eloDelta": 2.3834761511425313,
-      "rankChange": "up"
-    },
-    {
       "tag": "travy",
       "code": "TRAVY#0",
       "rank": "Platinum 2",
@@ -252,6 +238,20 @@
       "yesterdayElo": 1909.8829933551883,
       "eloDelta": 0,
       "rankChange": "none"
+    },
+    {
+      "tag": "Schwab > Lebron",
+      "code": "SWAG#128",
+      "rank": "Platinum 2",
+      "elo": 1889.334153685405,
+      "wins": 128,
+      "losses": 126,
+      "character": "FOX",
+      "secondary": "MARIO",
+      "tertiary": "",
+      "yesterdayElo": 1907.5893327550493,
+      "eloDelta": -18.255179069644328,
+      "rankChange": "down"
     },
     {
       "tag": "Lamp",
@@ -383,14 +383,14 @@
       "tag": "edgeguard ellie",
       "code": "MAYB#108",
       "rank": "Gold 1",
-      "elo": 1454.1677980601207,
+      "elo": 1445.1561989181575,
       "wins": 51,
-      "losses": 56,
+      "losses": 57,
       "character": "PEACH",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1463.1251498313818,
-      "eloDelta": -8.957351771261074,
+      "eloDelta": -17.968950913224262,
       "rankChange": "down"
     },
     {
