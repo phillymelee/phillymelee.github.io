@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797461904471,
+  "lastUpdated": 1797470626086,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -33,14 +33,28 @@
       "tag": "MarxistxAthena",
       "code": "ATHENA#0",
       "rank": "Grandmaster",
-      "elo": 2600.5965180111352,
-      "wins": 224,
+      "elo": 2604.8574091873097,
+      "wins": 225,
       "losses": 79,
       "character": "JIGGLYPUFF",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2580.468557666957,
-      "eloDelta": 20.127960344178064,
+      "eloDelta": 24.388851520352546,
+      "rankChange": "up"
+    },
+    {
+      "tag": "Silver Will",
+      "code": "PORK#582",
+      "rank": "Grandmaster",
+      "elo": 2528.9380795476027,
+      "wins": 144,
+      "losses": 82,
+      "character": "SHEIK",
+      "secondary": "SAMUS",
+      "tertiary": "",
+      "yesterdayElo": 2488.6805263825136,
+      "eloDelta": 40.25755316508912,
       "rankChange": "up"
     },
     {
@@ -54,20 +68,6 @@
       "secondary": "CAPTAIN_FALCON",
       "tertiary": "FOX",
       "yesterdayElo": 2523.984094747917,
-      "eloDelta": 0,
-      "rankChange": "none"
-    },
-    {
-      "tag": "Silver Will",
-      "code": "PORK#582",
-      "rank": "Grandmaster",
-      "elo": 2488.6805263825136,
-      "wins": 139,
-      "losses": 82,
-      "character": "SHEIK",
-      "secondary": "SAMUS",
-      "tertiary": "",
-      "yesterdayElo": 2488.6805263825136,
       "eloDelta": 0,
       "rankChange": "none"
     },
@@ -243,15 +243,15 @@
       "tag": "Schwab > Lebron",
       "code": "SWAG#128",
       "rank": "Platinum 2",
-      "elo": 1907.5893327550493,
-      "wins": 123,
-      "losses": 118,
+      "elo": 1901.3152145459985,
+      "wins": 127,
+      "losses": 124,
       "character": "FOX",
       "secondary": "MARIO",
       "tertiary": "",
       "yesterdayElo": 1907.5893327550493,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": -6.274118209050812,
+      "rankChange": "down"
     },
     {
       "tag": "Lamp",
@@ -383,15 +383,15 @@
       "tag": "edgeguard ellie",
       "code": "MAYB#108",
       "rank": "Gold 1",
-      "elo": 1463.1251498313818,
+      "elo": 1454.1677980601207,
       "wins": 51,
-      "losses": 55,
+      "losses": 56,
       "character": "PEACH",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1463.1251498313818,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": -8.957351771261074,
+      "rankChange": "down"
     },
     {
       "tag": "Kirar",
