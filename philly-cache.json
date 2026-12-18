@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797631782640,
+  "lastUpdated": 1797632682448,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -19,14 +19,14 @@
       "tag": "MarxistxAthena",
       "code": "ATHENA#0",
       "rank": "Grandmaster",
-      "elo": 2626.2741265294835,
-      "wins": 243,
+      "elo": 2632.3877939506747,
+      "wins": 245,
       "losses": 84,
       "character": "JIGGLYPUFF",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2580.468557666957,
-      "eloDelta": 45.80556886252634,
+      "eloDelta": 51.91923628371751,
       "rankChange": "up"
     },
     {
@@ -117,14 +117,14 @@
       "tag": "J.Grady",
       "code": "ALPR#942",
       "rank": "Master 2",
-      "elo": 2279.4985006734223,
-      "wins": 312,
+      "elo": 2283.9855974157854,
+      "wins": 313,
       "losses": 160,
       "character": "FALCO",
       "secondary": "FOX",
       "tertiary": "",
       "yesterdayElo": 2236.8202738771542,
-      "eloDelta": 42.67822679626806,
+      "eloDelta": 47.16532353863113,
       "rankChange": "up"
     },
     {
