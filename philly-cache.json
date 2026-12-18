@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797629982747,
+  "lastUpdated": 1797630882382,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -117,14 +117,14 @@
       "tag": "J.Grady",
       "code": "ALPR#942",
       "rank": "Master 2",
-      "elo": 2275.617059666968,
-      "wins": 311,
+      "elo": 2279.4985006734223,
+      "wins": 312,
       "losses": 160,
       "character": "FALCO",
       "secondary": "FOX",
       "tertiary": "",
       "yesterdayElo": 2236.8202738771542,
-      "eloDelta": 38.79678578981384,
+      "eloDelta": 42.67822679626806,
       "rankChange": "up"
     },
     {
@@ -383,14 +383,14 @@
       "tag": "pure of heart",
       "code": "MAYB#108",
       "rank": "Gold 1",
-      "elo": 1468.8776732720319,
-      "wins": 60,
+      "elo": 1482.5479501521759,
+      "wins": 62,
       "losses": 63,
       "character": "PEACH",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1463.1251498313818,
-      "eloDelta": 5.752523440650066,
+      "eloDelta": 19.422800320794067,
       "rankChange": "up"
     },
     {
