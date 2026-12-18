@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797477822038,
+  "lastUpdated": 1797620088738,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -16,6 +16,20 @@
       "rankChange": "none"
     },
     {
+      "tag": "MarxistxAthena",
+      "code": "ATHENA#0",
+      "rank": "Grandmaster",
+      "elo": 2637.4012092491475,
+      "wins": 243,
+      "losses": 83,
+      "character": "JIGGLYPUFF",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 2580.468557666957,
+      "eloDelta": 56.932651582190374,
+      "rankChange": "up"
+    },
+    {
       "tag": "AV Archaludon",
       "code": "HOBORG#0",
       "rank": "Grandmaster",
@@ -30,31 +44,17 @@
       "rankChange": "none"
     },
     {
-      "tag": "MarxistxAthena",
-      "code": "ATHENA#0",
-      "rank": "Grandmaster",
-      "elo": 2604.8574091873097,
-      "wins": 225,
-      "losses": 79,
-      "character": "JIGGLYPUFF",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 2580.468557666957,
-      "eloDelta": 24.388851520352546,
-      "rankChange": "up"
-    },
-    {
       "tag": "Silver Will",
       "code": "PORK#582",
       "rank": "Grandmaster",
-      "elo": 2528.9380795476027,
-      "wins": 144,
+      "elo": 2543.514085322239,
+      "wins": 146,
       "losses": 82,
       "character": "SHEIK",
       "secondary": "SAMUS",
       "tertiary": "",
       "yesterdayElo": 2488.6805263825136,
-      "eloDelta": 40.25755316508912,
+      "eloDelta": 54.83355893972566,
       "rankChange": "up"
     },
     {
@@ -116,16 +116,16 @@
     {
       "tag": "J.Grady",
       "code": "ALPR#942",
-      "rank": "Master 1",
-      "elo": 2234.7721707435157,
-      "wins": 278,
-      "losses": 143,
+      "rank": "Master 2",
+      "elo": 2294.7713539017514,
+      "wins": 311,
+      "losses": 159,
       "character": "FALCO",
       "secondary": "FOX",
       "tertiary": "",
       "yesterdayElo": 2236.8202738771542,
-      "eloDelta": -2.048103133638506,
-      "rankChange": "down"
+      "eloDelta": 57.951080024597104,
+      "rankChange": "up"
     },
     {
       "tag": "no homie stocks",
@@ -201,15 +201,15 @@
       "tag": "Dr. Pissbucket",
       "code": "BORG#345",
       "rank": "Diamond 1",
-      "elo": 2013.9061823834013,
-      "wins": 26,
-      "losses": 20,
+      "elo": 2011.5334619526002,
+      "wins": 28,
+      "losses": 22,
       "character": "DR_MARIO",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2013.9061823834013,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": -2.3727204308011096,
+      "rankChange": "down"
     },
     {
       "tag": "Bair Trap",
@@ -240,20 +240,6 @@
       "rankChange": "none"
     },
     {
-      "tag": "Schwab > Lebron",
-      "code": "SWAG#128",
-      "rank": "Platinum 2",
-      "elo": 1904.5786348732213,
-      "wins": 129,
-      "losses": 128,
-      "character": "FOX",
-      "secondary": "MARIO",
-      "tertiary": "",
-      "yesterdayElo": 1907.5893327550493,
-      "eloDelta": -3.0106978818280368,
-      "rankChange": "down"
-    },
-    {
       "tag": "Lamp",
       "code": "LAMP#844",
       "rank": "Platinum 2",
@@ -266,6 +252,20 @@
       "yesterdayElo": 1884.8177161651488,
       "eloDelta": 0,
       "rankChange": "none"
+    },
+    {
+      "tag": "darling angel",
+      "code": "SWAG#128",
+      "rank": "Platinum 2",
+      "elo": 1865.8268529281074,
+      "wins": 129,
+      "losses": 133,
+      "character": "FOX",
+      "secondary": "MARIO",
+      "tertiary": "",
+      "yesterdayElo": 1907.5893327550493,
+      "eloDelta": -41.7624798269419,
+      "rankChange": "down"
     },
     {
       "tag": "Jeandolla",
@@ -285,15 +285,15 @@
       "tag": "Jay Birdie",
       "code": "JAYB#135",
       "rank": "Platinum 1",
-      "elo": 1835.6579660648904,
+      "elo": 1822.311710849438,
       "wins": 77,
-      "losses": 60,
+      "losses": 62,
       "character": "MARTH",
       "secondary": "FOX",
       "tertiary": "PIKACHU",
       "yesterdayElo": 1835.6579660648904,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": -13.346255215452402,
+      "rankChange": "down"
     },
     {
       "tag": "Granblue Player",
@@ -310,7 +310,7 @@
       "rankChange": "none"
     },
     {
-      "tag": "Luna!",
+      "tag": "t.tv/arcssbm",
       "code": "LUNA#660",
       "rank": "Platinum 1",
       "elo": 1788.126714352144,
@@ -327,14 +327,14 @@
       "tag": "TheElectrician?",
       "code": "GLG#888",
       "rank": "Gold 3",
-      "elo": 1724.7059019730889,
-      "wins": 158,
+      "elo": 1738.346150027574,
+      "wins": 159,
       "losses": 186,
       "character": "YOSHI",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1682.0428929854972,
-      "eloDelta": 42.66300898759164,
+      "eloDelta": 56.303257042076666,
       "rankChange": "up"
     },
     {
@@ -380,17 +380,17 @@
       "rankChange": "none"
     },
     {
-      "tag": "edgeguard ellie",
+      "tag": "pure of heart",
       "code": "MAYB#108",
       "rank": "Gold 1",
-      "elo": 1524.059403607011,
-      "wins": 58,
-      "losses": 57,
+      "elo": 1468.8776732720319,
+      "wins": 60,
+      "losses": 63,
       "character": "PEACH",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1463.1251498313818,
-      "eloDelta": 60.93425377562926,
+      "eloDelta": 5.752523440650066,
       "rankChange": "up"
     },
     {
@@ -422,20 +422,6 @@
       "rankChange": "none"
     },
     {
-      "tag": "Skypiea",
-      "code": "SKYE#503",
-      "rank": "Silver 2",
-      "elo": 1281.7464113764372,
-      "wins": 4,
-      "losses": 3,
-      "character": "YOSHI",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1281.7464113764372,
-      "eloDelta": 0,
-      "rankChange": "none"
-    },
-    {
       "tag": "Tortuga (NERD)",
       "code": "TREE#521",
       "rank": "Silver 2",
@@ -448,6 +434,20 @@
       "yesterdayElo": 1277.1812392897468,
       "eloDelta": 0,
       "rankChange": "none"
+    },
+    {
+      "tag": "Skypiea",
+      "code": "SKYE#503",
+      "rank": "Bronze 3",
+      "elo": 1048.9194406747692,
+      "wins": 4,
+      "losses": 10,
+      "character": "YOSHI",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1281.7464113764372,
+      "eloDelta": -232.82697070166796,
+      "rankChange": "down"
     }
   ]
 }
