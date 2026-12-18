@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797634360976,
+  "lastUpdated": 1797636161289,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -16,20 +16,6 @@
       "rankChange": "none"
     },
     {
-      "tag": "MarxistxAthena",
-      "code": "ATHENA#0",
-      "rank": "Grandmaster",
-      "elo": 2632.3877939506747,
-      "wins": 245,
-      "losses": 84,
-      "character": "JIGGLYPUFF",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 2580.468557666957,
-      "eloDelta": 51.91923628371751,
-      "rankChange": "up"
-    },
-    {
       "tag": "AV Archaludon",
       "code": "HOBORG#0",
       "rank": "Grandmaster",
@@ -42,6 +28,20 @@
       "yesterdayElo": 2614.8617192269435,
       "eloDelta": 0,
       "rankChange": "none"
+    },
+    {
+      "tag": "MarxistxAthena",
+      "code": "ATHENA#0",
+      "rank": "Grandmaster",
+      "elo": 2607.194611950532,
+      "wins": 246,
+      "losses": 85,
+      "character": "JIGGLYPUFF",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 2580.468557666957,
+      "eloDelta": 26.72605428357474,
+      "rankChange": "up"
     },
     {
       "tag": "Silver Will",
@@ -116,15 +116,15 @@
     {
       "tag": "J.Grady",
       "code": "ALPR#942",
-      "rank": "Master 2",
-      "elo": 2293.1518602743095,
+      "rank": "Master 1",
+      "elo": 2273.9113851440443,
       "wins": 314,
-      "losses": 160,
+      "losses": 161,
       "character": "FALCO",
       "secondary": "FOX",
       "tertiary": "",
       "yesterdayElo": 2236.8202738771542,
-      "eloDelta": 56.331586397155206,
+      "eloDelta": 37.09111126689004,
       "rankChange": "up"
     },
     {
@@ -368,16 +368,16 @@
     {
       "tag": "fart finder",
       "code": "SLAP#325",
-      "rank": "Gold 1",
-      "elo": 1534.813826765716,
-      "wins": 24,
+      "rank": "Gold 2",
+      "elo": 1555.739654912038,
+      "wins": 25,
       "losses": 18,
       "character": "MARTH",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1534.813826765716,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": 20.925828146322146,
+      "rankChange": "up"
     },
     {
       "tag": "pure of heart",
