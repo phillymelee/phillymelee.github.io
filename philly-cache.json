@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797637061440,
+  "lastUpdated": 1797637961465,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -117,14 +117,14 @@
       "tag": "J.Grady",
       "code": "ALPR#942",
       "rank": "Master 1",
-      "elo": 2260.902556694251,
-      "wins": 314,
+      "elo": 2272.453136135792,
+      "wins": 316,
       "losses": 162,
       "character": "FALCO",
       "secondary": "FOX",
       "tertiary": "",
       "yesterdayElo": 2236.8202738771542,
-      "eloDelta": 24.08228281709671,
+      "eloDelta": 35.63286225863794,
       "rankChange": "up"
     },
     {
@@ -285,14 +285,14 @@
       "tag": "Jay Birdie",
       "code": "JAYB#135",
       "rank": "Platinum 1",
-      "elo": 1822.311710849438,
-      "wins": 77,
-      "losses": 62,
+      "elo": 1821.8685827560785,
+      "wins": 78,
+      "losses": 63,
       "character": "MARTH",
       "secondary": "FOX",
       "tertiary": "PIKACHU",
       "yesterdayElo": 1835.6579660648904,
-      "eloDelta": -13.346255215452402,
+      "eloDelta": -13.78938330881192,
       "rankChange": "down"
     },
     {
