@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797672163959,
+  "lastUpdated": 1797698025337,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -383,15 +383,15 @@
       "tag": "pure of heart",
       "code": "MAYB#108",
       "rank": "Gold 1",
-      "elo": 1482.5479501521759,
-      "wins": 62,
+      "elo": 1506.5337913022054,
+      "wins": 64,
       "losses": 63,
       "character": "PEACH",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1482.5479501521759,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": 23.9858411500295,
+      "rankChange": "up"
     },
     {
       "tag": "Kirar",
