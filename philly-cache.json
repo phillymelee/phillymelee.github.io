@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797638863705,
+  "lastUpdated": 1797639761487,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -117,14 +117,14 @@
       "tag": "J.Grady",
       "code": "ALPR#942",
       "rank": "Master 1",
-      "elo": 2261.689264256839,
-      "wins": 317,
+      "elo": 2266.6597630177594,
+      "wins": 318,
       "losses": 163,
       "character": "FALCO",
       "secondary": "FOX",
       "tertiary": "",
       "yesterdayElo": 2236.8202738771542,
-      "eloDelta": 24.868990379684874,
+      "eloDelta": 29.83948914060511,
       "rankChange": "up"
     },
     {
@@ -282,20 +282,6 @@
       "rankChange": "none"
     },
     {
-      "tag": "Jay Birdie",
-      "code": "JAYB#135",
-      "rank": "Platinum 1",
-      "elo": 1813.2057590091244,
-      "wins": 78,
-      "losses": 64,
-      "character": "MARTH",
-      "secondary": "FOX",
-      "tertiary": "PIKACHU",
-      "yesterdayElo": 1835.6579660648904,
-      "eloDelta": -22.45220705576594,
-      "rankChange": "down"
-    },
-    {
       "tag": "Granblue Player",
       "code": "RAGN#406",
       "rank": "Platinum 1",
@@ -308,6 +294,20 @@
       "yesterdayElo": 1805.7840634047514,
       "eloDelta": 0,
       "rankChange": "none"
+    },
+    {
+      "tag": "Jay Birdie",
+      "code": "JAYB#135",
+      "rank": "Platinum 1",
+      "elo": 1802.098615948232,
+      "wins": 79,
+      "losses": 66,
+      "character": "MARTH",
+      "secondary": "FOX",
+      "tertiary": "PIKACHU",
+      "yesterdayElo": 1835.6579660648904,
+      "eloDelta": -33.55935011665838,
+      "rankChange": "down"
     },
     {
       "tag": "t.tv/arcssbm",
