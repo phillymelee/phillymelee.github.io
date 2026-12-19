@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797652363695,
+  "lastUpdated": 1797653263518,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -33,14 +33,14 @@
       "tag": "MarxistxAthena",
       "code": "ATHENA#0",
       "rank": "Grandmaster",
-      "elo": 2581.2319012858406,
-      "wins": 247,
+      "elo": 2587.122523512582,
+      "wins": 248,
       "losses": 88,
       "character": "JIGGLYPUFF",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2580.468557666957,
-      "eloDelta": 0.7633436188834821,
+      "eloDelta": 6.653965845624953,
       "rankChange": "up"
     },
     {
@@ -422,7 +422,7 @@
       "rankChange": "none"
     },
     {
-      "tag": "Tortuga (NERD)",
+      "tag": "Tortuga",
       "code": "TREE#521",
       "rank": "Silver 2",
       "elo": 1277.1812392897468,
