@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797649661609,
+  "lastUpdated": 1797652363695,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -16,7 +16,7 @@
       "rankChange": "none"
     },
     {
-      "tag": "AV Archaludon",
+      "tag": "RanD",
       "code": "HOBORG#0",
       "rank": "Grandmaster",
       "elo": 2614.8617192269435,
@@ -33,14 +33,14 @@
       "tag": "MarxistxAthena",
       "code": "ATHENA#0",
       "rank": "Grandmaster",
-      "elo": 2593.7069206628685,
+      "elo": 2581.2319012858406,
       "wins": 247,
-      "losses": 87,
+      "losses": 88,
       "character": "JIGGLYPUFF",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2580.468557666957,
-      "eloDelta": 13.238362995911302,
+      "eloDelta": 0.7633436188834821,
       "rankChange": "up"
     },
     {
@@ -324,7 +324,7 @@
       "rankChange": "none"
     },
     {
-      "tag": "TheElectrician?",
+      "tag": "Giant Breadbug",
       "code": "GLG#888",
       "rank": "Gold 3",
       "elo": 1738.346150027574,
