@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797655063763,
+  "lastUpdated": 1797655963754,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -33,15 +33,15 @@
       "tag": "MarxistxAthena",
       "code": "ATHENA#0",
       "rank": "Grandmaster",
-      "elo": 2585.3399651689087,
-      "wins": 250,
-      "losses": 89,
+      "elo": 2565.975059385053,
+      "wins": 251,
+      "losses": 90,
       "character": "JIGGLYPUFF",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2580.468557666957,
-      "eloDelta": 4.87140750195158,
-      "rankChange": "up"
+      "eloDelta": -14.493498281904067,
+      "rankChange": "down"
     },
     {
       "tag": "Van Arkride",
@@ -310,7 +310,7 @@
       "rankChange": "down"
     },
     {
-      "tag": "t.tv/arcssbm",
+      "tag": "arc!",
       "code": "LUNA#660",
       "rank": "Platinum 1",
       "elo": 1788.126714352144,
