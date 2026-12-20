@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797739425950,
+  "lastUpdated": 1797740326072,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -86,6 +86,20 @@
       "rankChange": "none"
     },
     {
+      "tag": "J.Grady",
+      "code": "ALPR#942",
+      "rank": "Master 2",
+      "elo": 2330.567732632622,
+      "wins": 337,
+      "losses": 171,
+      "character": "FALCO",
+      "secondary": "FOX",
+      "tertiary": "",
+      "yesterdayElo": 2272.0945710707456,
+      "eloDelta": 58.47316156187662,
+      "rankChange": "up"
+    },
+    {
       "tag": "Mr. Grabs",
       "code": "STAV#838",
       "rank": "Master 2",
@@ -98,20 +112,6 @@
       "yesterdayElo": 2329.6826817499523,
       "eloDelta": 0,
       "rankChange": "none"
-    },
-    {
-      "tag": "J.Grady",
-      "code": "ALPR#942",
-      "rank": "Master 2",
-      "elo": 2307.6028627361343,
-      "wins": 336,
-      "losses": 171,
-      "character": "FALCO",
-      "secondary": "FOX",
-      "tertiary": "",
-      "yesterdayElo": 2272.0945710707456,
-      "eloDelta": 35.5082916653887,
-      "rankChange": "up"
     },
     {
       "tag": "bearo",
