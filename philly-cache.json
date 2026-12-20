@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797738525807,
+  "lastUpdated": 1797739425950,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -33,14 +33,14 @@
       "tag": "MarxistxAthena",
       "code": "ATHENA#0",
       "rank": "Grandmaster",
-      "elo": 2585.7938301761337,
-      "wins": 263,
+      "elo": 2586.711540541409,
+      "wins": 264,
       "losses": 92,
       "character": "JIGGLYPUFF",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2557.0748293733322,
-      "eloDelta": 28.719000802801474,
+      "eloDelta": 29.636711168076545,
       "rankChange": "up"
     },
     {
@@ -100,6 +100,20 @@
       "rankChange": "none"
     },
     {
+      "tag": "J.Grady",
+      "code": "ALPR#942",
+      "rank": "Master 2",
+      "elo": 2307.6028627361343,
+      "wins": 336,
+      "losses": 171,
+      "character": "FALCO",
+      "secondary": "FOX",
+      "tertiary": "",
+      "yesterdayElo": 2272.0945710707456,
+      "eloDelta": 35.5082916653887,
+      "rankChange": "up"
+    },
+    {
       "tag": "bearo",
       "code": "BEAR#192",
       "rank": "Master 2",
@@ -112,20 +126,6 @@
       "yesterdayElo": 2299.7793339061463,
       "eloDelta": 0,
       "rankChange": "none"
-    },
-    {
-      "tag": "J.Grady",
-      "code": "ALPR#942",
-      "rank": "Master 2",
-      "elo": 2288.5335542996468,
-      "wins": 334,
-      "losses": 171,
-      "character": "FALCO",
-      "secondary": "FOX",
-      "tertiary": "",
-      "yesterdayElo": 2272.0945710707456,
-      "eloDelta": 16.43898322890118,
-      "rankChange": "up"
     },
     {
       "tag": "no homie stocks",
