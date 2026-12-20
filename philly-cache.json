@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797734925797,
+  "lastUpdated": 1797735825836,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -116,16 +116,16 @@
     {
       "tag": "J.Grady",
       "code": "ALPR#942",
-      "rank": "Master 1",
-      "elo": 2265.8716574172295,
-      "wins": 329,
+      "rank": "Master 2",
+      "elo": 2278.5056692354738,
+      "wins": 331,
       "losses": 170,
       "character": "FALCO",
       "secondary": "FOX",
       "tertiary": "",
       "yesterdayElo": 2272.0945710707456,
-      "eloDelta": -6.222913653516116,
-      "rankChange": "down"
+      "eloDelta": 6.411098164728173,
+      "rankChange": "up"
     },
     {
       "tag": "no homie stocks",
