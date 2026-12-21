@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797821328998,
+  "lastUpdated": 1797822229326,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -33,15 +33,15 @@
       "tag": "MarxistxAthena",
       "code": "ATHENA#0",
       "rank": "Grandmaster",
-      "elo": 2586.711540541409,
+      "elo": 2571.452014304922,
       "wins": 264,
-      "losses": 92,
+      "losses": 93,
       "character": "JIGGLYPUFF",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2586.711540541409,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": -15.259526236486636,
+      "rankChange": "down"
     },
     {
       "tag": "Van Arkride",
@@ -355,14 +355,14 @@
       "tag": "PHL wheels",
       "code": "WHEELS#0",
       "rank": "Gold 2",
-      "elo": 1585.6500797652336,
-      "wins": 21,
-      "losses": 17,
+      "elo": 1585.4488754048796,
+      "wins": 22,
+      "losses": 18,
       "character": "MEWTWO",
       "secondary": "CAPTAIN_FALCON",
       "tertiary": "",
       "yesterdayElo": 1668.6287789817482,
-      "eloDelta": -82.97869921651454,
+      "eloDelta": -83.17990357686858,
       "rankChange": "down"
     },
     {
