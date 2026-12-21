@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797896031472,
+  "lastUpdated": 1797896929402,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -103,15 +103,15 @@
       "tag": "B.Bows",
       "code": "ALPR#942",
       "rank": "Master 2",
-      "elo": 2312.3807819024305,
-      "wins": 350,
-      "losses": 179,
+      "elo": 2321.3841179017963,
+      "wins": 351,
+      "losses": 180,
       "character": "FALCO",
       "secondary": "FOX",
       "tertiary": "",
       "yesterdayElo": 2312.3807819024305,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": 9.003335999365845,
+      "rankChange": "up"
     },
     {
       "tag": "bearo",
@@ -383,14 +383,14 @@
       "tag": "dora la explora",
       "code": "MAYB#108",
       "rank": "Gold 1",
-      "elo": 1505.8739772698777,
+      "elo": 1498.5902410841777,
       "wins": 69,
-      "losses": 67,
+      "losses": 68,
       "character": "PEACH",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1520.0280277538977,
-      "eloDelta": -14.15405048401999,
+      "eloDelta": -21.437786669720026,
       "rankChange": "down"
     },
     {
