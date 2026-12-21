@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797875328623,
+  "lastUpdated": 1797876228418,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -30,20 +30,6 @@
       "rankChange": "none"
     },
     {
-      "tag": "MarxistxAthena",
-      "code": "ATHENA#0",
-      "rank": "Grandmaster",
-      "elo": 2554.460928209679,
-      "wins": 264,
-      "losses": 94,
-      "character": "JIGGLYPUFF",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 2571.452014304922,
-      "eloDelta": -16.99108609524319,
-      "rankChange": "down"
-    },
-    {
       "tag": "Van Arkride",
       "code": "PORK#582",
       "rank": "Grandmaster",
@@ -56,6 +42,20 @@
       "yesterdayElo": 2540.678493638836,
       "eloDelta": 0,
       "rankChange": "none"
+    },
+    {
+      "tag": "MarxistxAthena",
+      "code": "ATHENA#0",
+      "rank": "Grandmaster",
+      "elo": 2538.9619190449102,
+      "wins": 264,
+      "losses": 95,
+      "character": "JIGGLYPUFF",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 2571.452014304922,
+      "eloDelta": -32.49009526001191,
+      "rankChange": "down"
     },
     {
       "tag": "Sabrina Conrad",
