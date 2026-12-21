@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797822229326,
+  "lastUpdated": 1797823129260,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -355,14 +355,14 @@
       "tag": "PHL wheels",
       "code": "WHEELS#0",
       "rank": "Gold 2",
-      "elo": 1585.4488754048796,
-      "wins": 22,
+      "elo": 1598.650658109485,
+      "wins": 23,
       "losses": 18,
       "character": "MEWTWO",
       "secondary": "CAPTAIN_FALCON",
       "tertiary": "",
       "yesterdayElo": 1668.6287789817482,
-      "eloDelta": -83.17990357686858,
+      "eloDelta": -69.97812087226316,
       "rankChange": "down"
     },
     {
