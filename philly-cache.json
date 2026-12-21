@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797878930519,
+  "lastUpdated": 1797890629428,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -326,16 +326,16 @@
     {
       "tag": "Giant Breadbug",
       "code": "GLG#888",
-      "rank": "Gold 3",
-      "elo": 1738.346150027574,
-      "wins": 159,
+      "rank": "Platinum 1",
+      "elo": 1760.0639030629075,
+      "wins": 161,
       "losses": 186,
       "character": "YOSHI",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1738.346150027574,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": 21.717753035333544,
+      "rankChange": "up"
     },
     {
       "tag": "mage",
