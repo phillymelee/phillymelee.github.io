@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797820429376,
+  "lastUpdated": 1797821328998,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -103,14 +103,14 @@
       "tag": "J.Grady",
       "code": "ALPR#942",
       "rank": "Master 2",
-      "elo": 2307.452210962273,
-      "wins": 346,
+      "elo": 2317.9758953825176,
+      "wins": 347,
       "losses": 178,
       "character": "FALCO",
       "secondary": "FOX",
       "tertiary": "",
       "yesterdayElo": 2330.567732632622,
-      "eloDelta": -23.115521670349153,
+      "eloDelta": -12.591837250104618,
       "rankChange": "down"
     },
     {
@@ -355,14 +355,14 @@
       "tag": "PHL wheels",
       "code": "WHEELS#0",
       "rank": "Gold 2",
-      "elo": 1606.859496129331,
+      "elo": 1585.6500797652336,
       "wins": 21,
-      "losses": 16,
+      "losses": 17,
       "character": "MEWTWO",
       "secondary": "CAPTAIN_FALCON",
       "tertiary": "",
       "yesterdayElo": 1668.6287789817482,
-      "eloDelta": -61.769282852417064,
+      "eloDelta": -82.97869921651454,
       "rankChange": "down"
     },
     {
