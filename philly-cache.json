@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797818627292,
+  "lastUpdated": 1797819527552,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -103,14 +103,14 @@
       "tag": "J.Grady",
       "code": "ALPR#942",
       "rank": "Master 2",
-      "elo": 2308.8993231558934,
-      "wins": 344,
-      "losses": 176,
+      "elo": 2325.3030436170047,
+      "wins": 346,
+      "losses": 177,
       "character": "FALCO",
       "secondary": "FOX",
       "tertiary": "",
       "yesterdayElo": 2330.567732632622,
-      "eloDelta": -21.66840947672881,
+      "eloDelta": -5.264689015617478,
       "rankChange": "down"
     },
     {
@@ -338,20 +338,6 @@
       "rankChange": "none"
     },
     {
-      "tag": "PHL wheels",
-      "code": "WHEELS#0",
-      "rank": "Gold 2",
-      "elo": 1652.4844732261013,
-      "wins": 20,
-      "losses": 13,
-      "character": "MEWTWO",
-      "secondary": "CAPTAIN_FALCON",
-      "tertiary": "",
-      "yesterdayElo": 1668.6287789817482,
-      "eloDelta": -16.144305755646883,
-      "rankChange": "down"
-    },
-    {
       "tag": "mage",
       "code": "MAGE#880",
       "rank": "Gold 2",
@@ -364,6 +350,20 @@
       "yesterdayElo": 1640.2931790911896,
       "eloDelta": 0,
       "rankChange": "none"
+    },
+    {
+      "tag": "PHL wheels",
+      "code": "WHEELS#0",
+      "rank": "Gold 2",
+      "elo": 1631.3851320948256,
+      "wins": 20,
+      "losses": 14,
+      "character": "MEWTWO",
+      "secondary": "CAPTAIN_FALCON",
+      "tertiary": "",
+      "yesterdayElo": 1668.6287789817482,
+      "eloDelta": -37.243646886922534,
+      "rankChange": "down"
     },
     {
       "tag": "fart finder",
