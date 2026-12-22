@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797899629371,
+  "lastUpdated": 1797900529460,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -103,14 +103,14 @@
       "tag": "SteamEnginesS",
       "code": "ALPR#942",
       "rank": "Master 2",
-      "elo": 2329.655178258323,
+      "elo": 2325.0226646992487,
       "wins": 354,
-      "losses": 182,
+      "losses": 183,
       "character": "FALCO",
       "secondary": "FOX",
       "tertiary": "",
       "yesterdayElo": 2312.3807819024305,
-      "eloDelta": 17.27439635589235,
+      "eloDelta": 12.641882796818209,
       "rankChange": "up"
     },
     {
