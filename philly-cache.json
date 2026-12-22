@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797905031579,
+  "lastUpdated": 1797963395515,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -72,7 +72,7 @@
       "rankChange": "none"
     },
     {
-      "tag": "HappyFriendFall",
+      "tag": "EndOfFriendFall",
       "code": "AXIS#944",
       "rank": "Grandmaster",
       "elo": 2417.2265707346814,
@@ -100,20 +100,6 @@
       "rankChange": "none"
     },
     {
-      "tag": "SteamEnginesS",
-      "code": "ALPR#942",
-      "rank": "Master 2",
-      "elo": 2322.5372543253116,
-      "wins": 357,
-      "losses": 188,
-      "character": "FALCO",
-      "secondary": "FOX",
-      "tertiary": "",
-      "yesterdayElo": 2312.3807819024305,
-      "eloDelta": 10.156472422881052,
-      "rankChange": "up"
-    },
-    {
       "tag": "bearo",
       "code": "BEAR#192",
       "rank": "Master 2",
@@ -126,6 +112,20 @@
       "yesterdayElo": 2299.7793339061463,
       "eloDelta": 0,
       "rankChange": "none"
+    },
+    {
+      "tag": "SteamEnginesS",
+      "code": "ALPR#942",
+      "rank": "Master 1",
+      "elo": 2274.4320437067868,
+      "wins": 362,
+      "losses": 194,
+      "character": "FALCO",
+      "secondary": "FOX",
+      "tertiary": "CAPTAIN_FALCON",
+      "yesterdayElo": 2312.3807819024305,
+      "eloDelta": -37.94873819564373,
+      "rankChange": "down"
     },
     {
       "tag": "no homie stocks",
