@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797984088485,
+  "lastUpdated": 1797986788492,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -159,15 +159,15 @@
       "tag": "ZawsonTruu",
       "code": "DAWSON#0",
       "rank": "Diamond 3",
-      "elo": 2170.0513190430847,
+      "elo": 2142.8247397361233,
       "wins": 17,
-      "losses": 12,
+      "losses": 13,
       "character": "JIGGLYPUFF",
       "secondary": "NESS",
       "tertiary": "GANONDORF",
       "yesterdayElo": 2170.0513190430847,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": -27.226579306961412,
+      "rankChange": "down"
     },
     {
       "tag": "Seed",
