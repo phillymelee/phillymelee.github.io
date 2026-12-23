@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798053389474,
+  "lastUpdated": 1798054289448,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -282,20 +282,6 @@
       "rankChange": "none"
     },
     {
-      "tag": "Jay Birdie",
-      "code": "JAYB#135",
-      "rank": "Platinum 1",
-      "elo": 1810.3302364528727,
-      "wins": 85,
-      "losses": 75,
-      "character": "MARTH",
-      "secondary": "FOX",
-      "tertiary": "PIKACHU",
-      "yesterdayElo": 1832.567412386,
-      "eloDelta": -22.23717593312722,
-      "rankChange": "down"
-    },
-    {
       "tag": "Granblue Player",
       "code": "RAGN#406",
       "rank": "Platinum 1",
@@ -308,6 +294,20 @@
       "yesterdayElo": 1805.7840634047514,
       "eloDelta": 0,
       "rankChange": "none"
+    },
+    {
+      "tag": "Jay Birdie",
+      "code": "JAYB#135",
+      "rank": "Platinum 1",
+      "elo": 1790.542167254686,
+      "wins": 85,
+      "losses": 76,
+      "character": "MARTH",
+      "secondary": "FOX",
+      "tertiary": "PIKACHU",
+      "yesterdayElo": 1832.567412386,
+      "eloDelta": -42.025245131313795,
+      "rankChange": "down"
     },
     {
       "tag": "toomuch4melee",
