@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798054289448,
+  "lastUpdated": 1798065089702,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -383,15 +383,15 @@
       "tag": "dora la explora",
       "code": "MAYB#108",
       "rank": "Gold 1",
-      "elo": 1498.5902410841777,
-      "wins": 69,
+      "elo": 1507.5025724091267,
+      "wins": 70,
       "losses": 68,
       "character": "PEACH",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1498.5902410841777,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": 8.912331324949037,
+      "rankChange": "up"
     },
     {
       "tag": "Kirar",
