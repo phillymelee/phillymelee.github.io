@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798103792430,
+  "lastUpdated": 1798141590797,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -296,20 +296,6 @@
       "rankChange": "none"
     },
     {
-      "tag": "toomuch4melee",
-      "code": "LUNA#660",
-      "rank": "Platinum 1",
-      "elo": 1788.126714352144,
-      "wins": 9,
-      "losses": 5,
-      "character": "CAPTAIN_FALCON",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1788.126714352144,
-      "eloDelta": 0,
-      "rankChange": "none"
-    },
-    {
       "tag": "Jay Birdie",
       "code": "JAYB#135",
       "rank": "Platinum 1",
@@ -336,6 +322,20 @@
       "yesterdayElo": 1761.4463778995823,
       "eloDelta": 0,
       "rankChange": "none"
+    },
+    {
+      "tag": "toomuch4melee",
+      "code": "LUNA#660",
+      "rank": "Platinum 1",
+      "elo": 1759.6563692748964,
+      "wins": 9,
+      "losses": 6,
+      "character": "CAPTAIN_FALCON",
+      "secondary": "FOX",
+      "tertiary": "",
+      "yesterdayElo": 1788.126714352144,
+      "eloDelta": -28.470345077247657,
+      "rankChange": "down"
     },
     {
       "tag": "mage",
