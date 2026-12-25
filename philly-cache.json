@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798164093408,
+  "lastUpdated": 1798164993103,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -117,14 +117,14 @@
       "tag": "bearo",
       "code": "BEAR#192",
       "rank": "Master 1",
-      "elo": 2267.3102500962937,
+      "elo": 2264.1277683630688,
       "wins": 31,
-      "losses": 25,
+      "losses": 26,
       "character": "ROY",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2299.7793339061463,
-      "eloDelta": -32.46908380985269,
+      "eloDelta": -35.651565543077595,
       "rankChange": "down"
     },
     {
