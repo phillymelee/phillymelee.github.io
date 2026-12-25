@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798149693126,
+  "lastUpdated": 1798163191202,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -100,20 +100,6 @@
       "rankChange": "none"
     },
     {
-      "tag": "bearo",
-      "code": "BEAR#192",
-      "rank": "Master 2",
-      "elo": 2299.7793339061463,
-      "wins": 30,
-      "losses": 22,
-      "character": "ROY",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 2299.7793339061463,
-      "eloDelta": 0,
-      "rankChange": "none"
-    },
-    {
       "tag": "SteamEnginesS",
       "code": "ALPR#942",
       "rank": "Master 1",
@@ -126,6 +112,20 @@
       "yesterdayElo": 2274.4320437067868,
       "eloDelta": 0,
       "rankChange": "none"
+    },
+    {
+      "tag": "bearo",
+      "code": "BEAR#192",
+      "rank": "Master 1",
+      "elo": 2255.5623082924913,
+      "wins": 30,
+      "losses": 24,
+      "character": "ROY",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 2299.7793339061463,
+      "eloDelta": -44.217025613655096,
+      "rankChange": "down"
     },
     {
       "tag": "no homie stocks",
