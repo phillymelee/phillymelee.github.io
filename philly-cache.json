@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798215392927,
+  "lastUpdated": 1798216293132,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -30,20 +30,6 @@
       "rankChange": "none"
     },
     {
-      "tag": "MarxistxAthena",
-      "code": "ATHENA#0",
-      "rank": "Grandmaster",
-      "elo": 2545.2854566782007,
-      "wins": 269,
-      "losses": 96,
-      "character": "JIGGLYPUFF",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 2562.5622365876984,
-      "eloDelta": -17.27677990949769,
-      "rankChange": "down"
-    },
-    {
       "tag": "Van Arkride",
       "code": "PORK#582",
       "rank": "Grandmaster",
@@ -70,6 +56,20 @@
       "yesterdayElo": 2523.984094747917,
       "eloDelta": 0,
       "rankChange": "none"
+    },
+    {
+      "tag": "MarxistxAthena",
+      "code": "ATHENA#0",
+      "rank": "Grandmaster",
+      "elo": 2501.817978185695,
+      "wins": 270,
+      "losses": 98,
+      "character": "JIGGLYPUFF",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 2562.5622365876984,
+      "eloDelta": -60.7442584020032,
+      "rankChange": "down"
     },
     {
       "tag": "EndOfFriendFall",
