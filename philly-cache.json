@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798185693745,
+  "lastUpdated": 1798186594718,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -103,14 +103,14 @@
       "tag": "SteamEnginesS",
       "code": "ALPR#942",
       "rank": "Master 2",
-      "elo": 2283.8874719347405,
-      "wins": 377,
+      "elo": 2285.4249213506346,
+      "wins": 378,
       "losses": 205,
       "character": "FALCO",
       "secondary": "FOX",
       "tertiary": "CAPTAIN_FALCON",
       "yesterdayElo": 2274.4320437067868,
-      "eloDelta": 9.45542822795369,
+      "eloDelta": 10.992877643847805,
       "rankChange": "up"
     },
     {
@@ -448,6 +448,19 @@
       "yesterdayElo": 1048.9194406747692,
       "eloDelta": 0,
       "rankChange": "none"
+    },
+    {
+      "tag": "the next day",
+      "code": "SHK#256",
+      "rank": "Bronze 2",
+      "elo": 786.7069048861847,
+      "wins": 12,
+      "losses": 21,
+      "character": "MARTH",
+      "secondary": "",
+      "tertiary": "",
+      "rankChange": "new",
+      "eloDelta": 0
     }
   ]
 }
