@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798219896294,
+  "lastUpdated": 1798220793112,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -61,14 +61,14 @@
       "tag": "MarxistxAthena",
       "code": "ATHENA#0",
       "rank": "Grandmaster",
-      "elo": 2489.65290265439,
-      "wins": 274,
-      "losses": 100,
+      "elo": 2483.366884353206,
+      "wins": 275,
+      "losses": 101,
       "character": "JIGGLYPUFF",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2562.5622365876984,
-      "eloDelta": -72.90933393330852,
+      "eloDelta": -79.19535223449247,
       "rankChange": "down"
     },
     {
