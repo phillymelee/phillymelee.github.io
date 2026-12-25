@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798220793112,
+  "lastUpdated": 1798221693029,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -117,15 +117,15 @@
       "tag": "bearo",
       "code": "BEAR#192",
       "rank": "Master 1",
-      "elo": 2232.951969957183,
-      "wins": 31,
+      "elo": 2251.9909964328303,
+      "wins": 32,
       "losses": 27,
       "character": "ROY",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2232.951969957183,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": 19.03902647564746,
+      "rankChange": "up"
     },
     {
       "tag": "no homie stocks",
