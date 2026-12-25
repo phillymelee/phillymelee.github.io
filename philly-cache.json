@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798225293556,
+  "lastUpdated": 1798226193128,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -296,6 +296,20 @@
       "rankChange": "none"
     },
     {
+      "tag": "Jay Birdie",
+      "code": "JAYB#135",
+      "rank": "Platinum 1",
+      "elo": 1770.45472342737,
+      "wins": 88,
+      "losses": 81,
+      "character": "MARTH",
+      "secondary": "FOX",
+      "tertiary": "PIKACHU",
+      "yesterdayElo": 1779.9033496014076,
+      "eloDelta": -9.4486261740376,
+      "rankChange": "down"
+    },
+    {
       "tag": "Giant Breadbug",
       "code": "GLG#888",
       "rank": "Platinum 1",
@@ -308,20 +322,6 @@
       "yesterdayElo": 1761.4463778995823,
       "eloDelta": 0,
       "rankChange": "none"
-    },
-    {
-      "tag": "Jay Birdie",
-      "code": "JAYB#135",
-      "rank": "Platinum 1",
-      "elo": 1760.5414948703847,
-      "wins": 87,
-      "losses": 81,
-      "character": "MARTH",
-      "secondary": "FOX",
-      "tertiary": "PIKACHU",
-      "yesterdayElo": 1779.9033496014076,
-      "eloDelta": -19.36185473102296,
-      "rankChange": "down"
     },
     {
       "tag": "toomuch4melee",
