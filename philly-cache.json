@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798311695408,
+  "lastUpdated": 1798317097692,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -47,15 +47,15 @@
       "tag": "Van Arkride",
       "code": "PORK#582",
       "rank": "Grandmaster",
-      "elo": 2541.7230868619863,
+      "elo": 2536.4936202472372,
       "wins": 151,
-      "losses": 85,
+      "losses": 86,
       "character": "SHEIK",
       "secondary": "SAMUS",
       "tertiary": "",
       "yesterdayElo": 2541.7230868619863,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": -5.229466614749072,
+      "rankChange": "down"
     },
     {
       "tag": "Sabrina Conrad",
