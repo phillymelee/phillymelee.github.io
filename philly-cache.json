@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798248693500,
+  "lastUpdated": 1798249593585,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -44,6 +44,20 @@
       "rankChange": "none"
     },
     {
+      "tag": "MarxistxAthena",
+      "code": "ATHENA#0",
+      "rank": "Grandmaster",
+      "elo": 2528.0794091485486,
+      "wins": 287,
+      "losses": 106,
+      "character": "JIGGLYPUFF",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 2562.5622365876984,
+      "eloDelta": -34.48282743914979,
+      "rankChange": "down"
+    },
+    {
       "tag": "Sabrina Conrad",
       "code": "LYNX#718",
       "rank": "Grandmaster",
@@ -56,20 +70,6 @@
       "yesterdayElo": 2523.984094747917,
       "eloDelta": 0,
       "rankChange": "none"
-    },
-    {
-      "tag": "MarxistxAthena",
-      "code": "ATHENA#0",
-      "rank": "Grandmaster",
-      "elo": 2521.7627380204067,
-      "wins": 286,
-      "losses": 106,
-      "character": "JIGGLYPUFF",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 2562.5622365876984,
-      "eloDelta": -40.79949856729172,
-      "rankChange": "down"
     },
     {
       "tag": "EndOfFriendFall",
