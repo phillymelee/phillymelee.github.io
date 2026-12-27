@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798342295816,
+  "lastUpdated": 1798347695980,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -44,20 +44,6 @@
       "rankChange": "none"
     },
     {
-      "tag": "Van Arkride",
-      "code": "PORK#582",
-      "rank": "Grandmaster",
-      "elo": 2528.4682849637293,
-      "wins": 151,
-      "losses": 87,
-      "character": "SHEIK",
-      "secondary": "SAMUS",
-      "tertiary": "",
-      "yesterdayElo": 2541.7230868619863,
-      "eloDelta": -13.254801898257028,
-      "rankChange": "down"
-    },
-    {
       "tag": "Sabrina Conrad",
       "code": "LYNX#718",
       "rank": "Grandmaster",
@@ -70,6 +56,20 @@
       "yesterdayElo": 2523.984094747917,
       "eloDelta": 0,
       "rankChange": "none"
+    },
+    {
+      "tag": "Van Arkride",
+      "code": "PORK#582",
+      "rank": "Grandmaster",
+      "elo": 2514.5445902307424,
+      "wins": 151,
+      "losses": 88,
+      "character": "SHEIK",
+      "secondary": "SAMUS",
+      "tertiary": "",
+      "yesterdayElo": 2541.7230868619863,
+      "eloDelta": -27.17849663124389,
+      "rankChange": "down"
     },
     {
       "tag": "EndOfFriendFall",
@@ -383,14 +383,14 @@
       "tag": "dora la explora",
       "code": "MAYB#108",
       "rank": "Gold 1",
-      "elo": 1489.3080780621444,
-      "wins": 74,
+      "elo": 1501.1241580550413,
+      "wins": 75,
       "losses": 73,
       "character": "PEACH",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1465.9644140050177,
-      "eloDelta": 23.343664057126716,
+      "eloDelta": 35.15974405002362,
       "rankChange": "up"
     },
     {
