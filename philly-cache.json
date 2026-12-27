@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798347695980,
+  "lastUpdated": 1798348596032,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -61,14 +61,14 @@
       "tag": "Van Arkride",
       "code": "PORK#582",
       "rank": "Grandmaster",
-      "elo": 2514.5445902307424,
-      "wins": 151,
+      "elo": 2515.292015287673,
+      "wins": 152,
       "losses": 88,
       "character": "SHEIK",
       "secondary": "SAMUS",
       "tertiary": "",
       "yesterdayElo": 2541.7230868619863,
-      "eloDelta": -27.17849663124389,
+      "eloDelta": -26.431071574313137,
       "rankChange": "down"
     },
     {
@@ -383,14 +383,14 @@
       "tag": "dora la explora",
       "code": "MAYB#108",
       "rank": "Gold 1",
-      "elo": 1501.1241580550413,
-      "wins": 75,
+      "elo": 1507.0980443399267,
+      "wins": 76,
       "losses": 73,
       "character": "PEACH",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1465.9644140050177,
-      "eloDelta": 35.15974405002362,
+      "eloDelta": 41.13363033490896,
       "rankChange": "up"
     },
     {
