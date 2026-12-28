@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798424481441,
+  "lastUpdated": 1798425375482,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -254,6 +254,20 @@
       "rankChange": "none"
     },
     {
+      "tag": "darling angel",
+      "code": "SWAG#128",
+      "rank": "Platinum 2",
+      "elo": 1871.1577461952324,
+      "wins": 131,
+      "losses": 134,
+      "character": "FOX",
+      "secondary": "MARIO",
+      "tertiary": "",
+      "yesterdayElo": 1865.8268529281074,
+      "eloDelta": 5.33089326712502,
+      "rankChange": "up"
+    },
+    {
       "tag": "Jeandolla",
       "code": "JEAN#0",
       "rank": "Platinum 2",
@@ -266,20 +280,6 @@
       "yesterdayElo": 1864.6824763024788,
       "eloDelta": 0,
       "rankChange": "none"
-    },
-    {
-      "tag": "darling angel",
-      "code": "SWAG#128",
-      "rank": "Platinum 2",
-      "elo": 1849.4313457292385,
-      "wins": 129,
-      "losses": 134,
-      "character": "FOX",
-      "secondary": "MARIO",
-      "tertiary": "",
-      "yesterdayElo": 1865.8268529281074,
-      "eloDelta": -16.395507198868927,
-      "rankChange": "down"
     },
     {
       "tag": "Jay Birdie",
