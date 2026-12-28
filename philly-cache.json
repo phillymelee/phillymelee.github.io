@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798495329624,
+  "lastUpdated": 1798496227371,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -226,20 +226,6 @@
       "rankChange": "none"
     },
     {
-      "tag": "darling angel",
-      "code": "SWAG#128",
-      "rank": "Platinum 2",
-      "elo": 1910.2175684769018,
-      "wins": 136,
-      "losses": 136,
-      "character": "FOX",
-      "secondary": "MARIO",
-      "tertiary": "",
-      "yesterdayElo": 1884.8000912062662,
-      "eloDelta": 25.417477270635572,
-      "rankChange": "up"
-    },
-    {
       "tag": "travy",
       "code": "TRAVY#0",
       "rank": "Platinum 2",
@@ -266,6 +252,20 @@
       "yesterdayElo": 1884.8177161651488,
       "eloDelta": 0,
       "rankChange": "none"
+    },
+    {
+      "tag": "darling angel",
+      "code": "SWAG#128",
+      "rank": "Platinum 2",
+      "elo": 1877.052886400328,
+      "wins": 136,
+      "losses": 139,
+      "character": "FOX",
+      "secondary": "MARIO",
+      "tertiary": "",
+      "yesterdayElo": 1884.8000912062662,
+      "eloDelta": -7.747204805938281,
+      "rankChange": "down"
     },
     {
       "tag": "Jeandolla",
