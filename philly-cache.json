@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798404396963,
+  "lastUpdated": 1798424481441,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -61,14 +61,14 @@
       "tag": "Van Arkride",
       "code": "PORK#582",
       "rank": "Grandmaster",
-      "elo": 2480.3598392695285,
-      "wins": 152,
-      "losses": 90,
+      "elo": 2475.3257051148216,
+      "wins": 156,
+      "losses": 92,
       "character": "SHEIK",
       "secondary": "SAMUS",
       "tertiary": "",
       "yesterdayElo": 2515.292015287673,
-      "eloDelta": -34.93217601814467,
+      "eloDelta": -39.966310172851536,
       "rankChange": "down"
     },
     {
@@ -254,20 +254,6 @@
       "rankChange": "none"
     },
     {
-      "tag": "darling angel",
-      "code": "SWAG#128",
-      "rank": "Platinum 2",
-      "elo": 1865.8268529281074,
-      "wins": 129,
-      "losses": 133,
-      "character": "FOX",
-      "secondary": "MARIO",
-      "tertiary": "",
-      "yesterdayElo": 1865.8268529281074,
-      "eloDelta": 0,
-      "rankChange": "none"
-    },
-    {
       "tag": "Jeandolla",
       "code": "JEAN#0",
       "rank": "Platinum 2",
@@ -282,18 +268,32 @@
       "rankChange": "none"
     },
     {
+      "tag": "darling angel",
+      "code": "SWAG#128",
+      "rank": "Platinum 2",
+      "elo": 1849.4313457292385,
+      "wins": 129,
+      "losses": 134,
+      "character": "FOX",
+      "secondary": "MARIO",
+      "tertiary": "",
+      "yesterdayElo": 1865.8268529281074,
+      "eloDelta": -16.395507198868927,
+      "rankChange": "down"
+    },
+    {
       "tag": "Jay Birdie",
       "code": "JAYB#135",
       "rank": "Platinum 1",
-      "elo": 1823.6309937034473,
-      "wins": 100,
-      "losses": 88,
+      "elo": 1819.5296334070877,
+      "wins": 102,
+      "losses": 91,
       "character": "MARTH",
       "secondary": "FOX",
       "tertiary": "PIKACHU",
       "yesterdayElo": 1820.543873074823,
-      "eloDelta": 3.087120628624234,
-      "rankChange": "up"
+      "eloDelta": -1.01423966773541,
+      "rankChange": "down"
     },
     {
       "tag": "Granblue Player",
@@ -324,7 +324,7 @@
       "rankChange": "none"
     },
     {
-      "tag": "twitch/arcssbm",
+      "tag": "angelic.",
       "code": "LUNA#660",
       "rank": "Platinum 1",
       "elo": 1759.6563692748964,
@@ -383,15 +383,15 @@
       "tag": "dora la explora",
       "code": "MAYB#108",
       "rank": "Gold 1",
-      "elo": 1507.0980443399267,
+      "elo": 1492.7641188112052,
       "wins": 76,
-      "losses": 73,
+      "losses": 74,
       "character": "PEACH",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1507.0980443399267,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": -14.333925528721466,
+      "rankChange": "down"
     },
     {
       "tag": "Kirar",
