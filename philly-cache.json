@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798480484569,
+  "lastUpdated": 1798493853880,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -240,6 +240,20 @@
       "rankChange": "none"
     },
     {
+      "tag": "darling angel",
+      "code": "SWAG#128",
+      "rank": "Platinum 2",
+      "elo": 1909.6087890856725,
+      "wins": 135,
+      "losses": 135,
+      "character": "FOX",
+      "secondary": "MARIO",
+      "tertiary": "",
+      "yesterdayElo": 1884.8000912062662,
+      "eloDelta": 24.80869787940628,
+      "rankChange": "up"
+    },
+    {
       "tag": "Lamp",
       "code": "LAMP#844",
       "rank": "Platinum 2",
@@ -250,20 +264,6 @@
       "secondary": "CAPTAIN_FALCON",
       "tertiary": "",
       "yesterdayElo": 1884.8177161651488,
-      "eloDelta": 0,
-      "rankChange": "none"
-    },
-    {
-      "tag": "darling angel",
-      "code": "SWAG#128",
-      "rank": "Platinum 2",
-      "elo": 1884.8000912062662,
-      "wins": 133,
-      "losses": 135,
-      "character": "FOX",
-      "secondary": "MARIO",
-      "tertiary": "",
-      "yesterdayElo": 1884.8000912062662,
       "eloDelta": 0,
       "rankChange": "none"
     },
