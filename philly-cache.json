@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798583526207,
+  "lastUpdated": 1798584429626,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -89,15 +89,15 @@
       "tag": "SteamEnginesS",
       "code": "ALPR#942",
       "rank": "Grandmaster",
-      "elo": 2380.5531275447174,
+      "elo": 2346.303031680943,
       "wins": 396,
-      "losses": 207,
+      "losses": 209,
       "character": "FALCO",
       "secondary": "FOX",
       "tertiary": "CAPTAIN_FALCON",
       "yesterdayElo": 2367.4957810504493,
-      "eloDelta": 13.057346494268131,
-      "rankChange": "up"
+      "eloDelta": -21.192749369506146,
+      "rankChange": "down"
     },
     {
       "tag": "Mr. Grabs",
