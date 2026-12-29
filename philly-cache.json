@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798585329668,
+  "lastUpdated": 1798586229427,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -382,16 +382,16 @@
     {
       "tag": "glock widow",
       "code": "MAYB#108",
-      "rank": "Gold 2",
-      "elo": 1548.6632111591575,
+      "rank": "Gold 1",
+      "elo": 1538.4858282922723,
       "wins": 81,
-      "losses": 76,
+      "losses": 77,
       "character": "PEACH",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1548.6632111591575,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": -10.177382866885182,
+      "rankChange": "down"
     },
     {
       "tag": "Kirar",
