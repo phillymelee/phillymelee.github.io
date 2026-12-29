@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798502527855,
+  "lastUpdated": 1798503427414,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -33,15 +33,15 @@
       "tag": "MarxistxAthena",
       "code": "ATHENA#0",
       "rank": "Grandmaster",
-      "elo": 2593.4716707102675,
-      "wins": 294,
-      "losses": 106,
+      "elo": 2598.288284902168,
+      "wins": 295,
+      "losses": 107,
       "character": "JIGGLYPUFF",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2593.4716707102675,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": 4.8166141919004986,
+      "rankChange": "up"
     },
     {
       "tag": "quirk chungus",
@@ -285,15 +285,15 @@
       "tag": "Jay Birdie",
       "code": "JAYB#135",
       "rank": "Platinum 1",
-      "elo": 1807.7207463521602,
-      "wins": 103,
+      "elo": 1835.0107436173887,
+      "wins": 105,
       "losses": 93,
       "character": "MARTH",
       "secondary": "FOX",
       "tertiary": "PIKACHU",
       "yesterdayElo": 1819.5296334070877,
-      "eloDelta": -11.808887054927482,
-      "rankChange": "down"
+      "eloDelta": 15.48111021030104,
+      "rankChange": "up"
     },
     {
       "tag": "Granblue Player",
