@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798505227392,
+  "lastUpdated": 1798509725832,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -285,15 +285,15 @@
       "tag": "Jay Birdie",
       "code": "JAYB#135",
       "rank": "Platinum 1",
-      "elo": 1831.003321349627,
+      "elo": 1817.9185284146158,
       "wins": 106,
-      "losses": 94,
+      "losses": 95,
       "character": "MARTH",
       "secondary": "FOX",
       "tertiary": "PIKACHU",
       "yesterdayElo": 1819.5296334070877,
-      "eloDelta": 11.4736879425393,
-      "rankChange": "up"
+      "eloDelta": -1.6111049924718372,
+      "rankChange": "down"
     },
     {
       "tag": "Granblue Player",
