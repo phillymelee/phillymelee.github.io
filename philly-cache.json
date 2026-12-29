@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798582626700,
+  "lastUpdated": 1798583526207,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -89,15 +89,15 @@
       "tag": "SteamEnginesS",
       "code": "ALPR#942",
       "rank": "Grandmaster",
-      "elo": 2367.4957810504493,
-      "wins": 394,
+      "elo": 2380.5531275447174,
+      "wins": 396,
       "losses": 207,
       "character": "FALCO",
       "secondary": "FOX",
       "tertiary": "CAPTAIN_FALCON",
       "yesterdayElo": 2367.4957810504493,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": 13.057346494268131,
+      "rankChange": "up"
     },
     {
       "tag": "Mr. Grabs",
@@ -397,15 +397,15 @@
       "tag": "Kirar",
       "code": "CHMA#229",
       "rank": "Silver 3",
-      "elo": 1362.9800315137354,
-      "wins": 24,
+      "elo": 1381.0530973281507,
+      "wins": 25,
       "losses": 21,
       "character": "KIRBY",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1367.4513986431396,
-      "eloDelta": -4.471367129404143,
-      "rankChange": "down"
+      "eloDelta": 13.601698685011115,
+      "rankChange": "up"
     },
     {
       "tag": "phillyhoops",
