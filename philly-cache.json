@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798580826413,
+  "lastUpdated": 1798582626700,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -397,15 +397,15 @@
       "tag": "Kirar",
       "code": "CHMA#229",
       "rank": "Silver 3",
-      "elo": 1383.6415495172123,
+      "elo": 1362.9800315137354,
       "wins": 24,
-      "losses": 20,
+      "losses": 21,
       "character": "KIRBY",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1367.4513986431396,
-      "eloDelta": 16.190150874072742,
-      "rankChange": "up"
+      "eloDelta": -4.471367129404143,
+      "rankChange": "down"
     },
     {
       "tag": "phillyhoops",
