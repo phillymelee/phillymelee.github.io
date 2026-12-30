@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798596131985,
+  "lastUpdated": 1798597029202,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -425,14 +425,14 @@
       "tag": "Tortuga",
       "code": "TREE#521",
       "rank": "Silver 2",
-      "elo": 1235.7868033008408,
-      "wins": 29,
+      "elo": 1275.8919757468752,
+      "wins": 32,
       "losses": 33,
       "character": "MARTH",
       "secondary": "FOX",
       "tertiary": "CAPTAIN_FALCON",
       "yesterdayElo": 1277.1812392897468,
-      "eloDelta": -41.394435988906025,
+      "eloDelta": -1.2892635428715948,
       "rankChange": "down"
     },
     {
