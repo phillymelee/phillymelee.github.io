@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798599729906,
+  "lastUpdated": 1798600627591,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -128,6 +128,20 @@
       "rankChange": "none"
     },
     {
+      "tag": "ZawsonTruu",
+      "code": "DAWSON#0",
+      "rank": "Master 1",
+      "elo": 2226.751184024587,
+      "wins": 22,
+      "losses": 14,
+      "character": "JIGGLYPUFF",
+      "secondary": "NESS",
+      "tertiary": "GANONDORF",
+      "yesterdayElo": 2184.296096969296,
+      "eloDelta": 42.45508705529119,
+      "rankChange": "up"
+    },
+    {
       "tag": "no homie stocks",
       "code": "JKJ#603",
       "rank": "Master 1",
@@ -152,20 +166,6 @@
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2207.74524763069,
-      "eloDelta": 0,
-      "rankChange": "none"
-    },
-    {
-      "tag": "ZawsonTruu",
-      "code": "DAWSON#0",
-      "rank": "Diamond 3",
-      "elo": 2184.296096969296,
-      "wins": 20,
-      "losses": 14,
-      "character": "JIGGLYPUFF",
-      "secondary": "NESS",
-      "tertiary": "GANONDORF",
-      "yesterdayElo": 2184.296096969296,
       "eloDelta": 0,
       "rankChange": "none"
     },
