@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798598829422,
+  "lastUpdated": 1798599729906,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -408,6 +408,20 @@
       "rankChange": "up"
     },
     {
+      "tag": "Tortuga",
+      "code": "TREE#521",
+      "rank": "Silver 2",
+      "elo": 1289.0031322540103,
+      "wins": 33,
+      "losses": 33,
+      "character": "MARTH",
+      "secondary": "FOX",
+      "tertiary": "CAPTAIN_FALCON",
+      "yesterdayElo": 1277.1812392897468,
+      "eloDelta": 11.821892964263498,
+      "rankChange": "up"
+    },
+    {
       "tag": "phillyhoops",
       "code": "PHL#712",
       "rank": "Silver 2",
@@ -420,20 +434,6 @@
       "yesterdayElo": 1284.0363116508272,
       "eloDelta": 0,
       "rankChange": "none"
-    },
-    {
-      "tag": "Tortuga",
-      "code": "TREE#521",
-      "rank": "Silver 2",
-      "elo": 1275.8919757468752,
-      "wins": 32,
-      "losses": 33,
-      "character": "MARTH",
-      "secondary": "FOX",
-      "tertiary": "CAPTAIN_FALCON",
-      "yesterdayElo": 1277.1812392897468,
-      "eloDelta": -1.2892635428715948,
-      "rankChange": "down"
     },
     {
       "tag": "fingers crossed",
