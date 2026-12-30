@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798601530069,
+  "lastUpdated": 1798606029815,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -282,20 +282,6 @@
       "rankChange": "none"
     },
     {
-      "tag": "Jay Birdie",
-      "code": "JAYB#135",
-      "rank": "Platinum 1",
-      "elo": 1815.6901792432636,
-      "wins": 107,
-      "losses": 96,
-      "character": "MARTH",
-      "secondary": "FOX",
-      "tertiary": "PIKACHU",
-      "yesterdayElo": 1817.9185284146158,
-      "eloDelta": -2.2283491713521926,
-      "rankChange": "down"
-    },
-    {
       "tag": "Granblue Player",
       "code": "RAGN#406",
       "rank": "Platinum 1",
@@ -308,6 +294,20 @@
       "yesterdayElo": 1805.7840634047514,
       "eloDelta": 0,
       "rankChange": "none"
+    },
+    {
+      "tag": "Jay Birdie",
+      "code": "JAYB#135",
+      "rank": "Platinum 1",
+      "elo": 1804.9513674381637,
+      "wins": 107,
+      "losses": 97,
+      "character": "MARTH",
+      "secondary": "FOX",
+      "tertiary": "PIKACHU",
+      "yesterdayElo": 1817.9185284146158,
+      "eloDelta": -12.967160976452078,
+      "rankChange": "down"
     },
     {
       "tag": "Giant Breadbug",
@@ -439,15 +439,15 @@
       "tag": "fingers crossed",
       "code": "YOGI#782",
       "rank": "Silver 2",
-      "elo": 1222.793268626395,
-      "wins": 43,
-      "losses": 41,
+      "elo": 1209.2600054531881,
+      "wins": 44,
+      "losses": 42,
       "character": "FOX",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1222.793268626395,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": -13.533263173206933,
+      "rankChange": "down"
     },
     {
       "tag": "Skypiea",
