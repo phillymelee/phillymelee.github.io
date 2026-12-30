@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798613227611,
+  "lastUpdated": 1798615027652,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -467,15 +467,15 @@
       "tag": "the next day",
       "code": "SHK#256",
       "rank": "Bronze 2",
-      "elo": 803.0319241956867,
+      "elo": 776.49488061023,
       "wins": 13,
-      "losses": 24,
+      "losses": 25,
       "character": "MARTH",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 803.0319241956867,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": -26.537043585456672,
+      "rankChange": "down"
     }
   ]
 }
