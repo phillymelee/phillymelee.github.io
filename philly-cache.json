@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798612327578,
+  "lastUpdated": 1798613227611,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -44,6 +44,20 @@
       "rankChange": "none"
     },
     {
+      "tag": "Van Arkride",
+      "code": "PORK#582",
+      "rank": "Grandmaster",
+      "elo": 2527.506778268519,
+      "wins": 161,
+      "losses": 92,
+      "character": "SHEIK",
+      "secondary": "SAMUS",
+      "tertiary": "",
+      "yesterdayElo": 2475.3257051148216,
+      "eloDelta": 52.181073153697525,
+      "rankChange": "up"
+    },
+    {
       "tag": "quirk chungus",
       "code": "LYNX#718",
       "rank": "Grandmaster",
@@ -56,20 +70,6 @@
       "yesterdayElo": 2523.984094747917,
       "eloDelta": 0,
       "rankChange": "none"
-    },
-    {
-      "tag": "Van Arkride",
-      "code": "PORK#582",
-      "rank": "Grandmaster",
-      "elo": 2520.3394762042517,
-      "wins": 160,
-      "losses": 92,
-      "character": "SHEIK",
-      "secondary": "SAMUS",
-      "tertiary": "",
-      "yesterdayElo": 2475.3257051148216,
-      "eloDelta": 45.013771089430065,
-      "rankChange": "up"
     },
     {
       "tag": "EndOfFriendFall",
