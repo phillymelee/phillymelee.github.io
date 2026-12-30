@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798597029202,
+  "lastUpdated": 1798598829422,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -61,15 +61,15 @@
       "tag": "Van Arkride",
       "code": "PORK#582",
       "rank": "Grandmaster",
-      "elo": 2475.3257051148216,
-      "wins": 156,
+      "elo": 2495.335478098297,
+      "wins": 157,
       "losses": 92,
       "character": "SHEIK",
       "secondary": "SAMUS",
       "tertiary": "",
       "yesterdayElo": 2475.3257051148216,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": 20.00977298347516,
+      "rankChange": "up"
     },
     {
       "tag": "EndOfFriendFall",
