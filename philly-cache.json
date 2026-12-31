@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798743306533,
+  "lastUpdated": 1798755004817,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -47,15 +47,15 @@
       "tag": "Van Arkride",
       "code": "PORK#582",
       "rank": "Grandmaster",
-      "elo": 2527.506778268519,
-      "wins": 161,
-      "losses": 92,
+      "elo": 2537.584039159182,
+      "wins": 162,
+      "losses": 93,
       "character": "SHEIK",
       "secondary": "SAMUS",
       "tertiary": "",
       "yesterdayElo": 2527.506778268519,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": 10.077260890662728,
+      "rankChange": "up"
     },
     {
       "tag": "quirk chungus",
