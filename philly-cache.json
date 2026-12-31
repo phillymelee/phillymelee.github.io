@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798681879265,
+  "lastUpdated": 1798688404928,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -168,6 +168,19 @@
       "yesterdayElo": 2207.0826420641843,
       "eloDelta": 0,
       "rankChange": "none"
+    },
+    {
+      "tag": "bubblefuel",
+      "code": "JOSH#438",
+      "rank": "Diamond 3",
+      "elo": 2159.912013293328,
+      "wins": 25,
+      "losses": 20,
+      "character": "FOX",
+      "secondary": "",
+      "tertiary": "",
+      "rankChange": "new",
+      "eloDelta": 0
     },
     {
       "tag": "Seed",
