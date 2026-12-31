@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798696503055,
+  "lastUpdated": 1798697402991,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -239,6 +239,20 @@
       "rankChange": "none"
     },
     {
+      "tag": "Jeandolla",
+      "code": "JEAN#0",
+      "rank": "Platinum 3",
+      "elo": 1974.3030048818262,
+      "wins": 10,
+      "losses": 7,
+      "character": "ICE_CLIMBERS",
+      "secondary": "CAPTAIN_FALCON",
+      "tertiary": "FALCO",
+      "yesterdayElo": 1864.6824763024788,
+      "eloDelta": 109.62052857934736,
+      "rankChange": "up"
+    },
+    {
       "tag": "travy",
       "code": "TRAVY#0",
       "rank": "Platinum 2",
@@ -251,20 +265,6 @@
       "yesterdayElo": 1909.8829933551883,
       "eloDelta": 0,
       "rankChange": "none"
-    },
-    {
-      "tag": "Jeandolla",
-      "code": "JEAN#0",
-      "rank": "Platinum 2",
-      "elo": 1896.4054011943897,
-      "wins": 9,
-      "losses": 7,
-      "character": "ICE_CLIMBERS",
-      "secondary": "CAPTAIN_FALCON",
-      "tertiary": "FALCO",
-      "yesterdayElo": 1864.6824763024788,
-      "eloDelta": 31.722924891910907,
-      "rankChange": "up"
     },
     {
       "tag": "Lamp",
@@ -379,20 +379,6 @@
       "rankChange": "none"
     },
     {
-      "tag": "glock widow",
-      "code": "MAYB#108",
-      "rank": "Gold 2",
-      "elo": 1564.4963917641614,
-      "wins": 84,
-      "losses": 77,
-      "character": "PEACH",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1538.4858282922723,
-      "eloDelta": 26.0105634718891,
-      "rankChange": "up"
-    },
-    {
       "tag": "fart finder",
       "code": "SLAP#325",
       "rank": "Gold 2",
@@ -405,6 +391,20 @@
       "yesterdayElo": 1555.739654912038,
       "eloDelta": 0,
       "rankChange": "none"
+    },
+    {
+      "tag": "glock widow",
+      "code": "MAYB#108",
+      "rank": "Gold 2",
+      "elo": 1554.4341973266903,
+      "wins": 84,
+      "losses": 78,
+      "character": "PEACH",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1538.4858282922723,
+      "eloDelta": 15.948369034417965,
+      "rankChange": "up"
     },
     {
       "tag": "Kirar",
