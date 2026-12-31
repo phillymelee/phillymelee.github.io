@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798688404928,
+  "lastUpdated": 1798689304765,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -179,8 +179,8 @@
       "character": "FOX",
       "secondary": "",
       "tertiary": "",
-      "rankChange": "new",
-      "eloDelta": 0
+      "eloDelta": 0,
+      "rankChange": "new"
     },
     {
       "tag": "Seed",
