@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798689304765,
+  "lastUpdated": 1798696503055,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -253,6 +253,20 @@
       "rankChange": "none"
     },
     {
+      "tag": "Jeandolla",
+      "code": "JEAN#0",
+      "rank": "Platinum 2",
+      "elo": 1896.4054011943897,
+      "wins": 9,
+      "losses": 7,
+      "character": "ICE_CLIMBERS",
+      "secondary": "CAPTAIN_FALCON",
+      "tertiary": "FALCO",
+      "yesterdayElo": 1864.6824763024788,
+      "eloDelta": 31.722924891910907,
+      "rankChange": "up"
+    },
+    {
       "tag": "Lamp",
       "code": "LAMP#844",
       "rank": "Platinum 2",
@@ -277,20 +291,6 @@
       "secondary": "MARIO",
       "tertiary": "",
       "yesterdayElo": 1880.198957927601,
-      "eloDelta": 0,
-      "rankChange": "none"
-    },
-    {
-      "tag": "Jeandolla",
-      "code": "JEAN#0",
-      "rank": "Platinum 2",
-      "elo": 1864.6824763024788,
-      "wins": 8,
-      "losses": 7,
-      "character": "ICE_CLIMBERS",
-      "secondary": "CAPTAIN_FALCON",
-      "tertiary": "FALCO",
-      "yesterdayElo": 1864.6824763024788,
       "eloDelta": 0,
       "rankChange": "none"
     },
@@ -382,14 +382,14 @@
       "tag": "glock widow",
       "code": "MAYB#108",
       "rank": "Gold 2",
-      "elo": 1563.1701334754866,
-      "wins": 83,
+      "elo": 1564.4963917641614,
+      "wins": 84,
       "losses": 77,
       "character": "PEACH",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1538.4858282922723,
-      "eloDelta": 24.684305183214292,
+      "eloDelta": 26.0105634718891,
       "rankChange": "up"
     },
     {
