@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798709105247,
+  "lastUpdated": 1798742406713,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -296,20 +296,6 @@
       "rankChange": "none"
     },
     {
-      "tag": "Granblue Player",
-      "code": "RAGN#406",
-      "rank": "Platinum 1",
-      "elo": 1805.7840634047514,
-      "wins": 12,
-      "losses": 11,
-      "character": "FALCO",
-      "secondary": "MARTH",
-      "tertiary": "SHEIK",
-      "yesterdayElo": 1805.7840634047514,
-      "eloDelta": 0,
-      "rankChange": "none"
-    },
-    {
       "tag": "Jay Birdie",
       "code": "JAYB#135",
       "rank": "Platinum 1",
@@ -322,6 +308,20 @@
       "yesterdayElo": 1804.9513674381637,
       "eloDelta": 0,
       "rankChange": "none"
+    },
+    {
+      "tag": "Granblue Player",
+      "code": "RAGN#406",
+      "rank": "Platinum 1",
+      "elo": 1776.5331569199952,
+      "wins": 12,
+      "losses": 12,
+      "character": "FALCO",
+      "secondary": "MARTH",
+      "tertiary": "SHEIK",
+      "yesterdayElo": 1805.7840634047514,
+      "eloDelta": -29.250906484756115,
+      "rankChange": "down"
     },
     {
       "tag": "Giant Breadbug",
