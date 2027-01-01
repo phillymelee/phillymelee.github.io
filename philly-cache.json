@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798765806487,
+  "lastUpdated": 1798776605950,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -397,14 +397,14 @@
       "tag": "glock widow",
       "code": "MAYB#108",
       "rank": "Gold 1",
-      "elo": 1546.3791005323228,
+      "elo": 1537.613504877262,
       "wins": 84,
-      "losses": 79,
+      "losses": 80,
       "character": "PEACH",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1554.4341973266903,
-      "eloDelta": -8.0550967943675,
+      "eloDelta": -16.820692449428407,
       "rankChange": "down"
     },
     {
@@ -481,15 +481,15 @@
       "tag": "the next day",
       "code": "SHK#256",
       "rank": "Bronze 2",
-      "elo": 801.4935127598234,
+      "elo": 800.7446016540373,
       "wins": 14,
-      "losses": 25,
+      "losses": 26,
       "character": "MARTH",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 801.4935127598234,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": -0.7489111057860782,
+      "rankChange": "down"
     }
   ]
 }
