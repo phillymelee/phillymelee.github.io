@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798837807925,
+  "lastUpdated": 1798846806208,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -86,6 +86,20 @@
       "rankChange": "none"
     },
     {
+      "tag": "SteamEnginesS",
+      "code": "ALPR#942",
+      "rank": "Master 2",
+      "elo": 2336.2526040601865,
+      "wins": 411,
+      "losses": 218,
+      "character": "FALCO",
+      "secondary": "FOX",
+      "tertiary": "CAPTAIN_FALCON",
+      "yesterdayElo": 2323.1220197902403,
+      "eloDelta": 13.130584269946212,
+      "rankChange": "up"
+    },
+    {
       "tag": "Mr. Grabs",
       "code": "STAV#838",
       "rank": "Master 2",
@@ -96,20 +110,6 @@
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2329.6826817499523,
-      "eloDelta": 0,
-      "rankChange": "none"
-    },
-    {
-      "tag": "SteamEnginesS",
-      "code": "ALPR#942",
-      "rank": "Master 2",
-      "elo": 2323.1220197902403,
-      "wins": 409,
-      "losses": 218,
-      "character": "FALCO",
-      "secondary": "FOX",
-      "tertiary": "CAPTAIN_FALCON",
-      "yesterdayElo": 2323.1220197902403,
       "eloDelta": 0,
       "rankChange": "none"
     },
