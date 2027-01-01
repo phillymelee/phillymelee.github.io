@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798795507168,
+  "lastUpdated": 1798836907808,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -476,6 +476,19 @@
       "yesterdayElo": 1048.9194406747692,
       "eloDelta": 0,
       "rankChange": "none"
+    },
+    {
+      "tag": "Digital Ramen",
+      "code": "DIGI#399",
+      "rank": "Bronze 2",
+      "elo": 893.9526238318953,
+      "wins": 0,
+      "losses": 6,
+      "character": "CAPTAIN_FALCON",
+      "secondary": "",
+      "tertiary": "",
+      "rankChange": "new",
+      "eloDelta": 0
     },
     {
       "tag": "the next day",
