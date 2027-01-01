@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798836907808,
+  "lastUpdated": 1798837807925,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -487,8 +487,8 @@
       "character": "CAPTAIN_FALCON",
       "secondary": "",
       "tertiary": "",
-      "rankChange": "new",
-      "eloDelta": 0
+      "eloDelta": 0,
+      "rankChange": "new"
     },
     {
       "tag": "the next day",
