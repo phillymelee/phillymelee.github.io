@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798776605950,
+  "lastUpdated": 1798777508252,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -397,14 +397,14 @@
       "tag": "glock widow",
       "code": "MAYB#108",
       "rank": "Gold 1",
-      "elo": 1537.613504877262,
+      "elo": 1529.7877266269384,
       "wins": 84,
-      "losses": 80,
+      "losses": 81,
       "character": "PEACH",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1554.4341973266903,
-      "eloDelta": -16.820692449428407,
+      "eloDelta": -24.646470699751944,
       "rankChange": "down"
     },
     {
@@ -422,7 +422,7 @@
       "rankChange": "none"
     },
     {
-      "tag": "Tortuga",
+      "tag": "NCYB Tortuga",
       "code": "TREE#521",
       "rank": "Silver 2",
       "elo": 1289.0031322540103,
