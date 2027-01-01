@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798846806208,
+  "lastUpdated": 1798847706028,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -89,14 +89,14 @@
       "tag": "SteamEnginesS",
       "code": "ALPR#942",
       "rank": "Master 2",
-      "elo": 2336.2526040601865,
-      "wins": 411,
+      "elo": 2346.0269184430963,
+      "wins": 412,
       "losses": 218,
       "character": "FALCO",
       "secondary": "FOX",
       "tertiary": "CAPTAIN_FALCON",
       "yesterdayElo": 2323.1220197902403,
-      "eloDelta": 13.130584269946212,
+      "eloDelta": 22.90489865285599,
       "rankChange": "up"
     },
     {
@@ -397,15 +397,15 @@
       "tag": "glock widow",
       "code": "MAYB#108",
       "rank": "Gold 1",
-      "elo": 1529.7877266269384,
+      "elo": 1518.357204488897,
       "wins": 84,
-      "losses": 81,
+      "losses": 82,
       "character": "PEACH",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1529.7877266269384,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": -11.430522138041397,
+      "rankChange": "down"
     },
     {
       "tag": "Kirar",
