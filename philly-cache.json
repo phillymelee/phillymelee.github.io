@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798866607112,
+  "lastUpdated": 1798878306289,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -424,16 +424,16 @@
     {
       "tag": "NCYB Tortuga",
       "code": "TREE#521",
-      "rank": "Silver 2",
-      "elo": 1289.0031322540103,
-      "wins": 33,
+      "rank": "Silver 3",
+      "elo": 1317.218107076827,
+      "wins": 35,
       "losses": 33,
       "character": "MARTH",
       "secondary": "FOX",
       "tertiary": "CAPTAIN_FALCON",
       "yesterdayElo": 1289.0031322540103,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": 28.214974822816657,
+      "rankChange": "up"
     },
     {
       "tag": "phillyhoops",
