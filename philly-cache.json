@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798881908427,
+  "lastUpdated": 1798906206587,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -453,15 +453,15 @@
       "tag": "fingers crossed",
       "code": "YOGI#782",
       "rank": "Silver 2",
-      "elo": 1242.5957222469292,
+      "elo": 1227.7235068200348,
       "wins": 48,
-      "losses": 43,
+      "losses": 44,
       "character": "FOX",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1242.5957222469292,
-      "eloDelta": 0,
-      "rankChange": "none"
+      "eloDelta": -14.8722154268944,
+      "rankChange": "down"
     },
     {
       "tag": "Skypiea",
